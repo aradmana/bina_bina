@@ -119,7 +119,11 @@ button:disabled { cursor: default; opacity: 0.45; }
 .mode .button { width: 100%; min-height: 48px; padding-inline: 0.4rem; }
 .mode .button::after { content: ''; position: absolute; inset: 0; border-radius: 18px; }
 .mode-visual { display: flex; align-items: center; justify-content: flex-end; height: 2.75rem; margin-bottom: 0.75rem; color: var(--accent); }
-.clock { font-size: 2.4rem; font-weight: 700; line-height: 1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.sections { justify-content: flex-start; gap: 0.25rem; }
+.sections svg { flex: none; width: 1.75rem; height: 1.75rem; margin-inline-end: 0.2rem; fill: var(--accent); }
+.sections path { fill: none; stroke: var(--on-accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.sections span { flex: 1; max-width: 2rem; height: 0.4rem; border-radius: 1rem; background: var(--line); }
+.sections .filled-bar { background: var(--accent); }
 .letters { gap: 0.25rem; }
 .letters span {
   display: grid;
@@ -271,7 +275,9 @@ dialog .notice a { color: inherit; font-weight: 600; }
   .mode h2 { font-size: 1.6rem; }
   .mode p { font-size: 1.0625rem; }
   .mode-visual { height: 3.5rem; margin-bottom: 1rem; }
-  .clock { font-size: 3.4rem; }
+  .sections { gap: 0.4rem; }
+  .sections svg { width: 2.6rem; height: 2.6rem; margin-inline-end: 0.4rem; }
+  .sections span { height: 0.5rem; }
   .letters { gap: 0.5rem; }
   .letters span { width: 2.6rem; height: 2.6rem; font-size: 1.05rem; }
   .phone-only { display: none; }

@@ -42,14 +42,21 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
         {/* In each card the button covers the whole card, so a tap anywhere works. */}
         <div className="modes">
           <section className="mode">
-            <div className="mode-visual clock" dir="ltr" aria-hidden="true">
-              {exam.attempt ? `${exam.attempt.sections.length}/${EXAM_SECTIONS.length}` : `${MINUTES}:00`}
+            {/* A clock and one bar per section; the bars fill up during a simulation. */}
+            <div className="mode-visual sections" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="12" />
+                <path d="M12 6.5V12l3.5 2.5" />
+              </svg>
+              {EXAM_SECTIONS.map((section, i) => (
+                <span key={section.id} className={i < (exam.attempt?.sections.length ?? 1) ? 'filled-bar' : ''} />
+              ))}
             </div>
             <h2>{exam.attempt ? 'יש סימולציה פעילה' : 'סימולציה מלאה'}</h2>
             <p>
               {exam.attempt
                 ? 'השעון ממשיך לרוץ גם כשהמסך הזה פתוח.'
-                : `${QUESTIONS} שאלות ב-${EXAM_SECTIONS.length} פרקים, עם שעון ובמבנה של המבחן.`}
+                : `${QUESTIONS} שאלות ב-${EXAM_SECTIONS.length} פרקים, עד ${MINUTES} דקות, במבנה של המבחן.`}
             </p>
             <button
               type="button"
