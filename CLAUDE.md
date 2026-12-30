@@ -1,4 +1,7 @@
-# Bina_Bina - AMIRNET practice app
+# Bina & Tzuri - AMIRNET practice app
+
+The site was called Bina_Bina. The repository, the URL and the cache name in `public/sw.js` keep
+`bina_bina`, because renaming the repository would break links that people already have.
 
 Unofficial web app for practicing AMIRNET, the Israeli English placement test.
 Not affiliated with NITE. Keep the code simple and readable for someone new to web development.

@@ -1,4 +1,4 @@
-# Bina_Bina - AMIRNET practice
+# Bina & Tzuri - AMIRNET practice
 
 An unofficial web app for practicing AMIRNET, the Israeli English placement test.
 Not affiliated with or endorsed by NITE. The questions are original, written with AI, and may

@@ -30,7 +30,7 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
             <SettingsButton {...settingsProps} />
           </div>
           <h1>
-            <span className="app-name" dir="ltr">Bina_Bina</span>
+            <span className="app-name" dir="ltr">Bina & Tzuri</span>
             <span className="purpose">הכנה למבחן אמירנט באנגלית</span>
           </h1>
           <p>סימולציות ותרגול עם הסברים בעברית. בחינם ובלי הרשמה.</p>
@@ -129,15 +129,11 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
               מטרות רווח.
             </li>
             <li>
-              <strong>לא רשמי.</strong> האתר אינו קשור למרכז הארצי לבחינות ולהערכה (מאל״ו) ואינו מאושר על
-              ידו. השם ״אמירנט״ מופיע כאן רק כדי לתאר את המבחן שמתכוננים אליו.
+              <strong>הציון.</strong> הציון בסימולציה הוא הערכה בלבד, ואינו מנבא את הציון במבחן.
             </li>
             <li>
               <strong>השאלות.</strong> השאלות וההסברים נכתבו במיוחד לאתר על ידי בינה מלאכותית. אלה אינן
               שאלות ממבחנים אמיתיים, וייתכנו בהן טעויות.
-            </li>
-            <li>
-              <strong>הציון.</strong> הציון בסימולציה הוא הערכה בלבד, ואינו מנבא את הציון במבחן.
             </li>
             <li>
               <strong>אחריות.</strong> האתר ניתן לשימוש כמות שהוא, והשימוש בו הוא באחריות המשתמשים. אין
@@ -146,6 +142,10 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
             <li>
               <strong>פרטיות.</strong> אין הרשמה, והתוצאות נשמרות רק במכשיר הזה. האתר מאוחסן ב-GitHub,
               שעשויה לרשום פרטים טכניים כמו כתובת IP.
+            </li>
+            <li>
+              <strong>לא רשמי.</strong> האתר אינו קשור למרכז הארצי לבחינות ולהערכה (מאל״ו) ואינו מאושר על
+              ידו. השם ״אמירנט״ מופיע כאן רק כדי לתאר את המבחן שמתכוננים אליו.
             </li>
             <li>
               <strong>טעות או פגיעה בזכויות?</strong> אפשר{' '}
