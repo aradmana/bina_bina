@@ -332,5 +332,672 @@
         ]
       }
     ]
+  },
+  {
+    "id": "rc-easy-2",
+    "type": "reading",
+    "level": "easy",
+    "passage": {
+      "title": "Why Leaves Change Color",
+      "paragraphs": [
+        "In many parts of the world, autumn turns green forests yellow, orange and red. People travel long distances to see these colors, but few of them know where the colors come from. The answer begins with the way trees make their food.",
+        "Leaves are green because they contain a material called chlorophyll. Chlorophyll catches the light of the sun, and the tree uses this light to make sugar from water and air. During spring and summer, when the days are long, leaves make new chlorophyll all the time. The green is so strong that it hides the other colors in the leaf.",
+        "In autumn, the days become shorter and colder. There is less light, so the leaves can make less food. The tree now prepares for winter. It stops making chlorophyll, and the green slowly disappears. Then we can see the yellow and orange, which were in the leaf all summer. Red is different: in many trees, it is not hidden in the leaf but is made in autumn, when sugar stays in the leaves.",
+        "Finally, the tree lets its leaves fall. This may look like a loss, but it helps the tree. Thin leaves lose a lot of water, and in winter, when the ground is frozen, trees cannot easily replace it. Without leaves, the tree keeps its water until spring. The fallen leaves are useful too. They slowly break down and become part of the soil, which feeds the tree and other plants."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-easy-2-q1",
+        "type": "reading",
+        "level": "easy",
+        "text": "What is the passage mainly about?",
+        "options": [
+          "Why some trees stay green during the winter",
+          "Where people travel to see beautiful forests",
+          "Why leaves change color and fall in autumn",
+          "How trees grow new leaves in the spring"
+        ],
+        "correct": 2,
+        "explanation": [
+          "הקטע אינו עוסק בעצים שנשארים ירוקים בחורף.",
+          "הנסיעות מוזכרות רק בפתיחה, בלי מקומות.",
+          "נכון: הקטע מסביר את שינוי הצבע ואחר כך את נשירת העלים.",
+          "האביב מוזכר, אך לא מוסבר כיצד צומחים עלים חדשים."
+        ]
+      },
+      {
+        "id": "rc-easy-2-q2",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the second paragraph, we do not see yellow and orange in summer leaves because",
+        "options": [
+          "the green color hides them",
+          "the sunlight is too strong",
+          "the leaves have not made them yet",
+          "the tree uses them to make sugar"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: The green is so strong that it hides the other colors.",
+          "האור החזק עוזר לייצר כלורופיל, אך הוא אינו מה שמסתיר את הצבעים.",
+          "לפי הפסקה השלישית, הצהוב והכתום נמצאים בעלה כל הקיץ.",
+          "הסוכר נוצר ממים ומאוויר בעזרת האור, לא מהצבעים."
+        ]
+      },
+      {
+        "id": "rc-easy-2-q3",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the third paragraph, how is red different from yellow and orange?",
+        "options": [
+          "It is hidden in the leaf all summer.",
+          "It can be seen before the green is gone.",
+          "It is found only in very cold places.",
+          "It is often made only in autumn."
+        ],
+        "correct": 3,
+        "explanation": [
+          "זה נכון לצהוב ולכתום, ולא לאדום.",
+          "הקטע אינו אומר שהאדום מופיע לפני שהירוק נעלם.",
+          "הקור מוזכר כחלק מהסתיו, לא כמקום שבו יש אדום.",
+          "נכון: בעצים רבים האדום נוצר בסתיו ואינו חבוי בעלה מראש."
+        ]
+      },
+      {
+        "id": "rc-easy-2-q4",
+        "type": "reading",
+        "level": "easy",
+        "text": "In the last paragraph, the word \"it\" in the phrase \"cannot easily replace it\" refers to",
+        "options": [
+          "ground",
+          "water",
+          "winter",
+          "soil"
+        ],
+        "correct": 1,
+        "explanation": [
+          "ground = הקרקע. היא קפואה, וזו הסיבה לקושי, אך לא היא מה שצריך להחליף.",
+          "נכון: העלים מאבדים מים, וקשה להשיג מים חדשים מאדמה קפואה.",
+          "winter = החורף. לא מחליפים עונה.",
+          "soil = האדמה. היא מוזכרת רק בהמשך, בהקשר של עלים שנרקבים."
+        ]
+      },
+      {
+        "id": "rc-easy-2-q5",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the last paragraph, losing its leaves helps a tree to",
+        "options": [
+          "keep more of its water",
+          "get more light from the sun",
+          "make more sugar in winter",
+          "grow faster in frozen ground"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: Without leaves, the tree keeps its water until spring.",
+          "בלי עלים העץ אינו קולט אור לייצור מזון.",
+          "הסוכר נוצר בעלים, ולכן בלעדיהם לא ייווצר יותר סוכר.",
+          "הקטע אומר שהאדמה הקפואה מקשה על העץ, ולא שהוא גדל בה מהר."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-easy-3",
+    "type": "reading",
+    "level": "easy",
+    "passage": {
+      "title": "Who Pays for the Letter?",
+      "paragraphs": [
+        "Today, sending a letter is simple. We buy a stamp, put it on the envelope and drop the letter in a box. The sender pays, and the person who gets the letter pays nothing. Two hundred years ago, however, things were very different.",
+        "In Britain in the early 1800s, the person who received a letter usually paid for it. The price was high, and it depended on the distance and on the number of sheets of paper. The postman had to knock on the door, wait for someone to answer and collect the money. If people could not pay, or did not want to, the letter went back. The post office had done all the work and earned nothing.",
+        "Some people even found ways to use the system for free. For example, a traveler could agree with his family on a secret mark. When he arrived safely, he sent a letter with this mark on the outside. His family looked at the envelope, understood the message and refused to pay for the letter.",
+        "In 1840, Britain introduced a new idea: the postage stamp. The sender paid in advance, and the price was low and the same for every distance inside the country. A small piece of paper on the envelope showed that the letter had been paid for. The postman no longer had to collect money, so his work became much faster.",
+        "The result was a great change. Because the price was low, ordinary people, and not only the rich, could write letters often. Other countries soon copied the idea, and within a few decades stamps were used in most of the world."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-easy-3-q1",
+        "type": "reading",
+        "level": "easy",
+        "text": "What is the passage mainly about?",
+        "options": [
+          "How postmen in Britain learned to do their work faster",
+          "Why people today write fewer letters than in the past",
+          "Why the price of stamps is not the same everywhere",
+          "How the stamp changed the way people paid for letters"
+        ],
+        "correct": 3,
+        "explanation": [
+          "זה פרט אחד, שהוא תוצאה של השינוי.",
+          "הקטע אינו עוסק בכמות המכתבים היום.",
+          "הקטע מזכיר מחיר אחיד בבריטניה, ולא הבדלי מחירים בין מקומות.",
+          "נכון: הקטע משווה בין התשלום לפני הבול ואחריו, ומתאר את השינוי."
+        ]
+      },
+      {
+        "id": "rc-easy-3-q2",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the second paragraph, why was the old system bad for the post office?",
+        "options": [
+          "It did not have enough postmen for all the letters.",
+          "It sometimes carried letters without being paid.",
+          "It had to pay for the paper that people used.",
+          "It lost many letters on the way to other cities."
+        ],
+        "correct": 1,
+        "explanation": [
+          "הקטע אינו מזכיר מחסור בדוורים.",
+          "נכון: כשסירבו לשלם, הדואר עשה את כל העבודה ולא הרוויח דבר.",
+          "מספר הדפים השפיע על המחיר, אך הדואר לא שילם על הנייר.",
+          "המכתבים הוחזרו, ולא אבדו."
+        ]
+      },
+      {
+        "id": "rc-easy-3-q3",
+        "type": "reading",
+        "level": "easy",
+        "text": "In the third paragraph, why did the family refuse to pay for the letter?",
+        "options": [
+          "They already knew what it meant.",
+          "They did not know who had sent it.",
+          "They were angry with the traveler.",
+          "They thought it was for someone else."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: הסימן הסודי על המעטפה מסר להם שהנוסע הגיע בשלום.",
+          "סותר: הם זיהו את הסימן שסוכם מראש.",
+          "הקטע אינו מתאר כעס, אלא סידור מוסכם.",
+          "סותר: הם הבינו שהמסר מיועד להם."
+        ]
+      },
+      {
+        "id": "rc-easy-3-q4",
+        "type": "reading",
+        "level": "easy",
+        "text": "In the fourth paragraph, the words \"in advance\" are closest in meaning to",
+        "options": [
+          "after the letter arrived",
+          "every time the price changed",
+          "before the letter was sent",
+          "together with the receiver"
+        ],
+        "correct": 2,
+        "explanation": [
+          "הפוך: כך היה בשיטה הישנה.",
+          "הקטע אינו עוסק בשינויי מחיר.",
+          "נכון: in advance = מראש. השולח שילם לפני המשלוח.",
+          "סותר: השולח לבדו שילם."
+        ]
+      },
+      {
+        "id": "rc-easy-3-q5",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the last paragraph, more people could write letters often because",
+        "options": [
+          "more people had learned to read",
+          "sending a letter became cheap",
+          "rich people stopped using the post",
+          "stamps were sold in other countries"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הקטע אינו מזכיר ידיעת קריאה.",
+          "נכון: Because the price was low, ordinary people could write often.",
+          "הקטע אומר שגם אנשים רגילים כתבו, ולא שהעשירים הפסיקו.",
+          "האימוץ במדינות אחרות בא אחר כך, ואינו הסיבה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-medium-2",
+    "type": "reading",
+    "level": "medium",
+    "passage": {
+      "title": "The Uses of Forgetting",
+      "paragraphs": [
+        "Most people think of memory as a kind of storage room and of forgetting as a hole in its wall. When a name or a date escapes us, we feel that something has gone wrong. We admire those who remember everything and buy books that promise to improve our recall. Yet many psychologists regard forgetting not simply as a failure of memory, but as one of the ways in which memory does its work.",
+        "Consider what would happen if nothing were ever forgotten. A person looking for her car would recall, with equal clarity, every place in which she had ever parked it. The useful memory would be there, but it would be buried among hundreds of outdated ones. By letting old and unused information fade, the mind makes what is current easier to find. In this sense, forgetting resembles the work of a good editor, who improves a text by removing words from it.",
+        "Forgetting also makes it possible to think in general terms. To understand what a dog is, a child must overlook countless details: the color of one animal, the bark of another, the street on which a third was seen. What remains is a concept that can be applied to dogs the child has never met. Someone who retained every detail of every encounter might find it difficult to notice what they have in common.",
+        "None of this means that forgetting is always welcome. It can rob us of things we badly want to keep, and in illness it may destroy a person's independence. Nor does the mind always choose well: an embarrassing moment may stay with us for decades, while a useful formula vanishes overnight. Still, the next time a trivial fact slips away, we might be less quick to complain. A memory that kept everything would not necessarily be a better one."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-medium-2-q1",
+        "type": "reading",
+        "level": "medium",
+        "text": "What is the main idea of the passage?",
+        "options": [
+          "Forgetting can help the mind work better.",
+          "Forgetting is usually a sign of an illness.",
+          "Memory can be improved with enough practice.",
+          "People remember only what is important to them."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: הקטע מציג את השכחה כחלק מפעולתו התקינה של הזיכרון.",
+          "מחלה מוזכרת רק כמקרה שבו השכחה מזיקה.",
+          "ספרים לשיפור הזיכרון מוזכרים בפתיחה, אך זו אינה טענת הקטע.",
+          "סותר: לפי הפסקה האחרונה, המוח לא תמיד בוחר היטב מה לזכור."
+        ]
+      },
+      {
+        "id": "rc-medium-2-q2",
+        "type": "reading",
+        "level": "medium",
+        "text": "The example of the parked car is used to show that",
+        "options": [
+          "people often forget the things they have done most recently",
+          "people remember places more clearly than names or dates",
+          "too many old memories would make useful ones hard to find",
+          "a clear memory of an event is always a useful one"
+        ],
+        "correct": 2,
+        "explanation": [
+          "הדוגמה מתארת מצב דמיוני שבו דבר אינו נשכח.",
+          "הקטע אינו משווה בין זכירת מקומות לזכירת שמות.",
+          "נכון: הזיכרון השימושי היה \"קבור\" בין מאות זיכרונות ישנים.",
+          "הפוך: הזיכרונות הישנים ברורים, אך אינם מועילים."
+        ]
+      },
+      {
+        "id": "rc-medium-2-q3",
+        "type": "reading",
+        "level": "medium",
+        "text": "The author compares forgetting to the work of a good editor because both",
+        "options": [
+          "correct mistakes that other people have made",
+          "improve something by leaving parts of it out",
+          "replace difficult words with simpler ones",
+          "require a great deal of time and effort"
+        ],
+        "correct": 1,
+        "explanation": [
+          "תיקון טעויות של אחרים אינו נקודת הדמיון.",
+          "נכון: העורך משפר טקסט בהסרת מילים, והשכחה משפרת את הזיכרון בהסרת מידע.",
+          "הקטע מדבר על הסרת מילים, לא על החלפתן.",
+          "מאמץ וזמן אינם מוזכרים."
+        ]
+      },
+      {
+        "id": "rc-medium-2-q4",
+        "type": "reading",
+        "level": "medium",
+        "text": "In the third paragraph, the word \"overlook\" is closest in meaning to",
+        "options": [
+          "examine",
+          "collect",
+          "describe",
+          "ignore"
+        ],
+        "correct": 3,
+        "explanation": [
+          "examine = לבחון. הפוך: בחינת כל פרט הייתה מקשה על ההכללה.",
+          "collect = לאסוף. איסוף פרטים הוא ההפך מהמתואר.",
+          "describe = לתאר. תיאור הפרטים אינו יוצר מושג כללי.",
+          "נכון: overlook = להתעלם, לא לשים לב. הילד מתעלם מהפרטים כדי ליצור מושג כללי."
+        ]
+      },
+      {
+        "id": "rc-medium-2-q5",
+        "type": "reading",
+        "level": "medium",
+        "text": "What is the main purpose of the last paragraph?",
+        "options": [
+          "To admit that forgetting also has disadvantages",
+          "To explain how lost memories can be recovered",
+          "To reject the claims made earlier in the passage",
+          "To suggest ways of remembering useful facts"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: None of this means that forgetting is always welcome. המחבר מסייג את טענתו.",
+          "הקטע אינו עוסק בשחזור זיכרונות.",
+          "המחבר מסייג אך אינו חוזר בו: המשפט האחרון תומך בטענה המרכזית.",
+          "אין בפסקה עצות לזכירה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-medium-3",
+    "type": "reading",
+    "level": "medium",
+    "passage": {
+      "title": "The Warm City",
+      "paragraphs": [
+        "On a summer night, someone who drives from the center of a large city to the surrounding countryside may notice the air growing cooler along the way. The difference is real. Cities are often several degrees warmer than the land around them, and scientists call this effect an \"urban heat island.\" It is usually strongest not at noon, as one might expect, but after sunset.",
+        "The main cause lies in the materials from which cities are made. Asphalt, brick and concrete absorb heat throughout the day and release it slowly at night, so that streets and walls go on warming the air long after dark. Tall buildings make matters worse by blocking the wind and trapping heat between them. In the countryside, by contrast, soil and plants contain water. As this water evaporates, it carries heat away, much as sweat cools the skin. A paved city has little water to evaporate. To all this must be added the heat produced by traffic, factories and machines.",
+        "Air conditioning illustrates how difficult the problem can be. It cools the inside of a building by moving heat to the outside, and it uses electricity in order to do so. The people indoors are more comfortable, but the street becomes slightly hotter, which encourages others to turn on air conditioners of their own.",
+        "Fortunately, some remedies are simple. Trees offer shade and release water into the air. Roofs painted white reflect sunlight instead of absorbing it, and roofs covered with plants stay cooler than bare ones. No single measure is enough, and trees planted today will need years to grow. But since much of the heat results from the way cities are built, it can also be reduced by building them differently."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-medium-3-q1",
+        "type": "reading",
+        "level": "medium",
+        "text": "What is the main purpose of the passage?",
+        "options": [
+          "To persuade people to leave the city for the countryside",
+          "To explain why cities are warm and how they can be cooled",
+          "To compare several ways of cooling the inside of a building",
+          "To describe how summers have become hotter over the years"
+        ],
+        "correct": 1,
+        "explanation": [
+          "אין בקטע קריאה לעזוב את העיר.",
+          "נכון: הקטע מציג את התופעה, את סיבותיה ולבסוף פתרונות.",
+          "מיזוג האוויר הוא דוגמה אחת בלבד, בלי השוואה בין שיטות.",
+          "ההשוואה היא בין עיר לכפר, לא בין שנים."
+        ]
+      },
+      {
+        "id": "rc-medium-3-q2",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the first paragraph, what might readers find surprising about the heat island effect?",
+        "options": [
+          "It is stronger in small cities than in large ones.",
+          "It is felt most clearly in the countryside.",
+          "It makes the center of a city cooler at night.",
+          "It is usually strongest after sunset."
+        ],
+        "correct": 3,
+        "explanation": [
+          "הקטע אינו משווה בין ערים קטנות לגדולות.",
+          "הפוך: האזור הכפרי הוא הקריר יותר.",
+          "הפוך: מרכז העיר חם יותר בלילה.",
+          "נכון: not at noon, as one might expect, but after sunset."
+        ]
+      },
+      {
+        "id": "rc-medium-3-q3",
+        "type": "reading",
+        "level": "medium",
+        "text": "In the second paragraph, the author mentions sweat in order to",
+        "options": [
+          "show why people suffer in hot weather",
+          "explain where the water in soil comes from",
+          "make clear how evaporation removes heat",
+          "prove that plants are cooler than people"
+        ],
+        "correct": 2,
+        "explanation": [
+          "הזיעה מובאת כמנגנון קירור, לא כסימן לסבל.",
+          "מקור המים בקרקע אינו מוסבר.",
+          "נכון: much as sweat cools the skin. ההשוואה לזיעה ממחישה כיצד אידוי מקרר.",
+          "הקטע אינו משווה את טמפרטורת הצמחים לזו של אנשים."
+        ]
+      },
+      {
+        "id": "rc-medium-3-q4",
+        "type": "reading",
+        "level": "medium",
+        "text": "In the third paragraph, air conditioning is presented as a solution that",
+        "options": [
+          "adds to the problem it is meant to solve",
+          "is too expensive for most people to use",
+          "works better in the countryside than in cities",
+          "has little effect on the people who use it"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: המיזוג מקרר בפנים ומחמם את הרחוב, וכך מעודד עוד מיזוג.",
+          "עלות אינה מוזכרת.",
+          "אין השוואה בין עיר לכפר בהקשר של מיזוג.",
+          "סותר: האנשים בפנים מרגישים נוח יותר."
+        ]
+      },
+      {
+        "id": "rc-medium-3-q5",
+        "type": "reading",
+        "level": "medium",
+        "text": "It can be inferred from the last paragraph that the author believes the heat of cities",
+        "options": [
+          "will disappear once enough trees are planted",
+          "cannot be changed now that cities are built",
+          "can be reduced by combining several measures",
+          "should be studied further before any action is taken"
+        ],
+        "correct": 2,
+        "explanation": [
+          "סותר: אף אמצעי אינו מספיק לבדו.",
+          "סותר: המחבר אומר שאפשר להפחית את החום.",
+          "נכון: No single measure is enough, אך אפשר להפחית את החום בבנייה אחרת.",
+          "המחבר מציע צעדים מעשיים, ואינו דורש מחקר נוסף."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-hard-2",
+    "type": "reading",
+    "level": "hard",
+    "passage": {
+      "title": "What Dictionaries Decide",
+      "paragraphs": [
+        "When a dictionary admits a word that many readers consider slang, or records that a familiar word has acquired a second, \"incorrect\" meaning, letters of protest are sure to follow. The writers of such letters assume that a dictionary resembles a code of law: a word is legitimate once it has been entered, and a usage is wrong if the dictionary does not sanction it. Most modern lexicographers, however, see themselves less as legislators than as witnesses. Their task, they maintain, is to report how a language is used, not how it ought to be.",
+        "The case for this descriptive approach is strong. Languages change whether or not anyone approves, and many expressions now regarded as impeccable were once condemned as vulgar errors. A dictionary that refused to record such shifts would not arrest them; it would merely become a less reliable guide to what people mean.",
+        "Yet the claim to be nothing more than a witness is somewhat disingenuous. A dictionary cannot include everything, and every choice about what to include, which meaning to list first, or whether to label a word \"informal\" or \"offensive\" rests on a judgment. Moreover, these judgments have consequences. Readers consult dictionaries precisely in order to settle disputes, and students, editors and even courts treat their definitions as authoritative. A description that is widely obeyed begins to function as a rule, whatever its authors intended.",
+        "It would be unreasonable to conclude from this that lexicographers should return to issuing decrees. What may fairly be asked of them is candor: that they explain the evidence on which their decisions rest and acknowledge that selection is itself a form of influence. Nor are readers free of responsibility. Those who turn to a dictionary for a verdict would do well to remember that they are consulting a portrait of the language, painted at a particular moment and from a particular angle."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-hard-2-q1",
+        "type": "reading",
+        "level": "hard",
+        "text": "Which of the following best expresses the main idea of the passage?",
+        "options": [
+          "Dictionaries should resist changes that harm the language.",
+          "Dictionaries have become unreliable because they include slang.",
+          "Dictionaries can describe a language without making judgments.",
+          "Dictionaries aim to describe language, but they also influence it."
+        ],
+        "correct": 3,
+        "explanation": [
+          "המחבר טוען ששינויים יקרו בכל מקרה, ואינו קורא לעצור אותם.",
+          "הפוך: מילון שלא מתעד שינויים הוא זה שנעשה פחות אמין.",
+          "סותר את הפסקה השלישית: כל בחירה נשענת על שיפוט.",
+          "נכון: הקטע תומך בגישה התיאורית, אך מראה שבחירות המילון משפיעות על השפה."
+        ]
+      },
+      {
+        "id": "rc-hard-2-q2",
+        "type": "reading",
+        "level": "hard",
+        "text": "The people who write letters of protest believe that a dictionary",
+        "options": [
+          "determines which words and uses are acceptable",
+          "records the way in which most people speak",
+          "should be written by lawyers rather than linguists",
+          "reflects the personal tastes of its authors"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: הם רואים במילון מעין ספר חוקים שקובע מה לגיטימי.",
+          "זו דעתם של רוב המילונאים, לא של המוחים.",
+          "הדימוי לחוק מתאר סמכות, ולא מי צריך לכתוב את המילון.",
+          "הם מייחסים למילון סמכות, לא טעם אישי."
+        ]
+      },
+      {
+        "id": "rc-hard-2-q3",
+        "type": "reading",
+        "level": "hard",
+        "text": "In the second paragraph, the word \"arrest\" is closest in meaning to",
+        "options": [
+          "notice",
+          "stop",
+          "punish",
+          "cause"
+        ],
+        "correct": 1,
+        "explanation": [
+          "notice = להבחין ב. הטענה היא על השפעה, לא על הבחנה.",
+          "נכון: arrest = לעצור תהליך. מילון שלא יתעד שינויים לא יעצור אותם.",
+          "punish = להעניש. מלכודת: קרוב למשמעות המשטרתית של arrest.",
+          "cause = לגרום ל. מילון שמסרב לתעד שינוי ממילא אינו מנסה לגרום לו."
+        ]
+      },
+      {
+        "id": "rc-hard-2-q4",
+        "type": "reading",
+        "level": "hard",
+        "text": "The author mentions labels such as \"informal\" and \"offensive\" in order to show that",
+        "options": [
+          "such labels are usually chosen without evidence",
+          "certain words have no place in a dictionary",
+          "even a description of a language involves judgment",
+          "readers seldom agree with the labels they find"
+        ],
+        "correct": 2,
+        "explanation": [
+          "המחבר מבקש שיסבירו את הראיות, ואינו טוען שאין כאלה.",
+          "המחבר אינו קורא להוציא מילים מהמילון.",
+          "נכון: גם תיוג של מילה הוא החלטה שנשענת על שיפוט.",
+          "הקטע אומר שקוראים נוטים להתייחס למילון כסמכות."
+        ]
+      },
+      {
+        "id": "rc-hard-2-q5",
+        "type": "reading",
+        "level": "hard",
+        "text": "By calling a dictionary a \"portrait of the language,\" the author suggests that it",
+        "options": [
+          "is valued for its beauty more than for its accuracy",
+          "offers only a partial view, true of a certain time",
+          "shows the language as its speakers would like it to be",
+          "captures every detail of the language it describes"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הדימוי עוסק במגבלות המילון, לא ביופיו.",
+          "נכון: painted at a particular moment and from a particular angle, כלומר מוגבל בזמן ובנקודת מבט.",
+          "המילון מתאר את השפה כפי שהיא, מזווית מסוימת, ולא כפי שהיו רוצים.",
+          "סותר: מילון אינו יכול לכלול הכול."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-hard-3",
+    "type": "reading",
+    "level": "hard",
+    "passage": {
+      "title": "Sharing Without Ruin",
+      "paragraphs": [
+        "Imagine a pasture open to every herder in a village. Each herder gains the full benefit of adding one more animal, while the damage done by the extra grazing is divided among all. It therefore seems rational for each to keep adding animals, even though the pasture will eventually be destroyed and everyone will be worse off. This bleak parable has been applied to fisheries, forests, groundwater and the atmosphere, and it is often taken to show that shared resources must be either divided into private property or placed under the control of the state.",
+        "The logic is impeccable, but only if its premises hold. The herders in the story do not speak to one another, cannot make agreements and have no means of noticing who is abusing the pasture. Real communities are seldom so helpless. In mountain villages, on irrigated plains and along fishing coasts, groups have managed common resources for generations, and some for centuries. They have done so through rules of their own making: limits on how much each household may take, seasons in which use is forbidden, and penalties that begin mildly but grow heavier with each offense.",
+        "Such arrangements are neither universal nor indestructible. They tend to work where the boundaries of the resource are clear, where users expect to go on living side by side, and where those bound by the rules have a say in changing them. They may collapse when outsiders arrive in large numbers, when prices suddenly rise, or when a distant government replaces local rules with its own. And what succeeds in a village cannot simply be scaled up to a resource, such as the atmosphere, whose users number in the billions and will never meet.",
+        "The lesson, then, is not that communities always know best. It is that the parable describes a danger rather than a destiny. Before prescribing a remedy, one should ask which of its assumptions actually apply, for a policy designed for strangers may undo what neighbors have patiently built."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-hard-3-q1",
+        "type": "reading",
+        "level": "hard",
+        "text": "Which of the following best expresses the main idea of the passage?",
+        "options": [
+          "The ruin of shared resources is possible but not inevitable.",
+          "Shared resources survive only when they become private property.",
+          "Communities always manage resources better than governments do.",
+          "Herders destroy pastures because they do not foresee the damage."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: המשל מתאר a danger rather than a destiny, סכנה ולא גורל.",
+          "זו המסקנה המקובלת מהמשל, שהמחבר חולק עליה.",
+          "סותר: The lesson is not that communities always know best.",
+          "לפי המשל כל רועה פועל בהיגיון, גם אם התוצאה ההרסנית צפויה."
+        ]
+      },
+      {
+        "id": "rc-hard-3-q2",
+        "type": "reading",
+        "level": "hard",
+        "text": "According to the first paragraph, each herder keeps adding animals because",
+        "options": [
+          "the pasture is large enough to feed any number of animals",
+          "the state rewards those who own the largest herds",
+          "the gain is individual, while the harm is shared by all",
+          "the other herders have agreed to limit their own herds"
+        ],
+        "correct": 2,
+        "explanation": [
+          "סותר: האחו ייהרס בסופו של דבר.",
+          "המדינה מוזכרת רק כפתרון אפשרי.",
+          "נכון: הרועה נהנה מכל הרווח, והנזק מתחלק בין כולם.",
+          "סותר: לרועים במשל אין הסכמים."
+        ]
+      },
+      {
+        "id": "rc-hard-3-q3",
+        "type": "reading",
+        "level": "hard",
+        "text": "By saying that the logic is impeccable \"only if its premises hold,\" the author means that the parable",
+        "options": [
+          "contains a mistake in the way it is reasoned",
+          "is confirmed by the history of many villages",
+          "applies to pastures but not to other resources",
+          "depends on conditions that are often absent in reality"
+        ],
+        "correct": 3,
+        "explanation": [
+          "סותר: impeccable = ללא דופי. הבעיה היא בהנחות, לא בהיסק.",
+          "הפוך: ההיסטוריה של כפרים רבים מראה שאפשר אחרת.",
+          "הביקורת היא על ההנחות, לא על סוג המשאב.",
+          "נכון: ההיגיון תקף, אך ההנחות (אין תקשורת, אין הסכמים) אינן מתקיימות לרוב."
+        ]
+      },
+      {
+        "id": "rc-hard-3-q4",
+        "type": "reading",
+        "level": "hard",
+        "text": "According to the third paragraph, local rules are most likely to succeed when",
+        "options": [
+          "the government rewrites them regularly",
+          "the users expect to remain neighbors",
+          "the value of the resource rises quickly",
+          "the number of users keeps increasing"
+        ],
+        "correct": 1,
+        "explanation": [
+          "החלפת כללים מקומיים בידי הממשלה מוזכרת כגורם לקריסה.",
+          "נכון: where users expect to go on living side by side.",
+          "עליית מחירים פתאומית מוזכרת כגורם לקריסה.",
+          "הגעה של זרים רבים מוזכרת כגורם לקריסה."
+        ]
+      },
+      {
+        "id": "rc-hard-3-q5",
+        "type": "reading",
+        "level": "hard",
+        "text": "The last sentence of the passage warns that an unsuitable policy could",
+        "options": [
+          "force strangers to live as neighbors",
+          "make the parable seem less convincing",
+          "lead communities to share too much",
+          "weaken arrangements that already work"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הזרים והשכנים מייצגים סוגי קהילות, ולא אנשים שמאלצים לגור יחד.",
+          "האזהרה היא מפני נזק לקהילות, לא לשכנוע של המשל.",
+          "הקטע אינו מזהיר מפני שיתוף יתר.",
+          "נכון: may undo what neighbors have patiently built, כלומר להרוס הסדר קיים ומוצלח."
+        ]
+      }
+    ]
   }
 ]

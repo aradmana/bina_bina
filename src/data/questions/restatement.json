@@ -382,5 +382,645 @@
         ]
       }
     ]
+  },
+  {
+    "id": "rs-easy-3",
+    "type": "restatement",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "rs-easy-3-q1",
+        "type": "restatement",
+        "level": "easy",
+        "text": "This is the best soup I have ever tasted.",
+        "options": [
+          "I have often tasted better soups than this one.",
+          "This is the first soup that I have ever tasted.",
+          "I have never tasted a soup as bad as this one.",
+          "I have never tasted a better soup than this one."
+        ],
+        "correct": 3,
+        "explanation": [
+          "הפוך: לפי המקור אין מרק טוב יותר.",
+          "best = הטוב ביותר, ולא first = הראשון.",
+          "הפוך: כאן נאמר שהמרק הוא הגרוע ביותר.",
+          "נכון: \"הטוב ביותר שטעמתי\" פירושו שמעולם לא טעמתי טוב ממנו."
+        ]
+      },
+      {
+        "id": "rs-easy-3-q2",
+        "type": "restatement",
+        "level": "easy",
+        "text": "The children stayed indoors because of the heat.",
+        "options": [
+          "The children did not go outside because it was hot.",
+          "The children went outside even though it was hot.",
+          "The children stayed outside until it became hot.",
+          "The children did not go outside, although it was not hot."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: stayed indoors = נשארו בפנים, כלומר לא יצאו, והסיבה היא החום.",
+          "הפוך: לפי המקור הם נשארו בפנים.",
+          "לפי המקור הם היו בפנים, ולא בחוץ.",
+          "סותר את הסיבה: במקור היה חם."
+        ]
+      },
+      {
+        "id": "rs-easy-3-q3",
+        "type": "restatement",
+        "level": "easy",
+        "text": "You may not enter the laboratory without a guide.",
+        "options": [
+          "You may enter the laboratory only if the guide is out.",
+          "A guide may not enter the laboratory without you.",
+          "You may enter the laboratory only with a guide.",
+          "You may enter the laboratory with or without a guide."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הפוך: נוכחות המדריך היא התנאי לכניסה.",
+          "הופך את התפקידים: האיסור חל עליך, לא על המדריך.",
+          "נכון: אסור בלי מדריך, כלומר מותר רק עם מדריך.",
+          "סותר: המדריך הוא תנאי הכרחי."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-easy-4",
+    "type": "restatement",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "rs-easy-4-q1",
+        "type": "restatement",
+        "level": "easy",
+        "text": "Both of my brothers can swim, but neither of them can dive.",
+        "options": [
+          "One of my brothers can swim, and the other can dive.",
+          "My two brothers can swim, but they cannot dive.",
+          "My two brothers can dive, but they cannot swim.",
+          "Only one of my brothers can both swim and dive."
+        ],
+        "correct": 1,
+        "explanation": [
+          "משנה את הכמות: שניהם שוחים, ואף אחד אינו צולל.",
+          "נכון: both = שניהם יודעים לשחות, neither = אף אחד מהם אינו יודע לצלול.",
+          "הופך בין שתי היכולות.",
+          "סותר: אף אחד מהם אינו יודע לצלול."
+        ]
+      },
+      {
+        "id": "rs-easy-4-q2",
+        "type": "restatement",
+        "level": "easy",
+        "text": "Ruth has lived in Haifa since she was born.",
+        "options": [
+          "Ruth was born in Haifa but no longer lives there.",
+          "Ruth lived in Haifa only when she was a child.",
+          "Ruth has lived in Haifa all her life.",
+          "Ruth was not born in Haifa, but she lives there now."
+        ],
+        "correct": 2,
+        "explanation": [
+          "סותר: has lived מראה שהיא עדיין גרה שם.",
+          "סותר: המגורים נמשכים עד היום, לא רק בילדות.",
+          "נכון: מאז שנולדה ועד היום, כלומר כל חייה.",
+          "סותר: היא גרה שם כבר מרגע לידתה."
+        ]
+      },
+      {
+        "id": "rs-easy-4-q3",
+        "type": "restatement",
+        "level": "easy",
+        "text": "The museum is worth visiting even if you know little about art.",
+        "options": [
+          "You can enjoy the museum without knowing much about art.",
+          "You should learn about art before you visit the museum.",
+          "You should visit the museum only if you know a lot about art.",
+          "You will know little about art even after visiting the museum."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: even if = גם אם. ידע מועט באמנות אינו מונע ביקור מוצלח.",
+          "מוסיף דרישה שאינה במקור, שלפיו אין צורך בידע מוקדם.",
+          "הפוך: המקור ממליץ גם למי שיודע מעט.",
+          "המקור עוסק בידע לפני הביקור, ולא במה שילמדו בו."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-easy-5",
+    "type": "restatement",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "rs-easy-5-q1",
+        "type": "restatement",
+        "level": "easy",
+        "text": "Dan usually walks to work, but today he took a taxi.",
+        "options": [
+          "Dan walked to work today instead of taking a taxi as usual.",
+          "Dan took a taxi today instead of walking to work as usual.",
+          "Dan often takes a taxi when he is late for work.",
+          "Dan stopped walking to work and now takes taxis."
+        ],
+        "correct": 1,
+        "explanation": [
+          "הופך בין ההרגל לבין מה שקרה היום.",
+          "נכון: instead of = במקום. היום מונית, במקום ההליכה הרגילה.",
+          "מוסיף סיבה (איחור) והרגל שלא נאמרו.",
+          "מדובר ביום אחד חריג, לא בשינוי קבוע."
+        ]
+      },
+      {
+        "id": "rs-easy-5-q2",
+        "type": "restatement",
+        "level": "easy",
+        "text": "The second exam was as difficult as the first.",
+        "options": [
+          "The second exam was harder than the first.",
+          "The first exam was harder than the second.",
+          "Neither of the two exams was difficult.",
+          "The two exams were equally difficult."
+        ],
+        "correct": 3,
+        "explanation": [
+          "סותר את השוויון: המבחן השני לא היה קשה יותר.",
+          "סותר את השוויון: המבחן הראשון לא היה קשה יותר.",
+          "המקור משווה בין המבחנים, ואינו אומר שהיו קלים.",
+          "נכון: as difficult as = קשה באותה מידה."
+        ]
+      },
+      {
+        "id": "rs-easy-5-q3",
+        "type": "restatement",
+        "level": "easy",
+        "text": "It took Mia three hours to do what Leo did in one.",
+        "options": [
+          "Leo needed three times as long as Mia to do the same thing.",
+          "Mia did three times as much as Leo in a single hour.",
+          "Mia needed three times as long as Leo to do the same thing.",
+          "Mia and Leo needed three hours to do it together."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הופך בין מיה לליאו.",
+          "הזמן שונה והמשימה זהה, ולא להפך.",
+          "נכון: שלוש שעות מול שעה אחת, על אותה משימה.",
+          "המקור משווה ביניהם, ואינו מתאר עבודה משותפת."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-medium-3",
+    "type": "restatement",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "rs-medium-3-q1",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The committee will meet on Monday whether or not the report is ready.",
+        "options": [
+          "The committee will meet on Monday provided that the report is ready.",
+          "Even if the report is not ready, the committee will meet on Monday.",
+          "If the report is not ready by Monday, the committee will not meet.",
+          "The report will be ready on Monday, when the committee meets."
+        ],
+        "correct": 1,
+        "explanation": [
+          "provided that = בתנאי ש. במקור אין תנאי כזה.",
+          "נכון: whether or not = בין אם כן ובין אם לא. הפגישה אינה תלויה בדוח.",
+          "סותר: הפגישה תתקיים גם בלי הדוח.",
+          "המקור אינו קובע מתי הדוח יהיה מוכן."
+        ]
+      },
+      {
+        "id": "rs-medium-3-q2",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The older the wood, the more easily it breaks.",
+        "options": [
+          "Wood becomes harder to break as it ages.",
+          "Wood that breaks easily is always old.",
+          "Wood becomes easier to break as it ages.",
+          "Wood breaks easily no matter how old it is."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הפוך: הגיל מקל על השבירה.",
+          "היפוך לוגי: ייתכן שעץ נשבר בקלות גם מסיבות אחרות.",
+          "נכון: the older... the more easily = ככל שהעץ ישן יותר, כך קל יותר לשבור אותו.",
+          "סותר: המקור קובע שהגיל דווקא משפיע."
+        ]
+      },
+      {
+        "id": "rs-medium-3-q3",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The mayor denied having known about the plan before it was published.",
+        "options": [
+          "The mayor claimed that she had not known about the plan until it was published.",
+          "The mayor admitted that she had known about the plan before it was published.",
+          "The mayor denied that the plan about which she knew had ever been published.",
+          "The mayor refused to publish the plan because she knew little about it."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: להכחיש ידיעה מוקדמת פירושו לטעון שנודע לה רק עם הפרסום.",
+          "הפוך: admitted = הודתה, במקור היא הכחישה.",
+          "ההכחשה במקור היא של הידיעה, לא של הפרסום.",
+          "המקור אינו אומר שראש העיר סירבה לפרסם."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-medium-4",
+    "type": "restatement",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "rs-medium-4-q1",
+        "type": "restatement",
+        "level": "medium",
+        "text": "Were it not for the lighthouse, many more ships would have sunk near the coast.",
+        "options": [
+          "Many ships sank near the coast because it had no lighthouse.",
+          "No ship has sunk near the coast since the lighthouse was built.",
+          "The lighthouse was built because many ships had sunk near the coast.",
+          "The lighthouse saved many ships from sinking near the coast."
+        ],
+        "correct": 3,
+        "explanation": [
+          "סותר: המגדלור קיים, והוא זה שמנע טביעות.",
+          "מקצין: many more רומז שחלק מהספינות כן טבעו.",
+          "מוסיף סיבה לבנייה שאינה במקור.",
+          "נכון: were it not for = אלמלא. בזכות המגדלור, ספינות רבות לא טבעו."
+        ]
+      },
+      {
+        "id": "rs-medium-4-q2",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The translation is accurate, but it fails to capture the humor of the original.",
+        "options": [
+          "The translation is not accurate, so the humor of the original is lost.",
+          "The translation conveys the meaning of the original correctly, but not its humor.",
+          "The translation is accurate and even more amusing than the original.",
+          "The original lacks humor, although it has been translated accurately."
+        ],
+        "correct": 1,
+        "explanation": [
+          "סותר: התרגום מתואר כמדויק.",
+          "נכון: מדויק במשמעות, אך ההומור אובד.",
+          "סותר: ההומור לא עבר לתרגום.",
+          "המקור מייחס הומור לטקסט המקורי, והחיסרון הוא של התרגום."
+        ]
+      },
+      {
+        "id": "rs-medium-4-q3",
+        "type": "restatement",
+        "level": "medium",
+        "text": "Only a handful of the two hundred applicants were invited for an interview.",
+        "options": [
+          "The great majority of the two hundred applicants were not invited for an interview.",
+          "Two hundred applicants were invited for an interview, but only a few came.",
+          "Not one of the two hundred applicants was invited for an interview.",
+          "Only a few of the applicants who were interviewed were accepted."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: only a handful = קומץ בלבד. אם מעטים הוזמנו, הרוב הגדול לא הוזמן.",
+          "משנה את הכמות: מאתיים הגישו מועמדות, ורק מעטים הוזמנו.",
+          "מקצין: מעטים כן הוזמנו.",
+          "המקור עוסק בהזמנה לריאיון, לא בקבלה אחריו."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-medium-5",
+    "type": "restatement",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "rs-medium-5-q1",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The library extended its opening hours so that students could study there at night.",
+        "options": [
+          "Because students no longer studied there at night, the library now closes earlier.",
+          "Although the library now stays open longer, students may not study there at night.",
+          "To enable students to study there at night, the library now stays open longer.",
+          "Students studied in the library at night until it changed its opening hours."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הפוך: שעות הפתיחה הוארכו, לא קוצרו.",
+          "סותר את המטרה: ההארכה נועדה לאפשר זאת.",
+          "נכון: so that = כדי ש. מטרת ההארכה היא לאפשר לימוד בלילה.",
+          "הופך את הסדר: הלימוד בלילה התאפשר בעקבות השינוי."
+        ]
+      },
+      {
+        "id": "rs-medium-5-q2",
+        "type": "restatement",
+        "level": "medium",
+        "text": "Contrary to what many people believe, bats are not blind.",
+        "options": [
+          "Many people are wrong to think that bats cannot see.",
+          "Many people are wrong to think that bats can see.",
+          "Many people do not believe that some bats are blind.",
+          "Many people know that most bats are able to see."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: רבים מאמינים שעטלפים עיוורים, והם טועים.",
+          "הפוך: האמונה הרווחת היא שהעטלפים אינם רואים.",
+          "המקור קובע שעטלפים אינם עיוורים, ולא שחלקם כן.",
+          "הפוך: רבים דווקא אינם יודעים זאת."
+        ]
+      },
+      {
+        "id": "rs-medium-5-q3",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The bridge, which was meant to be temporary, is still in use fifty years later.",
+        "options": [
+          "After being used for fifty years, the bridge was replaced by a temporary one.",
+          "The bridge was intended to last fifty years, and it is still in use today.",
+          "Although it is fifty years old, the bridge is only now being used.",
+          "Although it was not intended to last, the bridge is still used after fifty years."
+        ],
+        "correct": 3,
+        "explanation": [
+          "סותר: הגשר עדיין בשימוש ולא הוחלף.",
+          "סותר: הכוונה הייתה לגשר זמני.",
+          "סותר: still = עדיין, כלומר השימוש נמשך כל הזמן.",
+          "נכון: meant to be temporary = לא נועד להחזיק מעמד, ובכל זאת הוא בשימוש."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-medium-6",
+    "type": "restatement",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "rs-medium-6-q1",
+        "type": "restatement",
+        "level": "medium",
+        "text": "Rather than cancel the concert, the organizers moved it to a smaller hall.",
+        "options": [
+          "The organizers did not cancel the concert but transferred it to a smaller hall.",
+          "The organizers canceled the concert because the hall they had chosen was too small.",
+          "The organizers would have preferred canceling the concert to moving it.",
+          "The organizers moved the concert to a smaller hall but later canceled it."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: rather than = במקום. הקונצרט לא בוטל אלא הועבר.",
+          "סותר: הקונצרט לא בוטל.",
+          "מלכודת: rather than מתאר כאן מה לא נעשה, ולא העדפה של המארגנים.",
+          "מוסיף ביטול מאוחר שאינו במקור."
+        ]
+      },
+      {
+        "id": "rs-medium-6-q2",
+        "type": "restatement",
+        "level": "medium",
+        "text": "You need not bring your own equipment, although you are welcome to do so.",
+        "options": [
+          "Bringing your own equipment is required but not enough.",
+          "You must not bring your own equipment without permission.",
+          "Bringing your own equipment is allowed but not required.",
+          "You are welcome only if you bring your own equipment."
+        ],
+        "correct": 2,
+        "explanation": [
+          "סותר: need not שולל חובה.",
+          "מלכודת: need not = לא חייבים, ולא must not = אסור.",
+          "נכון: need not = אין צורך, welcome to = מוזמנים. כלומר מותר ולא חובה.",
+          "הופך את הרשות לתנאי."
+        ]
+      },
+      {
+        "id": "rs-medium-6-q3",
+        "type": "restatement",
+        "level": "medium",
+        "text": "Hardly anyone who attended the lecture understood the speaker's main point.",
+        "options": [
+          "Almost no one came to the lecture, as the speaker was hard to understand.",
+          "Almost no one in the audience grasped the speaker's main point.",
+          "Almost everyone in the audience grasped the speaker's main point.",
+          "Almost everyone at the lecture felt that the speaker had no main point."
+        ],
+        "correct": 1,
+        "explanation": [
+          "מיעוט המבינים אינו מיעוט המגיעים. לא נאמר שבאו מעטים.",
+          "נכון: hardly anyone = כמעט אף אחד. כמעט איש מהקהל לא הבין את העיקר.",
+          "הפוך מ-hardly anyone.",
+          "הייתה נקודה מרכזית, אך הקהל לא הבין אותה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-hard-3",
+    "type": "restatement",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "rs-hard-3-q1",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The theory's elegance should not be mistaken for evidence of its truth.",
+        "options": [
+          "The fact that the theory is elegant suggests that it is false.",
+          "The fact that the theory is elegant does not show that it is true.",
+          "The theory is not elegant enough to be accepted as true.",
+          "The evidence for the theory is less elegant than the theory itself."
+        ],
+        "correct": 1,
+        "explanation": [
+          "מקצין: המקור אינו טוען שהתאוריה שגויה.",
+          "נכון: אין לבלבל בין אלגנטיות לבין ראיה לנכונות.",
+          "המקור מודה שהתאוריה אלגנטית, ואינו מודד אם היא אלגנטית מספיק.",
+          "המקור אינו משווה בין הראיות לתאוריה."
+        ]
+      },
+      {
+        "id": "rs-hard-3-q2",
+        "type": "restatement",
+        "level": "hard",
+        "text": "Nothing short of a complete redesign will make the engine safe.",
+        "options": [
+          "The engine will be safe even if it is not completely redesigned.",
+          "The engine will not be safe even if it is completely redesigned.",
+          "The engine will be completely safe after a few small changes.",
+          "The engine will be safe only if it is completely redesigned."
+        ],
+        "correct": 3,
+        "explanation": [
+          "סותר: פחות מתכנון מחדש מלא אינו מספיק.",
+          "סותר: תכנון מחדש מלא כן יהפוך את המנוע לבטוח.",
+          "סותר: שינויים קטנים הם בדיוק מה שאינו מספיק.",
+          "נכון: nothing short of = שום דבר פחות מ. רק תכנון מחדש מלא יועיל."
+        ]
+      },
+      {
+        "id": "rs-hard-3-q3",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The minister stopped short of calling the policy a failure.",
+        "options": [
+          "The minister put an end to the policy because it had been a failure.",
+          "The minister asked others to stop calling the policy a failure.",
+          "The minister came close to calling the policy a failure but did not do so.",
+          "The minister briefly stated that the policy had been a failure."
+        ],
+        "correct": 2,
+        "explanation": [
+          "מלכודת: stopped אינו מתאר כאן את הפסקת המדיניות.",
+          "המקור מתאר את דברי השר עצמו, לא בקשה מאחרים.",
+          "נכון: stopped short of = כמעט עשה, אך נמנע מהצעד האחרון.",
+          "מלכודת: short אינו \"בקצרה\", והשר לא אמר זאת."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-hard-4",
+    "type": "restatement",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "rs-hard-4-q1",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The discovery owed as much to luck as to careful planning.",
+        "options": [
+          "Luck and careful planning contributed equally to the discovery.",
+          "Luck, rather than careful planning, was responsible for the discovery.",
+          "Careful planning led to the discovery in spite of bad luck.",
+          "Luck contributed less to the discovery than careful planning did."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: as much to X as to Y = באותה מידה לשני הגורמים.",
+          "סותר: גם לתכנון היה חלק שווה.",
+          "המזל במקור סייע לתגלית, ולא הפריע לה.",
+          "סותר את השוויון בין שני הגורמים."
+        ]
+      },
+      {
+        "id": "rs-hard-4-q2",
+        "type": "restatement",
+        "level": "hard",
+        "text": "Few would dispute that the reform was necessary; whether it was carried out wisely is another matter.",
+        "options": [
+          "Few people think that the reform was needed, and even fewer that it was implemented well.",
+          "It is widely agreed that the reform was both needed and implemented well.",
+          "It is widely agreed that the reform was needed, but not that it was implemented well.",
+          "The reform was implemented so badly that few people now consider it necessary."
+        ],
+        "correct": 2,
+        "explanation": [
+          "מלכודת: few would dispute = מעטים יחלקו, ולא מעטים מסכימים.",
+          "מתעלם מהספק לגבי הביצוע.",
+          "נכון: מעטים יחלקו על הצורך, כלומר יש הסכמה רחבה. is another matter מטיל ספק בביצוע.",
+          "המקור מפריד בין הצורך לביצוע, ואינו קושר ביניהם."
+        ]
+      },
+      {
+        "id": "rs-hard-4-q3",
+        "type": "restatement",
+        "level": "hard",
+        "text": "Seldom has so short a book had so lasting an influence.",
+        "options": [
+          "Like most short books, this one did not have an enduring influence.",
+          "It is unusual for a book as brief as this one to have such an enduring influence.",
+          "The influence of the book proved to be as brief as the book itself.",
+          "The book would have had a more enduring influence if it had been longer."
+        ],
+        "correct": 1,
+        "explanation": [
+          "סותר: לספר הזה דווקא הייתה השפעה מתמשכת.",
+          "נכון: seldom = לעיתים נדירות. נדיר שספר כה קצר ישפיע לאורך זמן כה רב.",
+          "סותר: ההשפעה הייתה lasting, מתמשכת.",
+          "מוסיף השערה שאינה במקור."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-hard-5",
+    "type": "restatement",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "rs-hard-5-q1",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The law applies to all companies, regardless of size, save those owned by the state.",
+        "options": [
+          "Large companies are the only ones to which the law does not apply.",
+          "The law was passed in order to save companies owned by the state.",
+          "The law applies to companies of every size, including those owned by the state.",
+          "State-owned companies are the only ones to which the law does not apply."
+        ],
+        "correct": 3,
+        "explanation": [
+          "regardless of size = ללא קשר לגודל, ולכן הגודל אינו משנה.",
+          "מלכודת: save כאן פירושו \"למעט\", ולא \"להציל\".",
+          "סותר: החברות הממשלתיות הן היוצאות מן הכלל.",
+          "נכון: save = למעט. החוק חל על כולן חוץ מחברות ממשלתיות."
+        ]
+      },
+      {
+        "id": "rs-hard-5-q2",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The editor could not have been unaware of the error.",
+        "options": [
+          "The editor must have known about the error.",
+          "The editor could not have known about the error.",
+          "The editor may not have noticed the error.",
+          "The editor was unable to correct the error."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: שלילה כפולה. לא ייתכן שלא ידע, כלומר בוודאי ידע.",
+          "מתעלם מהשלילה שב-unaware, ולכן מקבל משמעות הפוכה.",
+          "סותר: המקור שולל את האפשרות שהעורך לא שם לב.",
+          "המקור עוסק בידיעה על הטעות, לא בתיקונה."
+        ]
+      },
+      {
+        "id": "rs-hard-5-q3",
+        "type": "restatement",
+        "level": "hard",
+        "text": "Popular as the medicine was, its benefits were never demonstrated.",
+        "options": [
+          "Because the medicine was popular, its benefits were never questioned.",
+          "Although the medicine was popular, it was never shown to be beneficial.",
+          "As the medicine was never popular, its benefits remained unknown.",
+          "The medicine was popular until it was shown to have no benefits."
+        ],
+        "correct": 1,
+        "explanation": [
+          "המבנה מציין ניגוד ולא סיבה, ולא נאמר שאיש לא הטיל ספק.",
+          "נכון: popular as it was = אף על פי שהייתה פופולרית. ובכל זאת תועלתה לא הוכחה.",
+          "סותר: התרופה כן הייתה פופולרית.",
+          "never demonstrated = לא הוכח שהיא מועילה, ולא הוכח שאינה מועילה. גם לא נאמר שהפופולריות פסקה."
+        ]
+      }
+    ]
   }
 ]

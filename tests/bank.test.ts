@@ -9,10 +9,10 @@ const countSets = (type: string, level: string) =>
 describe('question bank', () => {
   it('has the planned number of sets', () => {
     const count = (type: string) => ['easy', 'medium', 'hard'].map((level) => countSets(type, level));
-    expect(count('sentence-completion')).toEqual([2, 3, 2]);
-    expect(count('restatement')).toEqual([2, 2, 2]);
-    expect(count('reading')).toEqual([1, 1, 1]);
-    expect(questions).toHaveLength(61);
+    expect(count('sentence-completion')).toEqual([5, 7, 5]);
+    expect(count('restatement')).toEqual([5, 6, 5]);
+    expect(count('reading')).toEqual([3, 3, 3]);
+    expect(questions).toHaveLength(161);
   });
 
   it('spreads correct answers over all four positions', () => {
@@ -28,6 +28,15 @@ describe('question bank', () => {
       q.options.every((o, i) => i === q.correct || o.length < q.options[q.correct].length),
     );
     expect(longest.length / questions.length).toBeLessThan(0.4);
+  });
+
+  it('does not repeat questions, or the words that Sentence Completion tests', () => {
+    const unique = (items: string[]) => expect(new Set(items).size).toBe(items.length);
+    const ofType = (type: string) => questions.filter((q) => q.type === type);
+    unique(ofType('restatement').map((q) => q.text));
+    unique(ofType('sentence-completion').map((q) => q.text));
+    unique(ofType('sentence-completion').map((q) => q.options[q.correct]));
+    unique(BANK.flatMap((s) => (s.passage ? [s.passage.title] : [])));
   });
 
   it('has passages of about 200-350 words', () => {

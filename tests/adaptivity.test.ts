@@ -63,17 +63,22 @@ describe('no repeats within an attempt', () => {
 });
 
 describe('choosing sets across attempts', () => {
+  const mediumSets = BANK.filter((s) => s.type === 'sentence-completion' && s.level === 'medium').map(
+    (s) => s.id,
+  );
   const pick = (seen: string[], used: string[] = []) =>
     pickSet(BANK, 'sentence-completion', 'medium', used, seen, () => 0).id;
 
   it('prefers a set that was not seen before', () => {
-    expect(pick(['sc-medium-1', 'sc-medium-3'])).toBe('sc-medium-2');
+    const seen = mediumSets.filter((id) => id !== 'sc-medium-2');
+    expect(pick(seen)).toBe('sc-medium-2');
   });
   it('falls back to the least recently seen set', () => {
-    expect(pick(['sc-medium-3', 'sc-medium-1', 'sc-medium-2'])).toBe('sc-medium-3');
+    const others = mediumSets.filter((id) => id !== 'sc-medium-3');
+    expect(pick(['sc-medium-3', ...others])).toBe('sc-medium-3');
   });
   it('falls back to the closest level when the wanted one is used up', () => {
-    const id = pick([], ['sc-medium-1', 'sc-medium-2', 'sc-medium-3']);
+    const id = pick([], mediumSets);
     expect(id).toMatch(/^sc-(easy|hard)-/);
   });
   it('keeps the current section playable after a fallback', () => {
