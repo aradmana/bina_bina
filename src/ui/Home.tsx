@@ -14,6 +14,8 @@ import { navigate } from './useRoute';
 const QUESTIONS = EXAM_SECTIONS.reduce((sum, s) => sum + s.questionCount, 0);
 const MINUTES = EXAM_SECTIONS.reduce((sum, s) => sum + s.minutes, 0);
 
+const CONTACT_PAGE = 'https://github.com/aradmana/bina_bina/issues/new';
+
 export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam }) {
   const [dialog, setDialog] = useState<'start' | 'discard' | null>(null);
   const history = loadHistory();
@@ -120,13 +122,38 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
         </section>
 
         <footer className="disclaimer">
-          <h2>כדאי לדעת</h2>
+          <h2>חשוב לדעת</h2>
           <ul>
             <li>
-              זה כלי תרגול לא רשמי. הוא אינו קשור למרכז הארצי לבחינות ולהערכה (מאל״ו) ואינו מאושר על ידו.
+              <strong>פרויקט אישי.</strong> האתר נבנה לצורכי לימוד ותרגול. הוא חינמי, בלי פרסומות וללא
+              מטרות רווח.
             </li>
-            <li>השאלות וההסברים נכתבו על ידי בינה מלאכותית, וייתכנו בהם טעויות.</li>
-            <li>התוצאות נשמרות רק במכשיר הזה ולא נשלחות לשום מקום.</li>
+            <li>
+              <strong>לא רשמי.</strong> האתר אינו קשור למרכז הארצי לבחינות ולהערכה (מאל״ו) ואינו מאושר על
+              ידו. השם ״אמירנט״ מופיע כאן רק כדי לתאר את המבחן שמתכוננים אליו.
+            </li>
+            <li>
+              <strong>השאלות.</strong> השאלות וההסברים נכתבו במיוחד לאתר על ידי בינה מלאכותית. אלה אינן
+              שאלות ממבחנים אמיתיים, וייתכנו בהן טעויות.
+            </li>
+            <li>
+              <strong>הציון.</strong> הציון בסימולציה הוא הערכה בלבד, ואינו מנבא את הציון במבחן.
+            </li>
+            <li>
+              <strong>אחריות.</strong> האתר ניתן לשימוש כמות שהוא, והשימוש בו הוא באחריות המשתמשים. אין
+              התחייבות לדיוק, לזמינות או לתוצאה במבחן. המידע הקובע הוא רק זה שמפרסם מאל״ו.
+            </li>
+            <li>
+              <strong>פרטיות.</strong> אין הרשמה, והתוצאות נשמרות רק במכשיר הזה. האתר מאוחסן ב-GitHub,
+              שעשויה לרשום פרטים טכניים כמו כתובת IP.
+            </li>
+            <li>
+              <strong>טעות או פגיעה בזכויות?</strong> אפשר{' '}
+              <a href={CONTACT_PAGE} target="_blank" rel="noreferrer">
+                לפנות דרך GitHub
+              </a>{' '}
+              (נדרש חשבון, והפנייה גלויה לכולם). תוכן בעייתי יתוקן או יוסר.
+            </li>
           </ul>
           <ShareButton />
         </footer>

@@ -77,8 +77,10 @@ push to `main`, so pushing publishes: ask the owner before pushing.
 - Never rename or delete question sets: a saved attempt refers to them by id, and an active attempt
   with a missing set is discarded.
 - Nothing private in the repository: no secrets, no local paths, no personal details, no PROMPT.md.
-- The home screen says that this is unofficial, that questions are AI-written and may contain
-  mistakes, and that results stay on the device.
+- The home screen notes say: personal non-profit project, unofficial, AI-written questions that may
+  contain mistakes, estimated score, no warranty, privacy (results stay on the device; GitHub hosts
+  the site), and how to report a problem. Keep them true when features change (for example ads,
+  analytics or accounts).
 
 ## Question bank rules
 - Original questions only. Never copy or closely paraphrase NITE or prep companies.
