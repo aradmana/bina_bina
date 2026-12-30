@@ -12,7 +12,6 @@ import type { Exam } from './useExam';
 import { navigate } from './useRoute';
 
 const QUESTIONS = EXAM_SECTIONS.reduce((sum, s) => sum + s.questionCount, 0);
-const BANK_SIZE = BANK.reduce((sum, set) => sum + set.questions.length, 0);
 const MINUTES = EXAM_SECTIONS.reduce((sum, s) => sum + s.minutes, 0);
 
 const CONTACT_PAGE = 'https://github.com/aradmana/bina_bina/issues/new';
@@ -39,8 +38,9 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
               <SettingsButton {...settingsProps} />
             </div>
           </div>
-          <h1>סימולציות ותרגול למבחן אמירנט</h1>
-          <p>{BANK_SIZE} שאלות באנגלית, עם הסבר בעברית לכל תשובה. בחינם ובלי הרשמה.</p>
+          <h1>מבחן אמירנט</h1>
+          <p className="subtitle">סימולציות ותרגול</p>
+          <p>מאות שאלות באנגלית עם הסברים בעברית. אתר חינמי ולא רשמי, בלי הרשמה.</p>
         </div>
       </header>
 
