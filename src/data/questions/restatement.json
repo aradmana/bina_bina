@@ -1,0 +1,386 @@
+[
+  {
+    "id": "rs-easy-1",
+    "type": "restatement",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "rs-easy-1-q1",
+        "type": "restatement",
+        "level": "easy",
+        "text": "The library is open every day except Friday.",
+        "options": [
+          "The library is open only on Fridays.",
+          "The library is closed every day but Friday.",
+          "Friday is the only day when the library is closed.",
+          "The library is closed on Friday and on one other day."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הפוך: only on Fridays אומר שפתוח רק בשישי.",
+          "הפוך: every day but Friday = כל יום חוץ משישי, אבל כאן נאמר סגור ולא פתוח.",
+          "נכון: פתוח בכל יום חוץ מיום שישי, כלומר שישי הוא היום היחיד שבו סגור.",
+          "מוסיף יום סגירה נוסף שלא קיים במשפט המקורי."
+        ]
+      },
+      {
+        "id": "rs-easy-1-q2",
+        "type": "restatement",
+        "level": "easy",
+        "text": "Dana was too tired to finish the book.",
+        "options": [
+          "Dana did not finish the book because she was very tired.",
+          "Dana finished the book although she was very tired.",
+          "Dana was very tired because she had finished the book.",
+          "Dana did not finish the book because it was very long."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: too tired to finish = עייפה מכדי לסיים, כלומר לא סיימה בגלל העייפות.",
+          "שגוי: לפי המקור היא לא סיימה את הספר.",
+          "הופך סיבה ותוצאה, וגם טוען שסיימה.",
+          "משנה את הסיבה: העייפות עצרה אותה, לא אורך הספר."
+        ]
+      },
+      {
+        "id": "rs-easy-1-q3",
+        "type": "restatement",
+        "level": "easy",
+        "text": "If you do not water this plant every day, it will die.",
+        "options": [
+          "This plant will die if it gets water every day.",
+          "This plant needs water every day in order to live.",
+          "This plant can live for many days without water.",
+          "This plant died because nobody watered it."
+        ],
+        "correct": 1,
+        "explanation": [
+          "הפוך: הצמח ימות אם לא ישקו אותו, לא אם ישקו.",
+          "נכון: בלי השקיה יומית הצמח ימות, כלומר השקיה יומית הכרחית לחייו.",
+          "סותר את המקור, שלפיו השקיה נחוצה בכל יום.",
+          "המקור מתאר תנאי כללי, לא אירוע שכבר קרה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-easy-2",
+    "type": "restatement",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "rs-easy-2-q1",
+        "type": "restatement",
+        "level": "easy",
+        "text": "My new apartment is smaller than my old one, but it is closer to work.",
+        "options": [
+          "My old apartment was smaller but closer to work.",
+          "My new apartment is both bigger and closer to work.",
+          "I moved because my old apartment was far from work.",
+          "My old apartment was bigger but farther from work."
+        ],
+        "correct": 3,
+        "explanation": [
+          "הופך בין הדירות: החדשה היא הקטנה והקרובה.",
+          "שגוי: הדירה החדשה קטנה יותר, לא גדולה יותר.",
+          "מוסיף סיבה למעבר שלא נאמרה במקור.",
+          "נכון: אם החדשה קטנה וקרובה יותר, הישנה הייתה גדולה ורחוקה יותר."
+        ]
+      },
+      {
+        "id": "rs-easy-2-q2",
+        "type": "restatement",
+        "level": "easy",
+        "text": "Tom called his sister before he left the office.",
+        "options": [
+          "Tom called his sister after he had left the office.",
+          "Tom left the office after he had called his sister.",
+          "Tom left the office because his sister had called him.",
+          "Tom did not leave the office until his sister called him."
+        ],
+        "correct": 1,
+        "explanation": [
+          "הופך את סדר האירועים.",
+          "נכון: קודם התקשר ואחר כך יצא. אותו סדר, במילים אחרות.",
+          "מוסיף קשר סיבתי, וגם מחליף מי התקשר למי.",
+          "מחליף מי התקשר למי: במקור טום התקשר לאחותו."
+        ]
+      },
+      {
+        "id": "rs-easy-2-q3",
+        "type": "restatement",
+        "level": "easy",
+        "text": "All of the students except Maya passed the exam.",
+        "options": [
+          "Maya was the only student who did not pass the exam.",
+          "Maya was the only student who passed the exam.",
+          "Maya and all of the other students passed the exam.",
+          "Maya and a few other students did not pass the exam."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: כולם עברו חוץ ממאיה, כלומר היא היחידה שלא עברה.",
+          "הפוך: כל האחרים עברו, ומאיה לא.",
+          "שגוי: מאיה לא עברה.",
+          "משנה את הכמות: רק מאיה לא עברה, בלי תלמידים נוספים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-medium-1",
+    "type": "restatement",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "rs-medium-1-q1",
+        "type": "restatement",
+        "level": "medium",
+        "text": "Had the shipment arrived on time, the experiment would not have been postponed.",
+        "options": [
+          "The experiment was delayed even though the shipment came on time.",
+          "The experiment was delayed because the shipment came late.",
+          "The shipment came late, but the experiment began as planned.",
+          "The shipment came late because the experiment had been delayed."
+        ],
+        "correct": 1,
+        "explanation": [
+          "שגוי: לפי המקור המשלוח לא הגיע בזמן.",
+          "נכון: תנאי היפותטי בעבר (Had... arrived). במציאות המשלוח איחר, ולכן הניסוי נדחה.",
+          "שגוי: לפי המקור הניסוי כן נדחה.",
+          "הופך סיבה ותוצאה."
+        ]
+      },
+      {
+        "id": "rs-medium-1-q2",
+        "type": "restatement",
+        "level": "medium",
+        "text": "Few of the island's residents object to the new ferry schedule.",
+        "options": [
+          "A few of the island's residents proposed a new ferry schedule.",
+          "Most of the island's residents are against the new ferry schedule.",
+          "None of the island's residents is against the new ferry schedule.",
+          "Most of the island's residents do not oppose the new ferry schedule."
+        ],
+        "correct": 3,
+        "explanation": [
+          "object to = להתנגד ל, לא propose = להציע.",
+          "הפוך: רק מעטים מתנגדים.",
+          "מקצין: מעטים אינם אפס.",
+          "נכון: few (בלי a) = מעטים בלבד. אם מעטים מתנגדים, הרוב אינם מתנגדים."
+        ]
+      },
+      {
+        "id": "rs-medium-1-q3",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The drought damaged the region's wheat crop far more severely than its olive trees.",
+        "options": [
+          "The region's olive trees suffered much less from the drought than its wheat did.",
+          "The region's wheat was ruined by the drought, but its olive trees were not harmed at all.",
+          "The region's wheat and olive trees were damaged by the drought to the same extent.",
+          "The region's farmers grew far more wheat than olives before the drought."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: החיטה נפגעה הרבה יותר, כלומר עצי הזית נפגעו הרבה פחות.",
+          "מקצין: גם עצי הזית נפגעו, רק פחות.",
+          "שגוי: מידת הנזק הייתה שונה מאוד.",
+          "ההשוואה במקור היא בין הנזקים, לא בין כמויות הגידול."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-medium-2",
+    "type": "restatement",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "rs-medium-2-q1",
+        "type": "restatement",
+        "level": "medium",
+        "text": "Not until the archives were opened did historians realize how widespread the practice had been.",
+        "options": [
+          "Historians opened the archives because they knew how widespread the practice had been.",
+          "Even after the archives were opened, historians did not realize how common the practice had been.",
+          "Historians understood the extent of the practice only after the archives were opened.",
+          "The practice became widespread only after historians had opened the archives."
+        ],
+        "correct": 2,
+        "explanation": [
+          "שגוי: הידיעה באה אחרי הפתיחה, ולא הייתה הסיבה לה.",
+          "שגוי: אחרי הפתיחה ההיסטוריונים דווקא הבינו.",
+          "נכון: not until... did = רק לאחר ש. ההבנה הגיעה רק עם פתיחת הארכיונים.",
+          "מה שהשתנה הוא ההבנה של ההיסטוריונים, לא תפוצת הנוהג."
+        ]
+      },
+      {
+        "id": "rs-medium-2-q2",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The medicine is effective only if it is taken with food.",
+        "options": [
+          "Whether or not it is taken with food, the medicine works.",
+          "When taken without food, the medicine does not work.",
+          "Anyone who takes the medicine with food is sure to recover.",
+          "The medicine works best when it is taken without food."
+        ],
+        "correct": 1,
+        "explanation": [
+          "שגוי: האוכל הוא תנאי הכרחי ליעילות.",
+          "נכון: only if = תנאי הכרחי. בלי אוכל התרופה אינה יעילה.",
+          "מוגזם: יעילות התרופה אינה הבטחה שכל אחד יחלים.",
+          "הפוך: בלי אוכל היא אינה יעילה כלל."
+        ]
+      },
+      {
+        "id": "rs-medium-2-q3",
+        "type": "restatement",
+        "level": "medium",
+        "text": "Despite its modest budget, the film attracted larger audiences than many expensive productions.",
+        "options": [
+          "Because its budget was small, the film drew fewer viewers than many costly films.",
+          "The film cost more to make than many productions that drew larger audiences.",
+          "Although it was made with little money, the film drew more viewers than any other film.",
+          "Although it was made with little money, the film drew more viewers than many costly films."
+        ],
+        "correct": 3,
+        "explanation": [
+          "שגוי: הסרט משך יותר צופים, לא פחות, והקשר הוא ניגוד ולא סיבה.",
+          "שגוי: תקציב הסרט היה נמוך.",
+          "מקצין: יותר מהפקות יקרות רבות (many), לא יותר מכל סרט אחר.",
+          "נכון: despite = although. תקציב צנוע, ובכל זאת קהל גדול יותר מזה של הפקות יקרות רבות."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-hard-1",
+    "type": "restatement",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "rs-hard-1-q1",
+        "type": "restatement",
+        "level": "hard",
+        "text": "It was not the cost of the project but its uncertain benefits that led the council to reject it.",
+        "options": [
+          "The council turned down the project both because it was expensive and because its advantages were doubtful.",
+          "The council turned down the project because its advantages were doubtful, not because it was expensive.",
+          "The council approved the project in spite of its cost, since its advantages were beyond doubt.",
+          "The council considered the project worthwhile but rejected it because of its cost."
+        ],
+        "correct": 1,
+        "explanation": [
+          "שגוי: המקור שולל במפורש את העלות כסיבה.",
+          "נכון: not X but Y. הסיבה לדחייה היא התועלת המפוקפקת, לא העלות.",
+          "שגוי: הפרויקט נדחה, והתועלת לא הייתה ודאית.",
+          "הופך את הסיבות: העלות אינה הסיבה, והתועלת הוטלה בספק."
+        ]
+      },
+      {
+        "id": "rs-hard-1-q2",
+        "type": "restatement",
+        "level": "hard",
+        "text": "No other factor contributed as much to the town's decline as the closing of the harbor.",
+        "options": [
+          "The closing of the harbor was the only cause of the town's decline.",
+          "The town's decline was the main reason for the closing of the harbor.",
+          "The closing of the harbor did no more harm to the town than other factors did.",
+          "The closing of the harbor was the main cause of the town's decline."
+        ],
+        "correct": 3,
+        "explanation": [
+          "מקצין: היו גם גורמים אחרים, אך הם תרמו פחות.",
+          "הופך סיבה ותוצאה.",
+          "שגוי: לסגירת הנמל הייתה ההשפעה הגדולה ביותר.",
+          "נכון: אף גורם אחר לא תרם באותה מידה, כלומר זה הגורם העיקרי."
+        ]
+      },
+      {
+        "id": "rs-hard-1-q3",
+        "type": "restatement",
+        "level": "hard",
+        "text": "Unless the data are independently verified, the journal will not publish the findings.",
+        "options": [
+          "The journal requires independent verification of the data before it will publish the findings.",
+          "The journal will publish the findings even if the data are not independently verified.",
+          "The journal refused to publish the findings because the data had proved to be false.",
+          "The data cannot be independently verified unless the journal publishes the findings."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: unless = אלא אם כן. אימות בלתי תלוי הוא תנאי הכרחי לפרסום.",
+          "סותר: בלי אימות לא יהיה פרסום.",
+          "המקור מתאר תנאי לעתיד, לא סירוב שקרה, ולא נאמר שהנתונים שגויים.",
+          "הופך את התנאי: הפרסום תלוי באימות, ולא האימות בפרסום."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-hard-2",
+    "type": "restatement",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "rs-hard-2-q1",
+        "type": "restatement",
+        "level": "hard",
+        "text": "Scarcely had the treaty been signed when both sides began to violate it.",
+        "options": [
+          "Both sides had been breaking the treaty for some time when it was finally signed.",
+          "Both sides hardly ever broke the treaty once it had been signed.",
+          "Both sides started breaking the treaty almost immediately after it was signed.",
+          "Both sides signed the treaty only after they had stopped fighting each other."
+        ],
+        "correct": 2,
+        "explanation": [
+          "שגוי בסדר הזמנים: ההפרות החלו אחרי החתימה.",
+          "מלכודת: scarcely כאן מציין זמן (בקושי נחתם), לא תדירות (כמעט לא הפרו).",
+          "נכון: scarcely had... when = ברגע ש. ההפרות החלו כמעט מייד לאחר החתימה.",
+          "מוסיף מידע על לחימה שאינו במקור, ומשמיט את ההפרות."
+        ]
+      },
+      {
+        "id": "rs-hard-2-q2",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The critic's praise of the novel was anything but unqualified.",
+        "options": [
+          "The critic praised the novel, but with reservations.",
+          "The critic praised the novel without any hesitation.",
+          "The critic was not qualified to judge the novel.",
+          "The critic found nothing in the novel to praise."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: anything but = כלל לא. unqualified = ללא סייג. כלומר השבח היה מסויג.",
+          "הפוך: זו המשמעות של unqualified praise, שהמקור שולל.",
+          "מלכודת: unqualified מתאר כאן את השבח (ללא סייג), לא את כישורי המבקר.",
+          "מקצין: היה שבח, אך הוא היה מסויג."
+        ]
+      },
+      {
+        "id": "rs-hard-2-q3",
+        "type": "restatement",
+        "level": "hard",
+        "text": "However persuasive the argument may seem, it rests on an assumption that has never been tested.",
+        "options": [
+          "The argument is convincing because its basic assumption has been tested.",
+          "The argument does not sound convincing, although its basic assumption was tested.",
+          "The argument will remain persuasive no matter how often its basic assumption is tested.",
+          "The argument sounds convincing, yet it depends on an untested assumption."
+        ],
+        "correct": 3,
+        "explanation": [
+          "שגוי: ההנחה מעולם לא נבדקה, והקשר הוא ניגוד ולא סיבה.",
+          "הופך את שני החלקים: הטיעון נראה משכנע, וההנחה לא נבדקה.",
+          "no matter how שייך כאן לבדיקות, אך במקור ההנחה כלל לא נבדקה.",
+          "נכון: however persuasive = משכנע ככל שיהיה. הטיעון נשמע משכנע, אך נשען על הנחה שלא נבדקה."
+        ]
+      }
+    ]
+  }
+]

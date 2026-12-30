@@ -1,0 +1,336 @@
+[
+  {
+    "id": "rc-easy-1",
+    "type": "reading",
+    "level": "easy",
+    "passage": {
+      "title": "Keeping Food Without a Refrigerator",
+      "paragraphs": [
+        "Today, most homes have a refrigerator, and we can keep milk, meat and vegetables for days without thinking about it. For thousands of years, however, people had no such machine. They still needed food in the winter, when nothing grew in the fields, and on long journeys. So they had to find other ways to keep food from going bad.",
+        "Food goes bad mainly because of very small living things, such as bacteria and mold. Like all living things, they need water. One of the oldest ways to keep food is therefore to dry it. In hot places, people put fruit, fish or meat in the sun and wind until most of the water was gone. Dried food was also light, so it was easy to carry.",
+        "In places with little sun, people often used salt. Salt pulls water out of food and makes it difficult for bacteria to grow. Salted fish could be kept for months, and sailors ate it on long trips at sea. For this reason, salt was very valuable, and cities that produced it could become rich.",
+        "Cold was useful too. In some areas, people cut ice from lakes in winter and stored it in special buildings with thick walls. The ice melted slowly, and some of it lasted until summer.",
+        "Most of us no longer need these methods, but we have not forgotten them. We still eat dried fruit and salted fish, not because we must, but because we like the way they taste."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-easy-1-q1",
+        "type": "reading",
+        "level": "easy",
+        "text": "What is the passage mainly about?",
+        "options": [
+          "How the first refrigerators were invented and used",
+          "How people kept food before there were refrigerators",
+          "Why sailors ate salted fish on long trips at sea",
+          "Why dried food is better for us than fresh food"
+        ],
+        "correct": 1,
+        "explanation": [
+          "המקרר מוזכר רק כפתיחה, ולא מוסבר כיצד הומצא.",
+          "נכון: כל פסקה מציגה שיטה לשימור מזון לפני עידן המקרר: ייבוש, מלח וקור.",
+          "זהו פרט אחד מהפסקה השלישית, לא הנושא המרכזי.",
+          "הקטע אינו משווה בין הערך הבריאותי של מזון מיובש וטרי."
+        ]
+      },
+      {
+        "id": "rc-easy-1-q2",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the second paragraph, why does drying keep food from going bad?",
+        "options": [
+          "Dried food is light and easy to carry.",
+          "The sun gives food a better taste.",
+          "The wind carries bacteria away from the food.",
+          "Bacteria and mold need water in order to live."
+        ],
+        "correct": 3,
+        "explanation": [
+          "הפרט נכון ומופיע בפסקה, אך הוא יתרון נוסף ולא הסיבה לשימור.",
+          "הטעם אינו מוזכר בפסקה השנייה.",
+          "הרוח מוזכרת כאמצעי לייבוש, לא להרחקת חיידקים.",
+          "נכון: החיידקים והעובש זקוקים למים, ולכן ייבוש מונע מהם לגדול."
+        ]
+      },
+      {
+        "id": "rc-easy-1-q3",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the third paragraph, salt was very valuable because it",
+        "options": [
+          "helped people keep food for a long time",
+          "could be found only in rich cities",
+          "was used by sailors to buy fish",
+          "made food dry faster in the sun"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: for this reason מתייחס ליכולת לשמור דג מלוח במשך חודשים.",
+          "הופך את הקשר: ערים התעשרו כי ייצרו מלח.",
+          "המלחים אכלו דג מלוח. לא נאמר ששילמו במלח.",
+          "המלח שימש דווקא במקומות שבהם היה מעט שמש."
+        ]
+      },
+      {
+        "id": "rc-easy-1-q4",
+        "type": "reading",
+        "level": "easy",
+        "text": "In the fourth paragraph, the word \"stored\" is closest in meaning to",
+        "options": [
+          "sold",
+          "broke",
+          "kept",
+          "found"
+        ],
+        "correct": 2,
+        "explanation": [
+          "sold = מכרו. אין בפסקה אזכור של מכירה.",
+          "broke = שברו. הקרח נשמר שלם ככל האפשר, ולא נשבר במבנים.",
+          "נכון: stored = אחסנו, שמרו. הקרח נשמר במבנים עם קירות עבים.",
+          "found = מצאו. הקרח נחתך מהאגמים, ולא נמצא במבנים."
+        ]
+      },
+      {
+        "id": "rc-easy-1-q5",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the last paragraph, why do many people still eat dried fruit and salted fish?",
+        "options": [
+          "They want to save money.",
+          "They do not have refrigerators.",
+          "They enjoy the taste.",
+          "They cannot buy fresh food."
+        ],
+        "correct": 2,
+        "explanation": [
+          "כסף אינו מוזכר בפסקה.",
+          "סותר את הפסקה: רובנו כבר לא זקוקים לשיטות האלה.",
+          "נכון: because we like the way they taste = כי אנחנו אוהבים את הטעם.",
+          "נאמר not because we must, כלומר לא מתוך הכרח."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-medium-1",
+    "type": "reading",
+    "level": "medium",
+    "passage": {
+      "title": "When Clocks Did Not Agree",
+      "paragraphs": [
+        "For most of history, there was no single answer to the question of what time it was. Each town set its clocks by the position of the sun, so that noon was the moment when the sun stood highest in the local sky. Because the sun reaches its highest point earlier in the east than in the west, clocks in two towns of the same country could differ by several minutes or more. This rarely troubled anyone. A traveler on foot or on horseback moved so slowly that the difference went unnoticed, and a visitor could simply adjust a watch on arrival.",
+        "The railway turned this harmless variety into a serious problem. Trains carried passengers across long distances in a few hours, and a timetable that used a different local time for every station was very difficult to follow. More importantly, trains moving in opposite directions often shared a single track. If their crews relied on clocks that did not agree, the result could be a fatal collision. In the 1840s, British railway companies therefore began to run their trains according to London time, and in 1883 the major railways of the United States and Canada divided the continent into time zones.",
+        "Not everyone welcomed the change. Some towns resented being told that their own noon was incorrect, and for years certain public clocks displayed two times: one for the railway and one for the town. To critics, the new system replaced a natural fact with a commercial convenience. Yet the advantages were hard to resist. Factories, telegraph offices and courts also needed a shared schedule, and standard time gradually spread from the station to the rest of society.",
+        "Today we tend to regard the time on our screens as something given by nature. In fact, it is an agreement, and a fairly recent one. The sun still reaches its highest point at a slightly different moment in towns to the east and west of us; we have merely decided to ignore it."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-medium-1-q1",
+        "type": "reading",
+        "level": "medium",
+        "text": "What is the main purpose of the passage?",
+        "options": [
+          "To argue that local time was better than standard time",
+          "To compare the history of British and American railways",
+          "To explain how and why shared time replaced local time",
+          "To describe how accidents on early railways were prevented"
+        ],
+        "correct": 2,
+        "explanation": [
+          "הקטע מציג את עמדת המבקרים אך אינו תומך בה.",
+          "הרכבות בשתי הארצות מוזכרות כשלבים בתהליך, בלי השוואה ביניהן.",
+          "נכון: הקטע עוקב אחר המעבר מזמן מקומי לזמן אחיד ומסביר את הסיבות לו.",
+          "תאונות הן רק אחת הסיבות לשינוי, לא נושא הקטע."
+        ]
+      },
+      {
+        "id": "rc-medium-1-q2",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the first paragraph, differences between local times rarely mattered before the railway because",
+        "options": [
+          "people traveled too slowly to notice them",
+          "few people outside large towns owned a watch",
+          "towns in the same country used the same time",
+          "the differences were never longer than a minute"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: נוסעים ברגל או על סוס נעו לאט כל כך שההבדל לא הורגש.",
+          "הקטע אינו אומר למי היה שעון. להפך, מוזכר מבקר שמכוון את שעונו.",
+          "סותר: לכל עיר היה זמן משלה.",
+          "סותר: ההבדל היה יכול להגיע לכמה דקות ואף יותר."
+        ]
+      },
+      {
+        "id": "rc-medium-1-q3",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the second paragraph, clocks that did not agree were dangerous mainly because",
+        "options": [
+          "passengers could easily board a train to the wrong town",
+          "drivers were forced to travel at very high speeds",
+          "stations could not print a timetable for every train",
+          "trains going in opposite directions could be on the same track"
+        ],
+        "correct": 3,
+        "explanation": [
+          "לא מוזכר בקטע, וגם אינו סכנת חיים.",
+          "הקטע מזכיר נסיעות של כמה שעות, אך לא נהגים שנאלצו למהר.",
+          "הבעיה בלוחות הזמנים הייתה קושי להתמצא בהם, והיא מתוארת כחשובה פחות.",
+          "נכון: רכבות בכיוונים מנוגדים חלקו מסילה אחת, ושעונים לא מתואמים עלולים לגרום להתנגשות."
+        ]
+      },
+      {
+        "id": "rc-medium-1-q4",
+        "type": "reading",
+        "level": "medium",
+        "text": "In the third paragraph, the word \"resented\" is closest in meaning to",
+        "options": [
+          "were proud of",
+          "were angry about",
+          "were confused by",
+          "were unaware of"
+        ],
+        "correct": 1,
+        "explanation": [
+          "were proud of = היו גאים ב. הפוך מהתנגדות.",
+          "נכון: resented = התרעמו על. הפסקה פותחת ב-Not everyone welcomed the change.",
+          "were confused by = היו מבולבלים מ. הפסקה מתארת התנגדות, לא בלבול.",
+          "were unaware of = לא היו מודעים ל. נאמר להם במפורש שהשעה שלהם שגויה."
+        ]
+      },
+      {
+        "id": "rc-medium-1-q5",
+        "type": "reading",
+        "level": "medium",
+        "text": "It can be inferred from the last paragraph that the author sees standard time as",
+        "options": [
+          "a human decision rather than a fact of nature",
+          "a mistake that towns should try to correct",
+          "an exact measure of the position of the sun",
+          "a temporary system that will soon be replaced"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: it is an agreement = זוהי הסכמה בין אנשים, ולא דבר שניתן מהטבע.",
+          "המחבר אינו קורא לבטל את הזמן האחיד.",
+          "הפוך: אנחנו מתעלמים מהמיקום המדויק של השמש.",
+          "הקטע אומר שההסכמה חדשה יחסית, לא שהיא זמנית."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-hard-1",
+    "type": "reading",
+    "level": "hard",
+    "passage": {
+      "title": "The Restorer's Dilemma",
+      "paragraphs": [
+        "A painting that has survived for several centuries is rarely the object its maker completed. Pigments fade, varnish darkens, and earlier owners may have had parts repainted to suit the taste of their day. The restorer who is asked to return such a work to its \"original state\" therefore faces a question that is less technical than philosophical: which of the painting's many states deserves to be called original?",
+        "One answer holds that the artist's intention is paramount. On this view, everything added by time or by later hands is an obstruction, and the restorer's duty is to remove it. The position has an appealing clarity, yet it presupposes that intentions can be recovered. Many artists left no record of them, and some may have anticipated the effects of aging, choosing colors that would mellow rather than remain as they first appeared. To strip away the signs of age in such a case may be to produce a painting that the artist never meant anyone to see.",
+        "The opposing view treats the work as a historical document. The darkened varnish and the clumsy repainting are evidence of how the object was used, valued and misunderstood, and removing them erases part of its biography. But this principle, too, becomes untenable when pushed to its limit. A picture hidden beneath layers of grime may be a faithful record of its own history and still fail to be a picture at all, since no one can make out what it depicts.",
+        "In practice, many conservators settle for a compromise whose guiding rule is reversibility. Whatever is added should be removable without harming the original material, and the intervention should be documented so that later specialists can distinguish it from what came before. The rule does not resolve the philosophical dispute; it concedes that the dispute may never be resolved. Its modesty is precisely its strength. Rather than claiming to have found the one true state of the painting, the restorer leaves the next generation free to disagree."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-hard-1-q1",
+        "type": "reading",
+        "level": "hard",
+        "text": "Which of the following best expresses the main idea of the passage?",
+        "options": [
+          "Restorers ought to follow the intention of the artist whenever possible.",
+          "Restoration involves choices that no single principle can settle.",
+          "Old paintings should be left untouched because dirt is part of their history.",
+          "Modern methods have turned restoration into a purely technical matter."
+        ],
+        "correct": 1,
+        "explanation": [
+          "זו רק הגישה הראשונה, והמחבר מצביע על חולשותיה.",
+          "נכון: הקטע מראה את המגבלות של שתי הגישות, ומסיים בפשרה שמודה שהמחלוקת אינה פתורה.",
+          "זו גרסה קיצונית של הגישה השנייה, שהמחבר מכנה untenable.",
+          "הפוך: השאלה מתוארת כפילוסופית יותר מאשר טכנית."
+        ]
+      },
+      {
+        "id": "rc-hard-1-q2",
+        "type": "reading",
+        "level": "hard",
+        "text": "The author mentions artists who chose colors that would \"mellow\" in order to show that",
+        "options": [
+          "many artists kept careful records of their intentions",
+          "the colors used by early artists faded faster than modern ones",
+          "a painting always becomes more beautiful as it grows older",
+          "removing signs of age may go against what the artist wanted"
+        ],
+        "correct": 3,
+        "explanation": [
+          "סותר: נאמר שאמנים רבים לא הותירו תיעוד.",
+          "אין בקטע השוואה בין צבעים ישנים לחדשים.",
+          "הכללה מוגזמת: מדובר רק באמנים מסוימים, ולא נטען שההתיישנות תמיד מייפה.",
+          "נכון: אם האמן תכנן את ההתיישנות, הסרת סימניה מייצרת ציור שלא התכוון שיראו."
+        ]
+      },
+      {
+        "id": "rc-hard-1-q3",
+        "type": "reading",
+        "level": "hard",
+        "text": "In the third paragraph, the word \"untenable\" is closest in meaning to",
+        "options": [
+          "impossible to defend",
+          "difficult to notice",
+          "widely accepted",
+          "strictly enforced"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: untenable = שאי אפשר להחזיק בו או להגן עליו. הדוגמה שבהמשך מראה כיצד העיקרון קורס.",
+          "הבעיה אינה שקשה להבחין בעיקרון, אלא שהוא אינו סביר בקיצוניותו.",
+          "הפוך: But מציין הסתייגות מהעיקרון.",
+          "הקטע אינו עוסק באכיפה של העיקרון."
+        ]
+      },
+      {
+        "id": "rc-hard-1-q4",
+        "type": "reading",
+        "level": "hard",
+        "text": "The example of a picture hidden beneath layers of grime suggests that",
+        "options": [
+          "the history of a painting is lost once its surface becomes dirty",
+          "dirt protects the original material better than varnish does",
+          "preserving every trace of history can defeat the purpose of a painting",
+          "repainting does more damage to a picture than neglect does"
+        ],
+        "correct": 2,
+        "explanation": [
+          "הפוך: שכבות הלכלוך הן דווקא תיעוד נאמן של ההיסטוריה.",
+          "הקטע אינו משווה בין הגנת הלכלוך להגנת הלכה.",
+          "נכון: הציור משמר את תולדותיו, אך איש אינו רואה מה מצויר בו, ולכן הוא חדל לתפקד כציור.",
+          "הקטע אינו משווה בין נזקי צביעה מחדש להזנחה."
+        ]
+      },
+      {
+        "id": "rc-hard-1-q5",
+        "type": "reading",
+        "level": "hard",
+        "text": "It can be inferred that the author regards the rule of reversibility as",
+        "options": [
+          "a final solution to the debate about originality",
+          "an excuse for avoiding difficult decisions",
+          "a sensible response to a question that remains open",
+          "a victory for those who value history over intention"
+        ],
+        "correct": 2,
+        "explanation": [
+          "סותר: The rule does not resolve the philosophical dispute.",
+          "המחבר רואה בצניעות חוזק, לא התחמקות.",
+          "נכון: המחבר משבח את הצניעות של הכלל (its modesty is precisely its strength) ומודה שהמחלוקת נותרת פתוחה.",
+          "הכלל מתואר כפשרה בין הגישות, לא כניצחון של אחת מהן."
+        ]
+      }
+    ]
+  }
+]

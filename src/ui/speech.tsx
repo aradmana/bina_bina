@@ -1,0 +1,70 @@
+import { useEffect, useRef, useState } from 'react';
+import { BLANK } from '../data/schema';
+import type { Passage, Question } from '../logic/types';
+
+const supported = 'speechSynthesis' in window;
+
+export function questionToSpeech(question: Question): string {
+  const text = question.text.replace(BLANK, 'blank');
+  const options = question.options.map((option, i) => `${i + 1}. ${option.replace(/\.$/, '')}.`);
+  return [text, ...options].join('\n');
+}
+
+export function passageToSpeech(passage: Passage): string {
+  return [`${passage.title}.`, ...passage.paragraphs].join('\n');
+}
+
+/** Reads the selected text if there is any, otherwise the given text. A second tap stops. */
+export function ReadAloudButton({ text }: { text: string }) {
+  const [speaking, setSpeaking] = useState(false);
+  const selection = useRef('');
+
+  // Stop when the question changes or the screen closes.
+  useEffect(() => {
+    if (!supported) return;
+    return () => {
+      window.speechSynthesis.cancel();
+      setSpeaking(false);
+    };
+  }, [text]);
+
+  if (!supported) return null;
+
+  const toggle = () => {
+    window.speechSynthesis.cancel();
+    if (speaking) {
+      setSpeaking(false);
+      return;
+    }
+    // Chrome may cut off long utterances, so queue short pieces.
+    const pieces = (selection.current || text).split(/\n|(?<=[.?!])\s+(?=[A-Z"])/).filter(Boolean);
+    selection.current = '';
+    pieces.forEach((piece, i) => {
+      const utterance = new SpeechSynthesisUtterance(piece);
+      utterance.lang = 'en-US';
+      if (i === pieces.length - 1) {
+        utterance.onend = () => setSpeaking(false);
+        utterance.onerror = () => setSpeaking(false);
+      }
+      window.speechSynthesis.speak(utterance);
+    });
+    setSpeaking(true);
+  };
+
+  return (
+    <button
+      type="button"
+      className="button small"
+      dir="ltr"
+      title="Reads the selected text, or everything if nothing is selected"
+      // Remember the selection before the tap clears it.
+      onPointerDown={() => {
+        selection.current = window.getSelection()?.toString().trim() ?? '';
+      }}
+      onMouseDown={(event) => event.preventDefault()}
+      onClick={toggle}
+    >
+      {speaking ? '■ Stop' : '🔊 Read aloud'}
+    </button>
+  );
+}
