@@ -24,6 +24,8 @@ Six core sections, 23 questions, 39 minutes, in this order:
 | 6 | Sentence Completion | 4 | 4 |
 
 The real test then adds two short experimental sections or one 12-minute writing task.
+They cannot lower the score and can add up to 2 points. NITE announced gradual changes from 2027.
+`src/ui/ExamInfo.tsx` explains all this to users: when the format changes, update it and its check date.
 These are not built. Sections are configuration (`src/logic/examConfig.ts`) so they can be added.
 
 ## Exam rules

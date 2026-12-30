@@ -87,8 +87,9 @@ button:disabled { cursor: default; opacity: 0.45; }
 }
 .band-inner { max-width: 860px; margin: 0 auto; }
 .band-inner { position: relative; }
-.band .icon { position: absolute; top: 0; left: 0; background: transparent; border-color: rgb(255 255 255 / 0.45); }
-.band :focus-visible { outline-color: #ffffff; }
+.band-tools { display: flex; justify-content: flex-end; gap: 0.5rem; }
+.band-tools > button { background: transparent; border-color: rgb(255 255 255 / 0.45); }
+.band-tools > :focus-visible { outline-color: #ffffff; }
 .band h1 { margin: 0.25rem 0 0.6rem; }
 .band h1 span { display: block; }
 .app-name { width: fit-content; font-size: clamp(2.75rem, 13vw, 4.5rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; }
@@ -183,6 +184,14 @@ dialog {
 }
 dialog::backdrop { background: rgb(0 0 0 / 0.5); }
 dialog ul { padding-inline-start: 1.25rem; }
+dialog h3 { margin-top: 1.25rem; }
+.dialog-close { position: absolute; top: 0.75rem; left: 0.75rem; }
+dialog h2:has(+ .dialog-close) { padding-inline-end: 3rem; }
+.exam-table { width: 100%; border-collapse: collapse; font-size: min(1rem, 17px); }
+.exam-table th, .exam-table td { padding: 0.45rem 0.25rem; border-bottom: 1px solid var(--line); text-align: start; }
+.exam-table th { color: var(--muted); font-size: 0.875em; }
+dialog .notice { margin-top: 1.25rem; border-radius: 10px; }
+dialog .notice a { color: inherit; font-weight: 600; }
 
 /* Exam and practice: header and footer stay in place, only the panes scroll */
 .exam {
@@ -255,7 +264,8 @@ dialog ul { padding-inline-start: 1.25rem; }
 @media (min-width: 800px) {
   .band { padding-top: 2.25rem; padding-bottom: 7.5rem; }
   .home-body { margin-top: -5.5rem; }
-  .steps { display: block; position: absolute; left: 5rem; bottom: 0; width: 13rem; }
+  .band-tools { position: absolute; top: 0; left: 0; }
+  .steps { display: block; position: absolute; left: 13.5rem; bottom: 0; width: 13rem; }
   .modes { gap: 1.25rem; }
   .mode { padding: 1.6rem; }
   .mode h2 { font-size: 1.6rem; }

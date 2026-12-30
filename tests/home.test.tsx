@@ -28,6 +28,14 @@ it('explains the rules before a simulation starts', () => {
   expect(window.location.hash).toBe('');
 });
 
+it('explains the exam structure from a button', () => {
+  render(<App />);
+  fireEvent.click(button('מבנה המבחן'));
+  expect(screen.getAllByRole('row')).toHaveLength(1 + 6); // header + core sections
+  fireEvent.click(button('הבנתי'));
+  expect(screen.queryByRole('table')).toBeNull();
+});
+
 it('opens practice from the second card', () => {
   render(<App />);
   fireEvent.click(button('לבחירת נושא'));

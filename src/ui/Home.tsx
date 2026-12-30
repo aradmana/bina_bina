@@ -4,6 +4,7 @@ import { EXAM_SECTIONS } from '../logic/examConfig';
 import { estimateScore } from '../logic/scoring';
 import { loadHistory } from '../storage';
 import { Dialog } from './Dialog';
+import { ExamInfoButton } from './ExamInfo';
 import { formatDate } from './labels';
 import { SettingsButton, type SettingsProps } from './SettingsButton';
 import { ShareButton } from './ShareButton';
@@ -22,7 +23,10 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
     <div className="home">
       <header className="band">
         <div className="band-inner">
-          <SettingsButton {...settingsProps} />
+          <div className="band-tools">
+            <ExamInfoButton />
+            <SettingsButton {...settingsProps} />
+          </div>
           <h1>
             <span className="app-name" dir="ltr">Bina_Bina</span>
             <span className="purpose">הכנה למבחן אמירנט באנגלית</span>
