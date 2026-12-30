@@ -9,6 +9,7 @@
   --accent: #1f6f68;
   --on-accent: #ffffff;
   --accent-soft: #dfeeea;
+  --band: #1f6f68;
   --good: #22703a;
   --good-soft: #e3f3e6;
   --bad: #a83a32;
@@ -31,6 +32,7 @@
   --accent: #7cc7bc;
   --on-accent: #10201e;
   --accent-soft: #24403d;
+  --band: #1b4a46;
   --good: #86d199;
   --good-soft: #1f3626;
   --bad: #f09a90;
@@ -77,6 +79,63 @@ button:disabled { cursor: default; opacity: 0.45; }
 .button.danger { background: var(--bad); border-color: var(--bad); color: var(--bg); font-weight: 600; }
 .choices { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
 
+/* Home: a colored band with the title, and two cards that overlap its lower edge */
+.band {
+  background: var(--band);
+  color: #ffffff;
+  padding: calc(0.75rem + var(--safe-top)) calc(1rem + var(--safe-right)) 5.5rem calc(1rem + var(--safe-left));
+}
+.band-inner { max-width: 860px; margin: 0 auto; }
+.band-inner { position: relative; }
+.band .icon { position: absolute; top: 0; left: 0; background: transparent; border-color: rgb(255 255 255 / 0.45); }
+.band :focus-visible { outline-color: #ffffff; }
+.band h1 { margin: 0.25rem 0 0.6rem; }
+.band h1 span { display: block; }
+.app-name { width: fit-content; font-size: clamp(2.75rem, 13vw, 4.5rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; }
+.purpose { margin-top: 0.4rem; font-size: clamp(1.3rem, 5.5vw, 1.9rem); font-weight: 600; }
+.band p { margin: 0; text-wrap: balance; }
+.steps { display: none; fill: none; stroke: rgb(255 255 255 / 0.16); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.home-body {
+  position: relative;
+  max-width: calc(860px + 2rem);
+  margin: -4rem auto 0;
+  padding: 0 calc(1rem + var(--safe-right)) calc(2rem + var(--safe-bottom)) calc(1rem + var(--safe-left));
+}
+/* Side by side from 360px; larger text stacks them instead of squeezing */
+.modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); gap: 0.75rem; margin-bottom: 1rem; }
+.mode {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 1.1rem 0.9rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: 0 8px 24px rgb(10 40 38 / 0.14);
+}
+.mode h2 { font-size: 1.25rem; font-weight: 700; }
+.mode p { flex: 1; margin-bottom: 1rem; font-size: 0.9375rem; line-height: 1.5; color: var(--muted); }
+.mode .button { width: 100%; min-height: 48px; padding-inline: 0.4rem; }
+.mode .button::after { content: ''; position: absolute; inset: 0; border-radius: 18px; }
+.mode-visual { display: flex; align-items: center; justify-content: flex-end; height: 2.75rem; margin-bottom: 0.75rem; color: var(--accent); }
+.clock { font-size: 2.4rem; font-weight: 700; line-height: 1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.letters { gap: 0.25rem; }
+.letters span {
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+.letters .picked { border-color: var(--accent); background: var(--accent); color: var(--on-accent); }
+@media (hover: hover) {
+  .mode:has(.button:enabled:hover) { border-color: var(--accent); }
+}
+
 /* Hebrew pages */
 .page {
   max-width: 720px;
@@ -85,10 +144,8 @@ button:disabled { cursor: default; opacity: 0.45; }
     calc(2rem + var(--safe-bottom)) calc(1rem + var(--safe-left));
 }
 .page-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
-.brand { display: flex; align-items: center; gap: 0.6rem; font-size: 1.25rem; font-weight: 700; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.1rem; margin: 1rem 0; }
 .card > .choices:last-child, .card > p:last-child { margin-bottom: 0; }
-.card.hero { border-color: var(--accent); }
 .history, .times { list-style: none; margin: 0; padding: 0; }
 .history a, .times li {
   display: flex;
@@ -196,6 +253,17 @@ dialog ul { padding-inline-start: 1.25rem; }
 .push { margin-left: auto; }
 
 @media (min-width: 800px) {
+  .band { padding-top: 2.25rem; padding-bottom: 7.5rem; }
+  .home-body { margin-top: -5.5rem; }
+  .steps { display: block; position: absolute; left: 5rem; bottom: 0; width: 13rem; }
+  .modes { gap: 1.25rem; }
+  .mode { padding: 1.6rem; }
+  .mode h2 { font-size: 1.6rem; }
+  .mode p { font-size: 1.0625rem; }
+  .mode-visual { height: 3.5rem; margin-bottom: 1rem; }
+  .clock { font-size: 3.4rem; }
+  .letters { gap: 0.5rem; }
+  .letters span { width: 2.6rem; height: 2.6rem; font-size: 1.05rem; }
   .phone-only { display: none; }
   .desktop-only { display: inline-block; }
   .exam-header, .progress, .toolbar, .notice, .exam-footer { padding-inline: 1.25rem; }

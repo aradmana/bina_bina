@@ -37,10 +37,10 @@ export function Practice(props: SettingsProps) {
         </button>
         <SettingsButton {...props} />
       </header>
-      <h1>תרגול לפי סוג</h1>
+      <h1>תרגול לפי נושא</h1>
       <p className="muted">בלי הגבלת זמן, עם הסבר מיד אחרי כל תשובה.</p>
       <section className="card">
-        <h2>סוג השאלות</h2>
+        <h2>נושא</h2>
         <div className="choices">
           {TYPES.map((t) => (
             <button key={t} type="button" className="button" aria-pressed={t === type} onClick={() => setType(t)}>
