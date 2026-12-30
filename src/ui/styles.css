@@ -99,7 +99,7 @@ button:disabled { cursor: default; opacity: 0.45; }
 .band-tools { display: flex; gap: 6px; }
 .band-tools .button { padding-inline: 10px; }
 .band-tools > button { background: transparent; border-color: color-mix(in srgb, var(--on-band) 30%, transparent); }
-.band h1 { margin: 1.5rem 0 0; font-size: clamp(2.4rem, 12vw, 4rem); font-weight: 700; line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance; }
+.band h1 { margin: 1.5rem 0 0.3rem; font-size: clamp(2rem, 9.5vw, 3.5rem); font-weight: 700; line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance; }
 .band p { margin: 0; text-wrap: balance; }
 .band .subtitle { margin-bottom: 0.6rem; font-size: clamp(1.35rem, 6vw, 2rem); font-weight: 600; line-height: 1.3; }
 .home-body {

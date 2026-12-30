@@ -38,8 +38,8 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
               <SettingsButton {...settingsProps} />
             </div>
           </div>
-          <h1>מבחן אמירנט</h1>
-          <p className="subtitle">סימולציות ותרגול</p>
+          <h1>הכנה למבחן המיון באנגלית</h1>
+          <p className="subtitle">סימולציות ותרגול לאמירנט</p>
           <p>מאות שאלות באנגלית עם הסברים בעברית. אתר חינמי ולא רשמי, בלי הרשמה.</p>
         </div>
       </header>
