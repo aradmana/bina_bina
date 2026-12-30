@@ -1409,5 +1409,3906 @@
         ]
       }
     ]
+  },
+  {
+    "id": "sc-easy-6",
+    "type": "sentence-completion",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "sc-easy-6-q1",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "The soup needs salt; it has almost no ____.",
+        "options": [
+          "shape",
+          "price",
+          "taste",
+          "weight"
+        ],
+        "correct": 2,
+        "explanation": [
+          "shape = צורה. מלח אינו נותן צורה למרק.",
+          "price = מחיר. המלח אינו קשור למחיר.",
+          "taste = טעם. בלי מלח המרק תפל.",
+          "weight = משקל. מלח אינו מוסיף משקל של ממש."
+        ]
+      },
+      {
+        "id": "sc-easy-6-q2",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "We ____ the last bus, so we had to walk home.",
+        "options": [
+          "missed",
+          "caught",
+          "drove",
+          "repaired"
+        ],
+        "correct": 0,
+        "explanation": [
+          "missed = הפסדנו. לכן נאלצנו ללכת ברגל.",
+          "caught = הספקנו לעלות על. אילו תפסנו את האוטובוס, לא היינו הולכים ברגל.",
+          "drove = נהגנו. מי שנוהג באוטובוס אינו הולך ברגל.",
+          "repaired = תיקנו. תיקון האוטובוס אינו סיבה ללכת ברגל."
+        ]
+      },
+      {
+        "id": "sc-easy-6-q3",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "Cats can see well in very little light, ____ they are able to hunt at night.",
+        "options": [
+          "but",
+          "so",
+          "unless",
+          "until"
+        ],
+        "correct": 1,
+        "explanation": [
+          "but = אבל. אין ניגוד: הראייה עוזרת לצוד.",
+          "so = לכן. הראייה הטובה בחושך מאפשרת ציד בלילה.",
+          "unless = אלא אם כן. אין כאן תנאי.",
+          "until = עד ש. אין כאן נקודת סיום בזמן."
+        ]
+      },
+      {
+        "id": "sc-easy-6-q4",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "This box is too ____ for me to lift without help.",
+        "options": [
+          "light",
+          "cheap",
+          "empty",
+          "heavy"
+        ],
+        "correct": 3,
+        "explanation": [
+          "light = קל. קופסה קלה אפשר להרים לבד.",
+          "cheap = זול. המחיר אינו משפיע על ההרמה.",
+          "empty = ריק. קופסה ריקה קלה יותר להרמה.",
+          "heavy = כבד. משקל רב מקשה על ההרמה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-easy-7",
+    "type": "sentence-completion",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "sc-easy-7-q1",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "Every student must ____ the form with a pen, not a pencil.",
+        "options": [
+          "give up",
+          "turn off",
+          "look after",
+          "fill in"
+        ],
+        "correct": 3,
+        "explanation": [
+          "give up = לוותר. לא מוותרים בעזרת עט.",
+          "turn off = לכבות. טופס אינו מכשיר.",
+          "look after = לטפל ב, לשמור על. אין לכך קשר לעט.",
+          "fill in = למלא. ממלאים טופס בעט."
+        ]
+      },
+      {
+        "id": "sc-easy-7-q2",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "The dentist told Noa to ____ sweet drinks because they are bad for her teeth.",
+        "options": [
+          "enjoy",
+          "prepare",
+          "avoid",
+          "collect"
+        ],
+        "correct": 2,
+        "explanation": [
+          "enjoy = ליהנות מ. רופא שיניים לא ימליץ על דבר מזיק.",
+          "prepare = להכין. הנזק לשיניים אינו סיבה להכין אותם.",
+          "avoid = להימנע מ. נמנעים ממה שמזיק.",
+          "collect = לאסוף. הנזק לשיניים אינו סיבה לאסוף אותם."
+        ]
+      },
+      {
+        "id": "sc-easy-7-q3",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "The two villages are connected by a narrow ____ that crosses the river.",
+        "options": [
+          "window",
+          "bridge",
+          "island",
+          "ticket"
+        ],
+        "correct": 1,
+        "explanation": [
+          "window = חלון. חלון אינו חוצה נהר.",
+          "bridge = גשר. הוא חוצה נהר ומחבר בין גדותיו.",
+          "island = אי. אי נמצא בתוך המים ואינו חוצה אותם.",
+          "ticket = כרטיס. כרטיס אינו מחבר כפרים."
+        ]
+      },
+      {
+        "id": "sc-easy-7-q4",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "He spoke so fast that ____ could understand him.",
+        "options": [
+          "nobody",
+          "everybody",
+          "somebody",
+          "anybody"
+        ],
+        "correct": 0,
+        "explanation": [
+          "nobody = אף אחד. דיבור מהיר מאוד קשה להבין.",
+          "everybody = כולם. הפוך: מהירות מקשה על ההבנה.",
+          "somebody = מישהו. המבנה so...that דורש תוצאה של הקושי, ולא שמישהו הבין.",
+          "anybody = כל אחד. פירושו שכולם יכלו להבין, בניגוד לסיבה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-easy-8",
+    "type": "sentence-completion",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "sc-easy-8-q1",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "The river is so ____ here that the water reaches only my knees.",
+        "options": [
+          "deep",
+          "wide",
+          "cold",
+          "shallow"
+        ],
+        "correct": 3,
+        "explanation": [
+          "deep = עמוק. במים עמוקים הגובה היה רב יותר.",
+          "wide = רחב. רוחב אינו קובע עד היכן המים מגיעים בגוף.",
+          "cold = קר. הקור אינו קשור לגובה המים.",
+          "shallow = רדוד. המים מגיעים רק לברכיים."
+        ]
+      },
+      {
+        "id": "sc-easy-8-q2",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "I ____ my grandfather's old watch every day, and it still works perfectly.",
+        "options": [
+          "sell",
+          "forget",
+          "wear",
+          "invent"
+        ],
+        "correct": 2,
+        "explanation": [
+          "sell = מוכר. אי אפשר למכור אותו שעון בכל יום.",
+          "forget = שוכח. and it still works מתאים לשימוש יומיומי, לא לשכחה.",
+          "wear = עונד. עונדים שעון מדי יום.",
+          "invent = ממציא. השעון הישן כבר קיים."
+        ]
+      },
+      {
+        "id": "sc-easy-8-q3",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "The farmers were worried because there had been no ____ for three months.",
+        "options": [
+          "rain",
+          "noise",
+          "traffic",
+          "danger"
+        ],
+        "correct": 0,
+        "explanation": [
+          "rain = גשם. בלי גשם הגידולים נפגעים.",
+          "noise = רעש. היעדר רעש אינו מדאיג חקלאים.",
+          "traffic = תנועת כלי רכב. אינה נחוצה לגידולים.",
+          "danger = סכנה. היעדר סכנה הוא דבר משמח."
+        ]
+      },
+      {
+        "id": "sc-easy-8-q4",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "If you want to ____ your English, try to read a little every day.",
+        "options": [
+          "refuse",
+          "improve",
+          "hide",
+          "lend"
+        ],
+        "correct": 1,
+        "explanation": [
+          "refuse = לסרב. לא \"מסרבים\" לשפה בעזרת קריאה.",
+          "improve = לשפר. קריאה יומית משפרת שפה.",
+          "hide = להסתיר. קריאה אינה דרך להסתיר ידע.",
+          "lend = להשאיל. שפה אי אפשר להשאיל."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-8",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-8-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The instructions were so ____ that even experienced technicians could not follow them.",
+        "options": [
+          "straightforward",
+          "complicated",
+          "accurate",
+          "familiar"
+        ],
+        "correct": 1,
+        "explanation": [
+          "straightforward = פשוטות וברורות. הפוך: היה קל לעקוב אחריהן.",
+          "complicated = מסובכות. אפילו טכנאים מנוסים לא הצליחו להבין.",
+          "accurate = מדויקות. דיוק היה עוזר לטכנאים.",
+          "familiar = מוכרות. הוראות מוכרות קל לבצע."
+        ]
+      },
+      {
+        "id": "sc-medium-8-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Because the island has no rivers or wells, its inhabitants must ____ rainwater in large tanks.",
+        "options": [
+          "pollute",
+          "waste",
+          "export",
+          "store"
+        ],
+        "correct": 3,
+        "explanation": [
+          "pollute = לזהם. לא מזהמים מים שזקוקים להם.",
+          "waste = לבזבז. מחסור במים מחייב ההפך.",
+          "export = לייצא. מי שחסרים לו מים אינו מייצא אותם.",
+          "store = לאגור. אין מקור מים אחר, ולכן שומרים מי גשמים במכלים."
+        ]
+      },
+      {
+        "id": "sc-medium-8-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The young actor gave such a ____ performance that the audience forgot he was not really an old man.",
+        "options": [
+          "forgettable",
+          "clumsy",
+          "believable",
+          "hurried"
+        ],
+        "correct": 2,
+        "explanation": [
+          "forgettable = שאינו נחרת בזיכרון. הופעה חלשה לא הייתה משכנעת.",
+          "clumsy = מסורבל. משחק מסורבל היה מזכיר לקהל שזו הצגה.",
+          "believable = אמין. הקהל שכח שמדובר במשחק.",
+          "hurried = חפוז. חיפזון אינו גורם לקהל להשתכנע."
+        ]
+      },
+      {
+        "id": "sc-medium-8-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Some plants open their flowers at dawn, ____ others wait until after dark.",
+        "options": [
+          "whereas",
+          "unless",
+          "so that",
+          "as if"
+        ],
+        "correct": 0,
+        "explanation": [
+          "whereas = בעוד ש. מציג ניגוד בין שתי קבוצות של צמחים.",
+          "unless = אלא אם כן. קבוצה אחת אינה תנאי לאחרת.",
+          "so that = כדי ש. אין כאן מטרה.",
+          "as if = כאילו. מציג השוואה דמיונית, ולא עובדה מקבילה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-9",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-9-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The manager was accused of ____ the problem instead of dealing with it at once.",
+        "options": [
+          "solving",
+          "preventing",
+          "ignoring",
+          "correcting"
+        ],
+        "correct": 2,
+        "explanation": [
+          "solving = פתרון. זהו טיפול בבעיה, ולא היפוכו.",
+          "preventing = מניעה. בעיה שנמנעה אינה דורשת טיפול.",
+          "ignoring = התעלמות מ. instead of מציב אותה מול טיפול מיידי.",
+          "correcting = תיקון. זהו טיפול בבעיה, ואין בו מה להאשים."
+        ]
+      },
+      {
+        "id": "sc-medium-9-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The ancient walls have survived for centuries, but today they are ____ by air pollution.",
+        "options": [
+          "protected",
+          "decorated",
+          "supported",
+          "threatened"
+        ],
+        "correct": 3,
+        "explanation": [
+          "protected = מוגנים. זיהום אוויר אינו מגן על אבן.",
+          "decorated = מקושטים. זיהום אינו קישוט.",
+          "supported = נתמכים. זיהום אינו מחזיק קירות.",
+          "threatened = מאוימים. but יוצר ניגוד בין ההישרדות לבין הסכנה כיום."
+        ]
+      },
+      {
+        "id": "sc-medium-9-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Her answer was brief but ____: in two sentences she covered every point we had raised.",
+        "options": [
+          "irrelevant",
+          "comprehensive",
+          "incomplete",
+          "repetitive"
+        ],
+        "correct": 1,
+        "explanation": [
+          "irrelevant = לא רלוונטית. היא התייחסה בדיוק לנקודות שהועלו.",
+          "comprehensive = מקיפה. היא כיסתה את כל הנקודות.",
+          "incomplete = חלקית. סותר את every point.",
+          "repetitive = חוזרת על עצמה. תשובה בת שני משפטים שכיסתה הכול אינה חזרתית."
+        ]
+      },
+      {
+        "id": "sc-medium-9-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The price of wheat ____ throughout the year, rising one month and falling the next.",
+        "options": [
+          "fluctuated",
+          "stabilized",
+          "doubled",
+          "declined"
+        ],
+        "correct": 0,
+        "explanation": [
+          "fluctuated = התנודד. עלה וירד לסירוגין.",
+          "stabilized = התייצב. סותר עליות וירידות.",
+          "doubled = הוכפל. מתאר עלייה בלבד.",
+          "declined = ירד. מתאר ירידה בלבד."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-10",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-10-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Honey can be kept for years without ____, since few bacteria are able to live in it.",
+        "options": [
+          "sweetening",
+          "spoiling",
+          "shrinking",
+          "freezing"
+        ],
+        "correct": 1,
+        "explanation": [
+          "sweetening = להמתיק. חיידקים אינם קשורים למתיקות כאן.",
+          "spoiling = להתקלקל. חיידקים גורמים לקלקול, וכמעט אינם חיים בדבש.",
+          "shrinking = להתכווץ. חיידקים אינם מכווצים מזון.",
+          "freezing = לקפוא. קיפאון תלוי בטמפרטורה, לא בחיידקים."
+        ]
+      },
+      {
+        "id": "sc-medium-10-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The two witnesses contradicted each other, and the judge was unable to ____ which of them was right.",
+        "options": [
+          "determine",
+          "pretend",
+          "persuade",
+          "deserve"
+        ],
+        "correct": 0,
+        "explanation": [
+          "determine = לקבוע. הסתירה הקשתה על הקביעה מי צודק.",
+          "pretend = להעמיד פנים. אינו מתחבר ל-which of them.",
+          "persuade = לשכנע. דורש אדם כמושא, ולא שאלה.",
+          "deserve = להיות ראוי ל. אין משמעות ל\"ראוי מי צודק\"."
+        ]
+      },
+      {
+        "id": "sc-medium-10-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The new drug is still at an ____ stage of development and has not yet been tested on patients.",
+        "options": [
+          "advanced",
+          "ultimate",
+          "initial",
+          "identical"
+        ],
+        "correct": 2,
+        "explanation": [
+          "advanced = מתקדם. בשלב מתקדם כבר היו ניסויים בחולים.",
+          "ultimate = סופי. סותר את not yet been tested.",
+          "initial = ראשוני. התרופה עוד לא נוסתה על חולים.",
+          "identical = זהה. לא נאמר למה השלב זהה."
+        ]
+      },
+      {
+        "id": "sc-medium-10-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Although the map was ____, the sailors found it useful, since it showed the main harbors correctly.",
+        "options": [
+          "reliable",
+          "detailed",
+          "modern",
+          "flawed"
+        ],
+        "correct": 3,
+        "explanation": [
+          "reliable = אמינה. אין ניגוד בין אמינות לתועלת.",
+          "detailed = מפורטת. פירוט דווקא מסביר תועלת.",
+          "modern = חדישה. אין ניגוד בין חדישות לתועלת.",
+          "flawed = פגומה. although מציג ניגוד: היו בה טעויות, ובכל זאת הועילה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-11",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-11-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The teacher encouraged her pupils to ____ their own opinions rather than repeat what they had read.",
+        "options": [
+          "conceal",
+          "express",
+          "abandon",
+          "mistrust"
+        ],
+        "correct": 1,
+        "explanation": [
+          "conceal = להסתיר. הסתרה אינה חלופה מעודדת לחזרה.",
+          "express = להביע. להביע דעה עצמית, במקום לחזור על דברי אחרים.",
+          "abandon = לזנוח. מי שזונח את דעתו נשאר דווקא עם דברי אחרים.",
+          "mistrust = לא לבטוח ב. חוסר אמון בדעה העצמית מוביל דווקא לחזרה על אחרים."
+        ]
+      },
+      {
+        "id": "sc-medium-11-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Public transport in the city is so ____ that many residents have sold their cars.",
+        "options": [
+          "irregular",
+          "costly",
+          "efficient",
+          "overcrowded"
+        ],
+        "correct": 2,
+        "explanation": [
+          "irregular = לא סדירה. תחבורה כזו מעודדת להחזיק רכב.",
+          "costly = יקרה. מחיר גבוה אינו מעודד מכירת רכב.",
+          "efficient = יעילה. כשהתחבורה טובה, אין צורך ברכב.",
+          "overcrowded = צפופה מדי. צפיפות דוחפת אנשים לרכב פרטי."
+        ]
+      },
+      {
+        "id": "sc-medium-11-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The scientists repeated the experiment to make sure that the result had not been a mere ____.",
+        "options": [
+          "confirmation",
+          "requirement",
+          "instrument",
+          "coincidence"
+        ],
+        "correct": 3,
+        "explanation": [
+          "confirmation = אישוש. אישוש הוא מה שמחפשים, ולא מה ששוללים.",
+          "requirement = דרישה. תוצאה אינה דרישה.",
+          "instrument = מכשיר. תוצאה אינה מכשיר.",
+          "coincidence = צירוף מקרים. חוזרים על ניסוי כדי לשלול מקריות."
+        ]
+      },
+      {
+        "id": "sc-medium-11-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The company grew rapidly, ____ because its workers were exceptionally skilled.",
+        "options": [
+          "largely",
+          "scarcely",
+          "formerly",
+          "wrongly"
+        ],
+        "correct": 0,
+        "explanation": [
+          "largely = במידה רבה. כישרון העובדים הוא הסיבה העיקרית לצמיחה.",
+          "scarcely = כמעט שלא. עובדים מצוינים הם דווקא סיבה טובה לצמיחה.",
+          "formerly = בעבר. אינו מתאים כתוספת לסיבה.",
+          "wrongly = בטעות. סיבה לצמיחה אינה \"בטעות\"."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-hard-6",
+    "type": "sentence-completion",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "sc-hard-6-q1",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The speaker's ____ exhausted the audience: he took an hour to say what could have been said in five minutes.",
+        "options": [
+          "verbosity",
+          "eloquence",
+          "reticence",
+          "candor"
+        ],
+        "correct": 0,
+        "explanation": [
+          "verbosity = להג, ריבוי מילים. שעה במקום חמש דקות.",
+          "eloquence = רהיטות. דיבור יפה אינו מתיש, ואינו קשור לאורך.",
+          "reticence = מיעוט בדיבור. הפוך מנאום ארוך.",
+          "candor = גילוי לב. כנות אינה מאריכה נאום פי שנים-עשר."
+        ]
+      },
+      {
+        "id": "sc-hard-6-q2",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "Since the two proposals are not mutually ____, the council may well adopt both.",
+        "options": [
+          "compatible",
+          "beneficial",
+          "acceptable",
+          "exclusive"
+        ],
+        "correct": 3,
+        "explanation": [
+          "compatible = מתיישבים. אילו לא התיישבו, אי אפשר היה לאמץ את שניהם.",
+          "beneficial = מועילים. חוסר תועלת אינו סיבה לאמץ.",
+          "acceptable = מקובלים. אם אינם מקובלים, אין סיבה לאמצם.",
+          "exclusive = mutually exclusive פירושו \"מוציאים זה את זה\". הם אינם כאלה, ולכן אפשר לאמץ את שניהם."
+        ]
+      },
+      {
+        "id": "sc-hard-6-q3",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The painter was so ____ that a single portrait could occupy her for years, each detail being reworked until it satisfied her.",
+        "options": [
+          "prolific",
+          "exacting",
+          "complacent",
+          "impetuous"
+        ],
+        "correct": 1,
+        "explanation": [
+          "prolific = פורייה מאוד. מי שמשקיעה שנים בציור אחד אינה מרבה ליצור.",
+          "exacting = קפדנית, תובענית. היא תיקנה כל פרט עד לשביעות רצונה.",
+          "complacent = שאננה, מרוצה מעצמה. הפוך ממי שמתקנת שוב ושוב.",
+          "impetuous = פזיזה. עבודה של שנים אינה פזיזה."
+        ]
+      },
+      {
+        "id": "sc-hard-6-q4",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "Far from ____ the dispute, the minister's remarks inflamed it.",
+        "options": [
+          "fueling",
+          "provoking",
+          "quelling",
+          "prolonging"
+        ],
+        "correct": 2,
+        "explanation": [
+          "fueling = ללבות. זהה במשמעות ל-inflamed, ולכן אין ניגוד.",
+          "provoking = לעורר. קרוב ל-inflamed, ולכן אין ניגוד.",
+          "quelling = לשכך, להשקיט. far from מציב אותו מול inflamed = הציתו.",
+          "prolonging = להאריך. הסלמה עולה בקנה אחד עם הארכה, ואין ניגוד."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-hard-7",
+    "type": "sentence-completion",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "sc-hard-7-q1",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "It is not enough to gather evidence that ____ a theory; one must also look for facts that might contradict it.",
+        "options": [
+          "undermines",
+          "disregards",
+          "corroborates",
+          "predates"
+        ],
+        "correct": 2,
+        "explanation": [
+          "undermines = מערער. זהה בכיוונו ל-contradict, ולכן also מאבד משמעות.",
+          "disregards = מתעלם מ. ראיה אינה מתעלמת מתאוריה.",
+          "corroborates = מאשש. also מציב ראיות תומכות מול עובדות סותרות.",
+          "predates = קודם בזמן ל. קדימות בזמן אינה מנוגדת לסתירה."
+        ]
+      },
+      {
+        "id": "sc-hard-7-q2",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The king's power was largely ____: laws were issued in his name, but every decision was made by his advisers.",
+        "options": [
+          "nominal",
+          "absolute",
+          "hereditary",
+          "tyrannical"
+        ],
+        "correct": 0,
+        "explanation": [
+          "nominal = להלכה בלבד. שמו מופיע, אך אחרים מחליטים.",
+          "absolute = מוחלט. סותר את ההחלטות של היועצים.",
+          "hereditary = עובר בירושה. ההסבר עוסק בכוחו בפועל, לא במקורו.",
+          "tyrannical = רודני. מי שאינו מחליט אינו רודן."
+        ]
+      },
+      {
+        "id": "sc-hard-7-q3",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The remedy was long ____ as mere superstition, until chemists found that the plant did contain a useful substance.",
+        "options": [
+          "revered",
+          "prescribed",
+          "patented",
+          "dismissed"
+        ],
+        "correct": 3,
+        "explanation": [
+          "revered = נערץ. לא מעריצים דבר כ\"אמונה טפלה גרידא\".",
+          "prescribed = נרשם במרשם. לא רושמים תרופה כאמונה טפלה.",
+          "patented = נרשם כפטנט. אין פטנט על אמונה טפלה.",
+          "dismissed = נדחה בביטול. until מסמן שהיחס השתנה כשהתגלה חומר מועיל."
+        ]
+      },
+      {
+        "id": "sc-hard-7-q4",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "What the archaeologists describe is not a sudden collapse but a ____ decline that lasted for several generations.",
+        "options": [
+          "precipitous",
+          "protracted",
+          "momentary",
+          "imminent"
+        ],
+        "correct": 1,
+        "explanation": [
+          "precipitous = תלול וחד. קרוב ל-sudden, שנשלל במשפט.",
+          "protracted = ממושך. הירידה נמשכה כמה דורות.",
+          "momentary = רגעי. סותר כמה דורות.",
+          "imminent = קרב ובא. מדובר באירוע מן העבר."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-hard-8",
+    "type": "sentence-completion",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "sc-hard-8-q1",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The mockery in the essay is so ____ that careless readers mistake it for sincere admiration.",
+        "options": [
+          "understated",
+          "strident",
+          "scathing",
+          "blatant"
+        ],
+        "correct": 0,
+        "explanation": [
+          "understated = מאופק. לגלוג עדין קל לפספס.",
+          "strident = צורמני, בוטה. לגלוג כזה אי אפשר לפספס.",
+          "scathing = עוקצני, קוטל. איש לא יטעה לחשוב שזו הערצה.",
+          "blatant = גלוי לעין. הפוך ממה שקורא רשלן מחמיץ."
+        ]
+      },
+      {
+        "id": "sc-hard-8-q2",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The new evidence does not ____ the verdict, but it does raise doubts about how it was reached.",
+        "options": [
+          "uphold",
+          "justify",
+          "invalidate",
+          "endorse"
+        ],
+        "correct": 2,
+        "explanation": [
+          "uphold = לאשר. חוסר אישור עולה בקנה אחד עם ספק, ולכן but אינו מתאים.",
+          "justify = להצדיק. חוסר הצדקה וספק הם באותו כיוון.",
+          "invalidate = לבטל את תוקפו. הראיה אינה מבטלת, אך בכל זאת מטילה ספק.",
+          "endorse = לתמוך ב. חוסר תמיכה וספק הם באותו כיוון."
+        ]
+      },
+      {
+        "id": "sc-hard-8-q3",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "With beds so ____, the hospital had to decide which patients could be admitted first.",
+        "options": [
+          "ample",
+          "versatile",
+          "lucrative",
+          "scarce"
+        ],
+        "correct": 3,
+        "explanation": [
+          "ample = בשפע. בשפע מיטות אין צורך לבחור.",
+          "versatile = רב-שימושיות. אינו מסביר צורך בבחירה.",
+          "lucrative = רווחיות. אינו מסביר צורך בבחירה.",
+          "scarce = נדירות, במחסור. מחסור מחייב לקבוע סדר עדיפויות."
+        ]
+      },
+      {
+        "id": "sc-hard-8-q4",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "His gift to the town was not entirely ____; he expected the new library to bear his name.",
+        "options": [
+          "calculated",
+          "altruistic",
+          "ostentatious",
+          "lavish"
+        ],
+        "correct": 1,
+        "explanation": [
+          "calculated = מחושבת. הציפייה לתמורה מראה שהיא דווקא כן מחושבת.",
+          "altruistic = אלטרואיסטית, ללא אינטרס אישי. הוא ציפה לתמורה.",
+          "ostentatious = ראוותנית. הרצון בשם על הבניין מראה דווקא ראוותנות.",
+          "lavish = נדיבה, שופעת. הציפייה לשם אינה מלמדת על גודל המתנה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-easy-9",
+    "type": "sentence-completion",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "sc-easy-9-q1",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "My sister is an excellent cook, but she ____ has time to make dinner.",
+        "options": [
+          "always",
+          "often",
+          "rarely",
+          "usually"
+        ],
+        "correct": 2,
+        "explanation": [
+          "always = תמיד. אין ניגוד בין בישול מצוין לזמן פנוי.",
+          "often = לעיתים קרובות. אין ניגוד שמצדיק but.",
+          "rarely = לעיתים רחוקות. but יוצר ניגוד: היא מבשלת מצוין, אך כמעט אין לה זמן.",
+          "usually = בדרך כלל. אין ניגוד שמצדיק but."
+        ]
+      },
+      {
+        "id": "sc-easy-9-q2",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "The tea is too hot to drink; let it ____ for a few minutes.",
+        "options": [
+          "boil",
+          "cool",
+          "burn",
+          "melt"
+        ],
+        "correct": 1,
+        "explanation": [
+          "boil = לרתוח. רתיחה תחמם אותו עוד יותר.",
+          "cool = להתקרר. מחכים שהתה יתקרר.",
+          "burn = להישרף. משקה אינו נשרף, וזה גם לא יקרר אותו.",
+          "melt = להימס. תה כבר נוזלי."
+        ]
+      },
+      {
+        "id": "sc-easy-9-q3",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "When the electricity went off, we ____ a candle so that we could see.",
+        "options": [
+          "lit",
+          "dropped",
+          "hid",
+          "ate"
+        ],
+        "correct": 0,
+        "explanation": [
+          "lit = הדלקנו. נר דולק נותן אור.",
+          "dropped = הפלנו. נר שנפל אינו מאיר.",
+          "hid = החבאנו. נר מוחבא אינו עוזר לראות.",
+          "ate = אכלנו. לא אוכלים נרות."
+        ]
+      },
+      {
+        "id": "sc-easy-9-q4",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "The shoes looked nice, but they were too small for me, so I did not ____ them.",
+        "options": [
+          "miss",
+          "cook",
+          "hear",
+          "buy"
+        ],
+        "correct": 3,
+        "explanation": [
+          "miss = להתגעגע ל, להחמיץ. המידה אינה מסבירה זאת.",
+          "cook = לבשל. לא מבשלים נעליים.",
+          "hear = לשמוע. אין קשר למידה.",
+          "buy = לקנות. לא קונים נעליים קטנות מדי."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-easy-10",
+    "type": "sentence-completion",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "sc-easy-10-q1",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "This map is very old: it does not ____ the new road.",
+        "options": [
+          "build",
+          "drive",
+          "show",
+          "clean"
+        ],
+        "correct": 2,
+        "explanation": [
+          "build = לבנות. מפה אינה בונה דרכים.",
+          "drive = לנהוג. מפה אינה נוהגת.",
+          "show = להראות. המפה הודפסה לפני שהדרך נסללה.",
+          "clean = לנקות. מפה אינה מנקה דרכים."
+        ]
+      },
+      {
+        "id": "sc-easy-10-q2",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "Tom wanted to buy the car, ____ he did not have enough money.",
+        "options": [
+          "because",
+          "so",
+          "or",
+          "but"
+        ],
+        "correct": 3,
+        "explanation": [
+          "because = כי. חוסר כסף אינו סיבה לרצות לקנות.",
+          "so = לכן. הרצון לקנות אינו גורם לחוסר כסף.",
+          "or = או. אין כאן שתי אפשרויות לבחירה.",
+          "but = אבל. ניגוד בין הרצון לבין חוסר הכסף."
+        ]
+      },
+      {
+        "id": "sc-easy-10-q3",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "The kitchen smells wonderful; someone must be ____ bread.",
+        "options": [
+          "paying for",
+          "baking",
+          "counting",
+          "drawing"
+        ],
+        "correct": 1,
+        "explanation": [
+          "paying for = משלם על. תשלום אינו יוצר ריח.",
+          "baking = אופה. אפיית לחם ממלאת את המטבח בריח.",
+          "counting = סופר. ספירה אינה יוצרת ריח.",
+          "drawing = מצייר. ציור של לחם אינו מריח."
+        ]
+      },
+      {
+        "id": "sc-easy-10-q4",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "A sign near the school asks drivers to ____ down.",
+        "options": [
+          "slow",
+          "fall",
+          "break",
+          "write"
+        ],
+        "correct": 0,
+        "explanation": [
+          "slow down = להאט. נוהגים לאט ליד בית ספר.",
+          "fall down = ליפול. שלט אינו מבקש ליפול.",
+          "break down = להתקלקל. לא מבקשים מנהג להתקלקל.",
+          "write down = לרשום. נהג אינו רושם בזמן נהיגה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-easy-11",
+    "type": "sentence-completion",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "sc-easy-11-q1",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "You can ____ this book from the library for two weeks, but then you must give it back.",
+        "options": [
+          "buy",
+          "write",
+          "sell",
+          "borrow"
+        ],
+        "correct": 3,
+        "explanation": [
+          "buy = לקנות. ספר שקנינו אין צורך להחזיר.",
+          "write = לכתוב. לא כותבים ספר \"מהספרייה\".",
+          "sell = למכור. ספר שמכרנו אינו אצלנו כדי להחזירו.",
+          "borrow = לשאול. לוקחים לזמן קצוב ומחזירים."
+        ]
+      },
+      {
+        "id": "sc-easy-11-q2",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "It was so dark in the cave that we could not ____ our own hands.",
+        "options": [
+          "wash",
+          "use",
+          "see",
+          "close"
+        ],
+        "correct": 2,
+        "explanation": [
+          "wash = לשטוף. החושך אינו הסיבה המתבקשת.",
+          "use = להשתמש ב. גם בחושך אפשר להשתמש בידיים.",
+          "see = לראות. בחושך מוחלט לא רואים.",
+          "close = לסגור. גם בחושך אפשר לקפוץ אגרוף."
+        ]
+      },
+      {
+        "id": "sc-easy-11-q3",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "The baby stopped crying ____ his mother picked him up.",
+        "options": [
+          "as soon as",
+          "in case",
+          "although",
+          "so that"
+        ],
+        "correct": 0,
+        "explanation": [
+          "as soon as = ברגע ש. הבכי פסק כשאמו הרימה אותו.",
+          "in case = למקרה ש. התינוק אינו מפסיק לבכות ליתר ביטחון.",
+          "although = אף על פי ש. הרמה מרגיעה, ואין ניגוד.",
+          "so that = כדי ש. התינוק לא תכנן זאת."
+        ]
+      },
+      {
+        "id": "sc-easy-11-q4",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "We have almost finished the work; only a small ____ is left.",
+        "options": [
+          "crowd",
+          "part",
+          "noise",
+          "age"
+        ],
+        "correct": 1,
+        "explanation": [
+          "crowd = קהל. קהל אינו חלק מעבודה.",
+          "part = חלק. almost finished = כמעט סיימנו, ולכן נשאר חלק קטן.",
+          "noise = רעש. אינו קשור לסיום העבודה.",
+          "age = גיל. חסר משמעות כאן."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-12",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-12-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The village is so ____ that the nearest shop is a two-hour drive away.",
+        "options": [
+          "remote",
+          "populous",
+          "prosperous",
+          "ancient"
+        ],
+        "correct": 0,
+        "explanation": [
+          "remote = מרוחק. שעתיים נסיעה לחנות הקרובה.",
+          "populous = מאוכלס בצפיפות. במקום כזה היו חנויות.",
+          "prosperous = משגשג. במקום משגשג סביר שיש חנויות.",
+          "ancient = עתיק. הגיל אינו קובע את המרחק."
+        ]
+      },
+      {
+        "id": "sc-medium-12-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The new rule applies to everyone; no ____ will be made, not even for senior managers.",
+        "options": [
+          "decisions",
+          "exceptions",
+          "improvements",
+          "mistakes"
+        ],
+        "correct": 1,
+        "explanation": [
+          "decisions = החלטות. המשפט עוסק בתחולת הכלל, לא בקבלת החלטות.",
+          "exceptions = יוצאים מן הכלל. הכלל חל על כולם.",
+          "improvements = שיפורים. אינם קשורים לשאלה על מי הכלל חל.",
+          "mistakes = טעויות. \"אפילו לא למנהלים\" אינו מתאים לטעויות."
+        ]
+      },
+      {
+        "id": "sc-medium-12-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Scientists had assumed that the lake was lifeless, so they were ____ to find fish in it.",
+        "options": [
+          "ashamed",
+          "reluctant",
+          "accustomed",
+          "astonished"
+        ],
+        "correct": 3,
+        "explanation": [
+          "ashamed = התביישו. גילוי דגים אינו מביש.",
+          "reluctant = לא ששו. הם כבר מצאו, ואין רמז לאי-רצון.",
+          "accustomed = רגילים. מי שהניח שאין חיים אינו רגיל למצוא דגים.",
+          "astonished = נדהמו. הממצא סתר את ההנחה."
+        ]
+      },
+      {
+        "id": "sc-medium-12-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The new bridge can ____ much heavier loads than the wooden one it replaced.",
+        "options": [
+          "imitate",
+          "regret",
+          "withstand",
+          "persuade"
+        ],
+        "correct": 2,
+        "explanation": [
+          "imitate = לחקות. גשר אינו מחקה משאות.",
+          "regret = להתחרט על. גשר אינו מתחרט.",
+          "withstand = לעמוד ב, לשאת. גשר חזק נושא משאות כבדים.",
+          "persuade = לשכנע. לא משכנעים משאות."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-13",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-13-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The orchestra's budget was cut, and several concerts had to be ____.",
+        "options": [
+          "applauded",
+          "canceled",
+          "extended",
+          "repeated"
+        ],
+        "correct": 1,
+        "explanation": [
+          "applauded = זכו למחיאות כפיים. אינו תוצאה של קיצוץ.",
+          "canceled = בוטלו. קיצוץ בתקציב מוביל לביטולים.",
+          "extended = הוארכו. הארכה עולה יותר כסף.",
+          "repeated = חזרו עליהם. חזרה עולה יותר כסף."
+        ]
+      },
+      {
+        "id": "sc-medium-13-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Although the brothers grew up in the same house, their characters could hardly be more ____.",
+        "options": [
+          "alike",
+          "harmonious",
+          "familiar",
+          "dissimilar"
+        ],
+        "correct": 3,
+        "explanation": [
+          "alike = דומים. גידול משותף מסביר דמיון, ואין ניגוד.",
+          "harmonious = הרמוניים. אין ניגוד לגידול המשותף.",
+          "familiar = מוכרים. אין ניגוד לגידול המשותף.",
+          "dissimilar = שונים. although יוצר ניגוד לגידול המשותף."
+        ]
+      },
+      {
+        "id": "sc-medium-13-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "She spoke with such ____ that no one doubted she knew the subject thoroughly.",
+        "options": [
+          "confidence",
+          "hesitation",
+          "confusion",
+          "courtesy"
+        ],
+        "correct": 0,
+        "explanation": [
+          "confidence = ביטחון. דיבור בטוח משכנע שהיא שולטת בנושא.",
+          "hesitation = היסוס. היסוס דווקא מעורר ספק.",
+          "confusion = בלבול. בלבול מעורר ספק.",
+          "courtesy = נימוס. נימוס אינו מעיד על ידע."
+        ]
+      },
+      {
+        "id": "sc-medium-13-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The gardener removed the dead branches in order to ____ new growth.",
+        "options": [
+          "prevent",
+          "disguise",
+          "encourage",
+          "delay"
+        ],
+        "correct": 2,
+        "explanation": [
+          "prevent = למנוע. גיזום של ענפים מתים אינו נועד למנוע צמיחה.",
+          "disguise = להסוות. הסרת ענפים אינה מסתירה צמיחה.",
+          "encourage = לעודד. גיזום ענפים מתים עוזר לצמח לצמוח.",
+          "delay = לעכב. גנן אינו רוצה לעכב צמיחה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-14",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-14-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Except in an emergency, a landlord may not enter an apartment without the tenant's ____.",
+        "options": [
+          "absence",
+          "complaint",
+          "consent",
+          "income"
+        ],
+        "correct": 2,
+        "explanation": [
+          "absence = היעדרות. אין היגיון בדרישה שהדייר לא יהיה.",
+          "complaint = תלונה. לא נדרשת תלונה כדי להיכנס.",
+          "consent = הסכמה. הכניסה דורשת את אישור הדייר.",
+          "income = הכנסה. אינה קשורה לזכות הכניסה."
+        ]
+      },
+      {
+        "id": "sc-medium-14-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The recipe is flexible: if you have no lemons, you can ____ vinegar.",
+        "options": [
+          "substitute",
+          "subtract",
+          "squeeze",
+          "avoid"
+        ],
+        "correct": 0,
+        "explanation": [
+          "substitute = להשתמש כתחליף. חומץ במקום לימון.",
+          "subtract = להחסיר. אם אין לימון, צריך להוסיף משהו.",
+          "squeeze = לסחוט. סוחטים לימון, לא חומץ.",
+          "avoid = להימנע מ. היעדר לימון אינו סיבה להימנע מחומץ."
+        ]
+      },
+      {
+        "id": "sc-medium-14-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The cave was discovered ____ by a shepherd who was looking for a lost goat.",
+        "options": [
+          "deliberately",
+          "repeatedly",
+          "officially",
+          "accidentally"
+        ],
+        "correct": 3,
+        "explanation": [
+          "deliberately = בכוונה. הוא לא חיפש את המערה.",
+          "repeatedly = שוב ושוב. מגלים מקום פעם אחת.",
+          "officially = באופן רשמי. רועה שמחפש עז אינו בתפקיד רשמי.",
+          "accidentally = במקרה. הוא חיפש עז, לא מערה."
+        ]
+      },
+      {
+        "id": "sc-medium-14-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Critics complained that the film was ____ long and could have told its story in half the time.",
+        "options": [
+          "impressively",
+          "unnecessarily",
+          "sufficiently",
+          "barely"
+        ],
+        "correct": 1,
+        "explanation": [
+          "impressively = באופן מרשים. זו מחמאה, ולא תלונה.",
+          "unnecessarily = שלא לצורך. הסיפור היה אפשרי בחצי הזמן.",
+          "sufficiently = במידה מספקת. אורך מספיק אינו סיבה לתלונה.",
+          "barely = בקושי. סותר את הטענה שהסרט ארוך מדי."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-15",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-15-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Unless the leak is repaired quickly, the water will ____ the wooden floor.",
+        "options": [
+          "ruin",
+          "polish",
+          "inspect",
+          "repair"
+        ],
+        "correct": 0,
+        "explanation": [
+          "ruin = להרוס. דליפה מזיקה לעץ.",
+          "polish = להבריק. דליפה אינה מבריקה רצפה.",
+          "inspect = לבדוק. מים אינם בודקים רצפה.",
+          "repair = לתקן. מים אינם מתקנים רצפה."
+        ]
+      },
+      {
+        "id": "sc-medium-15-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The ____ of the new hospital was delayed for a year because the builders ran out of money.",
+        "options": [
+          "shortage",
+          "completion",
+          "reputation",
+          "destruction"
+        ],
+        "correct": 1,
+        "explanation": [
+          "shortage = מחסור. לא \"מעכבים מחסור\" של בית חולים אחד.",
+          "completion = השלמה. בלי כסף הבנייה לא הסתיימה בזמן.",
+          "reputation = מוניטין. מוניטין אינו מתעכב.",
+          "destruction = הרס. הבונים בונים, לא הורסים."
+        ]
+      },
+      {
+        "id": "sc-medium-15-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "He has a ____ for arriving late, so we told him that the meeting would begin an hour earlier.",
+        "options": [
+          "remedy",
+          "reward",
+          "punishment",
+          "reputation"
+        ],
+        "correct": 3,
+        "explanation": [
+          "remedy = תרופה. אילו היה לו פתרון לאיחורים, לא היה צורך בתחבולה.",
+          "reward = פרס. לא מקבלים פרס על איחור.",
+          "punishment = עונש. עונש אינו מסביר את התחבולה.",
+          "reputation = שם, מוניטין. הוא ידוע כמי שמאחר, ולכן נתנו לו שעה מוקדמת."
+        ]
+      },
+      {
+        "id": "sc-medium-15-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Many ancient temples were destroyed not by war but by local people who ____ the stones to build houses.",
+        "options": [
+          "admired",
+          "restored",
+          "reused",
+          "worshiped"
+        ],
+        "correct": 2,
+        "explanation": [
+          "admired = העריצו. הערצה אינה הורסת מקדש.",
+          "restored = שיקמו. שיקום מציל מקדש, ולא הורס אותו.",
+          "reused = השתמשו מחדש. האבנים נלקחו לבניית בתים.",
+          "worshiped = סגדו ל. פולחן אינו הורס מקדש ואינו בונה בתים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-hard-9",
+    "type": "sentence-completion",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "sc-hard-9-q1",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The editor's changes were purely ____; the argument of the article remained exactly as it had been.",
+        "options": [
+          "cosmetic",
+          "substantive",
+          "drastic",
+          "indispensable"
+        ],
+        "correct": 0,
+        "explanation": [
+          "cosmetic = חיצוניים בלבד. הטיעון עצמו לא השתנה.",
+          "substantive = מהותיים. שינוי מהותי היה משנה את הטיעון.",
+          "drastic = קיצוניים. סותר את remained exactly.",
+          "indispensable = חיוניים. לא נובע מכך שהטיעון נשאר זהה."
+        ]
+      },
+      {
+        "id": "sc-hard-9-q2",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The senator ____ her support for the bill, stressing that it depended on several conditions.",
+        "options": [
+          "withdrew",
+          "qualified",
+          "exaggerated",
+          "renounced"
+        ],
+        "correct": 1,
+        "explanation": [
+          "withdrew = משכה. התמיכה קיימת, אך מותנית.",
+          "qualified = סייגה. כאן to qualify פירושו להגביל, ולא להיות בעל כישורים.",
+          "exaggerated = הגזימה ב. תנאים מצמצמים את התמיכה.",
+          "renounced = ויתרה על. סותר תמיכה מותנית."
+        ]
+      },
+      {
+        "id": "sc-hard-9-q3",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The company's apology was widely regarded as ____, since it came only after the complaints had reached the press.",
+        "options": [
+          "heartfelt",
+          "spontaneous",
+          "magnanimous",
+          "insincere"
+        ],
+        "correct": 3,
+        "explanation": [
+          "heartfelt = מעומק הלב. העיתוי מעורר דווקא חשד.",
+          "spontaneous = ספונטנית. היא באה בעקבות לחץ.",
+          "magnanimous = רחבת לב. העיתוי אינו מעיד על נדיבות.",
+          "insincere = לא כנה. היא באה רק בלחץ הפרסום."
+        ]
+      },
+      {
+        "id": "sc-hard-9-q4",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "So ____ is the difference between the two insects that specialists overlooked it for decades.",
+        "options": [
+          "striking",
+          "conspicuous",
+          "subtle",
+          "profound"
+        ],
+        "correct": 2,
+        "explanation": [
+          "striking = בולט. הבדל בולט לא היה נעלם ממומחים.",
+          "conspicuous = גלוי לעין. הפוך מהבדל שהוחמץ.",
+          "subtle = דק. הבדל כמעט בלתי מורגש קל להחמיץ.",
+          "profound = עמוק, גדול. הבדל גדול לא היה מוחמץ עשרות שנים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-hard-10",
+    "type": "sentence-completion",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "sc-hard-10-q1",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The dam was built to ____ flooding, yet by trapping mud it has left the coast more exposed to the sea.",
+        "options": [
+          "exacerbate",
+          "simulate",
+          "commemorate",
+          "avert"
+        ],
+        "correct": 3,
+        "explanation": [
+          "exacerbate = להחמיר. לא בונים סכר כדי להחמיר הצפות.",
+          "simulate = לדמות. סכר אינו מדמה הצפות.",
+          "commemorate = להנציח. סכר אינו נבנה להנצחת הצפות.",
+          "avert = למנוע. yet מנגיד בין מטרת ההגנה לבין הנזק."
+        ]
+      },
+      {
+        "id": "sc-hard-10-q2",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The general's memoirs must be read with caution, for he had every reason to ____ his own role in the victory.",
+        "options": [
+          "belittle",
+          "embellish",
+          "document",
+          "deplore"
+        ],
+        "correct": 1,
+        "explanation": [
+          "belittle = להמעיט בערך. אין לו סיבה להקטין את עצמו.",
+          "embellish = לייפות, להפריז. זהירות נדרשת כי יש לו אינטרס להתפאר.",
+          "document = לתעד. תיעוד אינו סיבה לזהירות.",
+          "deplore = לגנות. אדם אינו מגנה את חלקו בניצחון."
+        ]
+      },
+      {
+        "id": "sc-hard-10-q3",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "This frog is ____ to a single valley; it has been found nowhere else in the world.",
+        "options": [
+          "indispensable",
+          "detrimental",
+          "endemic",
+          "analogous"
+        ],
+        "correct": 2,
+        "explanation": [
+          "indispensable = חיונית. ההמשך עוסק בתפוצה, לא בחשיבות.",
+          "detrimental = מזיקה. ההמשך אינו עוסק בנזק.",
+          "endemic = אנדמית, מצויה רק במקום מסוים.",
+          "analogous = מקבילה ל. צפרדע אינה \"מקבילה\" לעמק."
+        ]
+      },
+      {
+        "id": "sc-hard-10-q4",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "Rather than reject the plan openly, the board allowed it to ____ by putting off every discussion of it.",
+        "options": [
+          "languish",
+          "flourish",
+          "materialize",
+          "proliferate"
+        ],
+        "correct": 0,
+        "explanation": [
+          "languish = להיתקע ולדעוך. דחיות חוזרות מונעות התקדמות.",
+          "flourish = לשגשג. תוכנית שלא דנים בה אינה משגשגת.",
+          "materialize = להתממש. דחיות מונעות מימוש.",
+          "proliferate = להתרבות. תוכנית אחת אינה מתרבה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-hard-11",
+    "type": "sentence-completion",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "sc-hard-11-q1",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The boundary between the two dialects is anything but ____; features of each can be heard on both sides.",
+        "options": [
+          "blurred",
+          "clear-cut",
+          "porous",
+          "elusive"
+        ],
+        "correct": 1,
+        "explanation": [
+          "blurred = מטושטש. anything but היה הופך זאת לגבול ברור.",
+          "clear-cut = חד וברור. anything but = ממש לא. הגבול מטושטש.",
+          "porous = חדיר. שלילה שלו סותרת את המעבר בין הצדדים.",
+          "elusive = חמקמק. שלילה שלו אומרת שקל לקבוע את הגבול."
+        ]
+      },
+      {
+        "id": "sc-hard-11-q2",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The findings, though intriguing, remain ____, as only nine people took part in the study.",
+        "options": [
+          "tentative",
+          "conclusive",
+          "incontestable",
+          "exhaustive"
+        ],
+        "correct": 0,
+        "explanation": [
+          "tentative = ראשוניים, לא סופיים. תשעה משתתפים הם מעט מדי.",
+          "conclusive = חד-משמעיים. מדגם זעיר אינו מאפשר זאת.",
+          "incontestable = שאין לערער עליהם. סותר מדגם קטן.",
+          "exhaustive = ממצים. סותר מדגם קטן."
+        ]
+      },
+      {
+        "id": "sc-hard-11-q3",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The poet's later work is marked by ____: rich description gives way to lines of only three or four plain words.",
+        "options": [
+          "exuberance",
+          "nostalgia",
+          "obscurity",
+          "austerity"
+        ],
+        "correct": 3,
+        "explanation": [
+          "exuberance = שפע ותוסס. הפוך מצמצום.",
+          "nostalgia = געגוע לעבר. ההסבר עוסק בסגנון, לא ברגש.",
+          "obscurity = עמימות. מילים פשוטות אינן סימן לעמימות.",
+          "austerity = צמצום, פשטות חמורה. שורות קצרות במילים פשוטות."
+        ]
+      },
+      {
+        "id": "sc-hard-11-q4",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "Officials tried to ____ fears about the water by drinking a glass of it in front of the cameras.",
+        "options": [
+          "arouse",
+          "articulate",
+          "allay",
+          "exploit"
+        ],
+        "correct": 2,
+        "explanation": [
+          "arouse = לעורר. שתייה פומבית אינה מעוררת פחד.",
+          "articulate = לנסח, לבטא. שתייה אינה ביטוי של פחד.",
+          "allay = להפיג. השתייה נועדה להראות שהמים בטוחים.",
+          "exploit = לנצל. ההדגמה מפריכה את הפחד, ולא מנצלת אותו."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-easy-12",
+    "type": "sentence-completion",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "sc-easy-12-q1",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "This knife is not ____ enough to cut the meat.",
+        "options": [
+          "loud",
+          "sweet",
+          "polite",
+          "sharp"
+        ],
+        "correct": 3,
+        "explanation": [
+          "loud = רועש. רעש אינו עוזר לחתוך.",
+          "sweet = מתוק. אינו מתאר סכין.",
+          "polite = מנומס. אינו מתאר חפץ.",
+          "sharp = חד. סכין קהה אינה חותכת."
+        ]
+      },
+      {
+        "id": "sc-easy-12-q2",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "Grandfather told us a ____ about a king who lost his shoes.",
+        "options": [
+          "recipe",
+          "number",
+          "story",
+          "color"
+        ],
+        "correct": 2,
+        "explanation": [
+          "recipe = מתכון. מתכון הוא הוראות לבישול.",
+          "number = מספר. מספר אינו עוסק במלך.",
+          "story = סיפור. מספרים סיפור על מלך.",
+          "color = צבע. לא מספרים צבע."
+        ]
+      },
+      {
+        "id": "sc-easy-12-q3",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "The museum is ____ on Mondays, so come on Tuesday instead.",
+        "options": [
+          "closed",
+          "free",
+          "warm",
+          "ready"
+        ],
+        "correct": 0,
+        "explanation": [
+          "closed = סגור. לכן צריך לבוא ביום אחר.",
+          "free = חינם. זו דווקא סיבה לבוא ביום שני.",
+          "warm = חמים. אינו סיבה לשנות את היום.",
+          "ready = מוכן. זו סיבה לבוא, ולא לדחות."
+        ]
+      },
+      {
+        "id": "sc-easy-12-q4",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "We planted the seeds in March, and the first flowers ____ in May.",
+        "options": [
+          "agreed",
+          "appeared",
+          "answered",
+          "traveled"
+        ],
+        "correct": 1,
+        "explanation": [
+          "agreed = הסכימו. פרחים אינם מסכימים.",
+          "appeared = הופיעו. הפרחים צצו חודשיים אחרי הזריעה.",
+          "answered = ענו. פרחים אינם עונים.",
+          "traveled = נסעו. פרחים אינם נוסעים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-easy-13",
+    "type": "sentence-completion",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "sc-easy-13-q1",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "It is ____ to cross the street when the light is red.",
+        "options": [
+          "dangerous",
+          "safe",
+          "healthy",
+          "polite"
+        ],
+        "correct": 0,
+        "explanation": [
+          "dangerous = מסוכן. באור אדום המכוניות נוסעות.",
+          "safe = בטוח. הפוך.",
+          "healthy = בריא. חצייה באדום אינה תורמת לבריאות.",
+          "polite = מנומס. אין בכך נימוס."
+        ]
+      },
+      {
+        "id": "sc-easy-13-q2",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "The teacher was ____ because all of her students had passed the test.",
+        "options": [
+          "angry",
+          "lonely",
+          "hungry",
+          "pleased"
+        ],
+        "correct": 3,
+        "explanation": [
+          "angry = כועסת. הצלחה אינה מכעיסה.",
+          "lonely = בודדה. אין קשר להצלחה.",
+          "hungry = רעבה. אין קשר להצלחה.",
+          "pleased = מרוצה. הצלחת התלמידים משמחת."
+        ]
+      },
+      {
+        "id": "sc-easy-13-q3",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "I am sorry, I took your coat by ____; it looks just like mine.",
+        "options": [
+          "heart",
+          "mistake",
+          "law",
+          "train"
+        ],
+        "correct": 1,
+        "explanation": [
+          "by heart = בעל פה. נאמר על לימוד.",
+          "by mistake = בטעות. המעילים דומים.",
+          "by law = לפי החוק. אינו מסביר לקיחת מעיל של אחר.",
+          "by train = ברכבת. אינו קשור לדמיון בין המעילים."
+        ]
+      },
+      {
+        "id": "sc-easy-13-q4",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "Too much water can ____ this plant, so water it only once a week.",
+        "options": [
+          "save",
+          "teach",
+          "kill",
+          "follow"
+        ],
+        "correct": 2,
+        "explanation": [
+          "save = להציל. אילו הציל אותו, היינו משקים יותר.",
+          "teach = ללמד. לא מלמדים צמח.",
+          "kill = להרוג. לכן צריך להשקות מעט.",
+          "follow = לעקוב אחרי. מים אינם עוקבים אחרי צמח."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-easy-14",
+    "type": "sentence-completion",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "sc-easy-14-q1",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "The two friends had a ____ and did not speak to each other for a week.",
+        "options": [
+          "picnic",
+          "secret",
+          "garden",
+          "quarrel"
+        ],
+        "correct": 3,
+        "explanation": [
+          "picnic = פיקניק. בילוי משותף אינו גורם לשתיקה.",
+          "secret = סוד. סוד משותף אינו מונע דיבור ביניהם.",
+          "garden = גינה. אינה סיבה לא לדבר.",
+          "quarrel = מריבה. לכן לא דיברו."
+        ]
+      },
+      {
+        "id": "sc-easy-14-q2",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "The package was ____ to the wrong address, so I never received it.",
+        "options": [
+          "shown",
+          "sent",
+          "tied",
+          "added"
+        ],
+        "correct": 1,
+        "explanation": [
+          "shown = הוצגה. לא מציגים חבילה לכתובת.",
+          "sent = נשלחה. הכתובת השגויה מסבירה מדוע לא הגיעה.",
+          "tied = נקשרה. לא קושרים חבילה לכתובת.",
+          "added = נוספה. לא מוסיפים חבילה לכתובת."
+        ]
+      },
+      {
+        "id": "sc-easy-14-q3",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "Most of the time I drink tea, but in the morning I ____ coffee.",
+        "options": [
+          "prefer",
+          "dislike",
+          "refuse",
+          "spill"
+        ],
+        "correct": 0,
+        "explanation": [
+          "prefer = מעדיף. but מנגיד בין רוב היום לבוקר.",
+          "dislike = לא אוהב. אין ניגוד לכך שהוא שותה תה.",
+          "refuse = מסרב ל. אין ניגוד לכך שהוא שותה תה.",
+          "spill = שופך. אינו מנוגד להרגל לשתות תה."
+        ]
+      },
+      {
+        "id": "sc-easy-14-q4",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "You have to be ____ to finish this puzzle; it can take many hours.",
+        "options": [
+          "famous",
+          "thirsty",
+          "patient",
+          "absent"
+        ],
+        "correct": 2,
+        "explanation": [
+          "famous = מפורסם. פרסום אינו עוזר לפתור פאזל.",
+          "thirsty = צמא. אין קשר.",
+          "patient = סבלני. נדרש זמן רב.",
+          "absent = נעדר. מי שנעדר אינו פותר."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-16",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-16-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The ____ between the two airports takes about an hour by train.",
+        "options": [
+          "journey",
+          "border",
+          "difference",
+          "competition"
+        ],
+        "correct": 0,
+        "explanation": [
+          "journey = נסיעה. נמשכת כשעה ברכבת.",
+          "border = גבול. גבול אינו נמשך שעה.",
+          "difference = הבדל. הבדל אינו \"לוקח\" שעה ברכבת.",
+          "competition = תחרות. תחרות אינה מתקיימת \"ברכבת\"."
+        ]
+      },
+      {
+        "id": "sc-medium-16-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The witness could not describe the thief, whose face had been ____ by a mask.",
+        "options": [
+          "injured",
+          "recognized",
+          "concealed",
+          "washed"
+        ],
+        "correct": 2,
+        "explanation": [
+          "injured = נפצעו. מסכה אינה פוצעת.",
+          "recognized = זוהו. אילו זוהו, היה אפשר לתאר אותו.",
+          "concealed = הוסתרו. מסכה מסתירה פנים.",
+          "washed = נשטפו. מסכה אינה שוטפת."
+        ]
+      },
+      {
+        "id": "sc-medium-16-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Not everyone welcomed the change; in fact, many employees were strongly ____ to it.",
+        "options": [
+          "devoted",
+          "attracted",
+          "related",
+          "opposed"
+        ],
+        "correct": 3,
+        "explanation": [
+          "devoted to = מסורים ל. הפוך מאי-קבלה.",
+          "attracted to = נמשכים ל. הפוך מאי-קבלה.",
+          "related to = קשורים ל. אינו מביע עמדה.",
+          "opposed to = מתנגדים ל. ממשיך את \"לא כולם קיבלו בברכה\"."
+        ]
+      },
+      {
+        "id": "sc-medium-16-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The wall was so thin that we could ____ hear every word our neighbors said.",
+        "options": [
+          "scarcely",
+          "distinctly",
+          "formerly",
+          "falsely"
+        ],
+        "correct": 1,
+        "explanation": [
+          "scarcely = בקושי. קיר דק אינו מקשה על השמיעה.",
+          "distinctly = בבירור. קיר דק מעביר קול היטב.",
+          "formerly = בעבר. אינו נובע מדקות הקיר.",
+          "falsely = באופן כוזב. לא שומעים \"באופן כוזב\" כל מילה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-17",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-17-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The museum has ____ a rare coin from a private collector, paying more than it had ever paid before.",
+        "options": [
+          "donated",
+          "auctioned",
+          "forged",
+          "acquired"
+        ],
+        "correct": 3,
+        "explanation": [
+          "donated = תרם. מי שתורם אינו משלם.",
+          "auctioned = מכר במכירה פומבית. המוכר מקבל כסף, ולא משלם.",
+          "forged = זייף. לא \"מזייפים מאספן\" תמורת תשלום.",
+          "acquired = רכש. המוזיאון שילם תמורת המטבע."
+        ]
+      },
+      {
+        "id": "sc-medium-17-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The medicine may cause sleepiness, so patients should ____ from driving after taking it.",
+        "options": [
+          "recover",
+          "refrain",
+          "benefit",
+          "originate"
+        ],
+        "correct": 1,
+        "explanation": [
+          "recover from = להחלים מ. נהיגה אינה מחלה.",
+          "refrain from = להימנע מ. ישנוניות מסוכנת בנהיגה.",
+          "benefit from = להפיק תועלת מ. הנהיגה כאן מסוכנת.",
+          "originate from = לנבוע מ. חולים אינם נובעים מנהיגה."
+        ]
+      },
+      {
+        "id": "sc-medium-17-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The two countries agreed to ____ trade by removing taxes on imported goods.",
+        "options": [
+          "restrict",
+          "forbid",
+          "promote",
+          "discourage"
+        ],
+        "correct": 2,
+        "explanation": [
+          "restrict = להגביל. הסרת מיסים עושה את ההפך.",
+          "forbid = לאסור. אם הסחר אסור, אין טעם להסיר מיסים.",
+          "promote = לקדם. הסרת מיסים מעודדת סחר.",
+          "discourage = להרתיע מ. הסרת מיסים עושה את ההפך."
+        ]
+      },
+      {
+        "id": "sc-medium-17-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The report is full of figures but offers little ____, leaving readers to work out what the figures mean.",
+        "options": [
+          "interpretation",
+          "repetition",
+          "information",
+          "decoration"
+        ],
+        "correct": 0,
+        "explanation": [
+          "interpretation = פרשנות. הקוראים נאלצים לפרש בעצמם.",
+          "repetition = חזרה. מיעוט חזרות אינו משאיר דבר לקוראים.",
+          "information = מידע. סותר דוח מלא נתונים.",
+          "decoration = קישוט. אינו קשור להבנת הנתונים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-18",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-18-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Heavy snow is rare in this region; ____, few people here own the tires needed to drive in it.",
+        "options": [
+          "otherwise",
+          "nonetheless",
+          "in contrast",
+          "therefore"
+        ],
+        "correct": 3,
+        "explanation": [
+          "otherwise = אחרת. החלק השני אינו מה שיקרה בתנאי הפוך.",
+          "nonetheless = אף על פי כן. אין ניגוד בין נדירות השלג לחוסר ציוד.",
+          "in contrast = לעומת זאת. אין כאן השוואה בין הפכים.",
+          "therefore = לכן. שלג נדיר, ולכן אין צורך בציוד מיוחד."
+        ]
+      },
+      {
+        "id": "sc-medium-18-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The desert fox has large ears, which help it to ____ heat and stay cool.",
+        "options": [
+          "release",
+          "absorb",
+          "store",
+          "generate"
+        ],
+        "correct": 0,
+        "explanation": [
+          "release = לשחרר. שחרור חום מקרר את הגוף.",
+          "absorb = לקלוט. קליטת חום מחממת.",
+          "store = לאגור. אגירת חום מחממת.",
+          "generate = לייצר. ייצור חום מחמם."
+        ]
+      },
+      {
+        "id": "sc-medium-18-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Because several pages were missing from his application, it was ____ at once.",
+        "options": [
+          "praised",
+          "completed",
+          "rejected",
+          "approved"
+        ],
+        "correct": 2,
+        "explanation": [
+          "praised = זכתה לשבח. חוסר בדפים אינו סיבה לשבח.",
+          "completed = הושלמה. סותר דפים חסרים.",
+          "rejected = נדחתה. בקשה חסרה אינה מתקבלת.",
+          "approved = אושרה. חוסר בדפים אינו סיבה לאישור מיידי."
+        ]
+      },
+      {
+        "id": "sc-medium-18-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "After three days of rain, the river ____ its banks and flooded the nearby fields.",
+        "options": [
+          "strengthened",
+          "overflowed",
+          "followed",
+          "resembled"
+        ],
+        "correct": 1,
+        "explanation": [
+          "strengthened = חיזק. גדות חזקות היו מונעות הצפה.",
+          "overflowed = עלה על גדותיו. לכן השדות הוצפו.",
+          "followed = הלך לאורך. נהר שנשאר בין גדותיו אינו מציף.",
+          "resembled = היה דומה ל. אין משמעות."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-19",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-19-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The speaker's accent was so strong that few listeners could ____ what he was saying.",
+        "options": [
+          "grasp",
+          "deny",
+          "ignore",
+          "forgive"
+        ],
+        "correct": 0,
+        "explanation": [
+          "grasp = להבין, לתפוס. מבטא כבד מקשה על ההבנה.",
+          "deny = להכחיש. מבטא אינו מונע הכחשה.",
+          "ignore = להתעלם מ. מבטא אינו מקשה להתעלם.",
+          "forgive = לסלוח על. אין קשר למבטא."
+        ]
+      },
+      {
+        "id": "sc-medium-19-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The factory was fined for ____ to install the safety equipment required by law.",
+        "options": [
+          "offering",
+          "agreeing",
+          "failing",
+          "hurrying"
+        ],
+        "correct": 2,
+        "explanation": [
+          "offering to = הצעה ל. לא קונסים על הצעה לקיים את החוק.",
+          "agreeing to = הסכמה ל. לא קונסים על הסכמה.",
+          "failing to = אי-ביצוע. הקנס ניתן כי לא התקינו.",
+          "hurrying to = מיהור ל. לא קונסים על זריזות."
+        ]
+      },
+      {
+        "id": "sc-medium-19-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "After years of conflict, the region at last enjoyed a long period of ____.",
+        "options": [
+          "hostility",
+          "uncertainty",
+          "scarcity",
+          "stability"
+        ],
+        "correct": 3,
+        "explanation": [
+          "hostility = עוינות. זהו המשך של הסכסוך.",
+          "uncertainty = אי-ודאות. לא \"נהנים\" ממנה.",
+          "scarcity = מחסור. לא \"נהנים\" ממנו.",
+          "stability = יציבות. after years of conflict... at last מצביע על שינוי לטובה."
+        ]
+      },
+      {
+        "id": "sc-medium-19-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The shy student was ____ to ask a question in front of the whole class.",
+        "options": [
+          "eager",
+          "reluctant",
+          "delighted",
+          "prompt"
+        ],
+        "correct": 1,
+        "explanation": [
+          "eager = להוטה. הפוך מביישנות.",
+          "reluctant = לא ששה, מהססת. מתאים לתלמידה ביישנית.",
+          "delighted = שמחה. ביישנית אינה שמחה לדבר מול כולם.",
+          "prompt = זריזה. הפוך מהיסוס."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-hard-12",
+    "type": "sentence-completion",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "sc-hard-12-q1",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The minister's departure was widely ____; she had hinted for months that she would leave in the spring.",
+        "options": [
+          "lamented",
+          "misconstrued",
+          "disputed",
+          "anticipated"
+        ],
+        "correct": 3,
+        "explanation": [
+          "lamented = בכו עליה. הרמזים מסבירים ציפייה, לא צער.",
+          "misconstrued = פורשה לא נכון. הרמזים דווקא הבהירו את הכוונה.",
+          "disputed = שנויה במחלוקת. עצם העזיבה אינה במחלוקת.",
+          "anticipated = צפויה. הרמזים הכינו את הציבור."
+        ]
+      },
+      {
+        "id": "sc-hard-12-q2",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "Few buildings of the period survive ____; most have lost at least a roof or a wall.",
+        "options": [
+          "derelict",
+          "intact",
+          "unnoticed",
+          "unoccupied"
+        ],
+        "correct": 1,
+        "explanation": [
+          "derelict = נטושים והרוסים. דווקא רבים שרדו במצב כזה.",
+          "intact = שלמים. רובם איבדו חלק מהמבנה.",
+          "unnoticed = בלי שיבחינו בהם. ההמשך עוסק בנזק, לא בתשומת לב.",
+          "unoccupied = לא מאוכלסים. ההמשך עוסק בנזק למבנה."
+        ]
+      },
+      {
+        "id": "sc-hard-12-q3",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The contract contains a ____ allowing the company to raise prices without notice, a detail that most customers overlook.",
+        "options": [
+          "clause",
+          "grievance",
+          "forfeit",
+          "remnant"
+        ],
+        "correct": 0,
+        "explanation": [
+          "clause = סעיף. סעיף בחוזה מעניק זכות לחברה.",
+          "grievance = טענה, תלונה. תלונה אינה מתירה להעלות מחירים.",
+          "forfeit = קנס, ויתור. אינו מעניק לחברה זכות.",
+          "remnant = שריד. אינו חלק מחוזה."
+        ]
+      },
+      {
+        "id": "sc-hard-12-q4",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The questions seemed innocent, but they had been designed to ____ the witness into contradicting himself.",
+        "options": [
+          "compel",
+          "dissuade",
+          "lure",
+          "exempt"
+        ],
+        "correct": 2,
+        "explanation": [
+          "compel = להכריח. שאלות שנראות תמימות אינן כפייה, ו-compel מקבל to.",
+          "dissuade = להניא מ. דורש from, והכוונה הפוכה.",
+          "lure into = לפתות ל. השאלות נראו תמימות והיו מלכודת.",
+          "exempt = לפטור מ. דורש from, ואינו מתאים למלכודת."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-hard-13",
+    "type": "sentence-completion",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "sc-hard-13-q1",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "Historians should beware of ____ modern attitudes to people who lived in a very different world.",
+        "options": [
+          "attributing",
+          "denying",
+          "restoring",
+          "conceding"
+        ],
+        "correct": 0,
+        "explanation": [
+          "attributing to = לייחס ל. זו הטעות: לייחס גישות מודרניות לאנשי העבר.",
+          "denying to = לשלול מ. ההזהרה היא מפני ייחוס, לא מפני שלילה.",
+          "restoring to = להשיב ל. לא היו להם גישות כאלה מלכתחילה.",
+          "conceding to = לוותר לטובת. אינו מתאר טעות של היסטוריון."
+        ]
+      },
+      {
+        "id": "sc-hard-13-q2",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "These bacteria are normally harmless, but they may become ____ in patients whose defenses are weak.",
+        "options": [
+          "benign",
+          "dormant",
+          "virulent",
+          "sterile"
+        ],
+        "correct": 2,
+        "explanation": [
+          "benign = שפירים, לא מזיקים. זהה ל-harmless, ולכן אין ניגוד.",
+          "dormant = רדומים. חיידק רדום אינו ניגוד ל\"לא מזיק\".",
+          "virulent = אלימים, גורמי מחלה. but מנגיד ל\"בלתי מזיקים\".",
+          "sterile = עקרים, סטריליים. אינו מתאר סכנה לחולה."
+        ]
+      },
+      {
+        "id": "sc-hard-13-q3",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The novelist was notoriously ____ about her private life and refused every request for an interview.",
+        "options": [
+          "forthcoming",
+          "guarded",
+          "indiscreet",
+          "sentimental"
+        ],
+        "correct": 1,
+        "explanation": [
+          "forthcoming = פתוחה, נכונה לשתף. הפוך.",
+          "guarded = שמורה, זהירה בדיבור. היא סירבה לכל ריאיון.",
+          "indiscreet = לא דיסקרטית. הפוך.",
+          "sentimental = רגשנית. אינו מסביר סירוב לריאיונות."
+        ]
+      },
+      {
+        "id": "sc-hard-13-q4",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The speech was a ____ of borrowed phrases, with hardly an original sentence in it.",
+        "options": [
+          "critique",
+          "scarcity",
+          "refinement",
+          "patchwork"
+        ],
+        "correct": 3,
+        "explanation": [
+          "critique = ביקורת. הנאום אינו מבקר את הביטויים.",
+          "scarcity = מחסור. סותר נאום מלא בביטויים שאולים.",
+          "refinement = עידון, שיפור. חוסר מקוריות אינו שיפור.",
+          "patchwork = טלאים שחוברו יחד. הנאום הורכב מביטויים שאולים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-hard-14",
+    "type": "sentence-completion",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "sc-hard-14-q1",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The court ruled that the letters were ____, as they had been obtained by illegal means.",
+        "options": [
+          "irrefutable",
+          "illegible",
+          "authentic",
+          "inadmissible"
+        ],
+        "correct": 3,
+        "explanation": [
+          "irrefutable = שאין להפריכם. דרך ההשגה אינה מחזקת אותם.",
+          "illegible = לא קריאים. דרך ההשגה אינה קשורה לכתב.",
+          "authentic = אותנטיים. השגה לא חוקית אינה מוכיחה זאת.",
+          "inadmissible = לא קבילים. הושגו בדרך לא חוקית."
+        ]
+      },
+      {
+        "id": "sc-hard-14-q2",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "Economic growth alone will not ____ poverty; its benefits must also reach those who have least.",
+        "options": [
+          "perpetuate",
+          "alleviate",
+          "entail",
+          "disguise"
+        ],
+        "correct": 1,
+        "explanation": [
+          "perpetuate = להנציח. ההמשך מדבר על תנאי להצלחה, לא על נזק.",
+          "alleviate = להקל, לצמצם. צמיחה לבדה אינה מספיקה.",
+          "entail = לגרור, לחייב. ההמשך עוסק בפתרון העוני.",
+          "disguise = להסוות. ההמשך עוסק בחלוקת התועלת."
+        ]
+      },
+      {
+        "id": "sc-hard-14-q3",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "Critics accused the mayor of ____, pointing out that he had flown to a conference on reducing air travel.",
+        "options": [
+          "hypocrisy",
+          "negligence",
+          "bribery",
+          "cowardice"
+        ],
+        "correct": 0,
+        "explanation": [
+          "hypocrisy = צביעות. מעשיו סתרו את מטרת הכנס.",
+          "negligence = רשלנות. הוא לא הזניח דבר.",
+          "bribery = שוחד. טיסה לכנס אינה שוחד.",
+          "cowardice = פחדנות. אין קשר לטיסה."
+        ]
+      },
+      {
+        "id": "sc-hard-14-q4",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The disease advances so ____ that many patients are unaware of it until serious harm has been done.",
+        "options": [
+          "conspicuously",
+          "violently",
+          "insidiously",
+          "erratically"
+        ],
+        "correct": 2,
+        "explanation": [
+          "conspicuously = באופן בולט. הפוך.",
+          "violently = באלימות. התפרצות אלימה מורגשת מייד.",
+          "insidiously = באופן סמוי וערמומי. החולים אינם מבחינים בה.",
+          "erratically = באופן לא סדיר. אינו מסביר חוסר מודעות."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-easy-15",
+    "type": "sentence-completion",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "sc-easy-15-q1",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "My grandmother ____ her glasses everywhere, but they were on her head.",
+        "options": [
+          "looked for",
+          "paid for",
+          "waited for",
+          "cared for"
+        ],
+        "correct": 0,
+        "explanation": [
+          "looked for = חיפשה. היא חיפשה בכל מקום, והם היו על ראשה.",
+          "paid for = שילמה על. לא משלמים \"בכל מקום\".",
+          "waited for = חיכתה ל. לא מחכים למשקפיים.",
+          "cared for = טיפלה ב. אינו מתאים ל\"בכל מקום, אבל\"."
+        ]
+      },
+      {
+        "id": "sc-easy-15-q2",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "The ladder is not ____; please hold it while I climb.",
+        "options": [
+          "yellow",
+          "new",
+          "short",
+          "steady"
+        ],
+        "correct": 3,
+        "explanation": [
+          "yellow = צהוב. הצבע אינו סיבה להחזיק.",
+          "new = חדש. גיל הסולם לבדו אינו מה שדורש החזקה.",
+          "short = קצר. אילו הבעיה הייתה אורך, החזקה לא הייתה עוזרת.",
+          "steady = יציב. סולם מתנדנד צריך שיחזיקו אותו."
+        ]
+      },
+      {
+        "id": "sc-easy-15-q3",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "We must book a table early, because this restaurant is very ____.",
+        "options": [
+          "quiet",
+          "cheap",
+          "popular",
+          "dirty"
+        ],
+        "correct": 2,
+        "explanation": [
+          "quiet = שקט. במקום שקט יש בדרך כלל מקום.",
+          "cheap = זול. המחיר לבדו אינו מחייב הזמנה.",
+          "popular = פופולרי. מגיעים אליו רבים, ולכן צריך להזמין מראש.",
+          "dirty = מלוכלך. זו סיבה לא לבוא."
+        ]
+      },
+      {
+        "id": "sc-easy-15-q4",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "In winter the sun ____ early, so it is dark when I leave work.",
+        "options": [
+          "rises",
+          "sets",
+          "shines",
+          "warms"
+        ],
+        "correct": 1,
+        "explanation": [
+          "rises = זורחת. זריחה מוקדמת אינה גורמת לחושך בערב.",
+          "sets = שוקעת. לכן חשוך בסוף יום העבודה.",
+          "shines = מאירה. שמש מאירה אינה גורמת לחושך.",
+          "warms = מחממת. אינו מסביר את החושך."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-easy-16",
+    "type": "sentence-completion",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "sc-easy-16-q1",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "She ____ to call me last night, but my phone never rang.",
+        "options": [
+          "forgot",
+          "refused",
+          "stopped",
+          "promised"
+        ],
+        "correct": 3,
+        "explanation": [
+          "forgot = שכחה. אם שכחה, ברור שהטלפון לא צלצל, ואין ניגוד.",
+          "refused = סירבה. גם כאן אין ניגוד לכך שלא צלצל.",
+          "stopped = עצרה כדי. אינו מתחבר לכך שהטלפון לא צלצל.",
+          "promised = הבטיחה. but מנגיד בין ההבטחה למה שקרה."
+        ]
+      },
+      {
+        "id": "sc-easy-16-q2",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "A good friend will tell you the ____, even when it is hard to hear.",
+        "options": [
+          "time",
+          "truth",
+          "way",
+          "alphabet"
+        ],
+        "correct": 1,
+        "explanation": [
+          "time = השעה. אין בה משהו שקשה לשמוע.",
+          "truth = האמת. לפעמים קשה לשמוע אותה.",
+          "way = הדרך. הכוונה לדרך אינה דבר קשה לשמיעה.",
+          "alphabet = האלפבית. אין קשר לחברות."
+        ]
+      },
+      {
+        "id": "sc-easy-16-q3",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "The bag tore, and all the oranges ____ across the floor.",
+        "options": [
+          "rolled",
+          "grew",
+          "cooked",
+          "waited"
+        ],
+        "correct": 0,
+        "explanation": [
+          "rolled = התגלגלו. תפוזים עגולים שנפלו מתגלגלים.",
+          "grew = צמחו. תפוזים אינם צומחים על הרצפה.",
+          "cooked = התבשלו. נפילה אינה בישול.",
+          "waited = חיכו. תפוזים אינם מחכים."
+        ]
+      },
+      {
+        "id": "sc-easy-16-q4",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "Please ____ your shoes before you come in; I have just washed the floor.",
+        "options": [
+          "put on",
+          "look at",
+          "take off",
+          "try on"
+        ],
+        "correct": 2,
+        "explanation": [
+          "put on = לנעול. נעליים ילכלכו את הרצפה.",
+          "look at = להסתכל על. לא ימנע לכלוך.",
+          "take off = לחלוץ. כדי לא ללכלך את הרצפה.",
+          "try on = למדוד. לא ימנע לכלוך."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-easy-17",
+    "type": "sentence-completion",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "sc-easy-17-q1",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "This bread is a week old and too ____ to eat.",
+        "options": [
+          "hard",
+          "fresh",
+          "soft",
+          "small"
+        ],
+        "correct": 0,
+        "explanation": [
+          "hard = קשה. לחם ישן מתייבש.",
+          "fresh = טרי. סותר לחם בן שבוע.",
+          "soft = רך. לחם רך קל לאכול.",
+          "small = קטן. הגודל אינו משתנה עם הזמן."
+        ]
+      },
+      {
+        "id": "sc-easy-17-q2",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "I did not hear the question; could you ____ it, please?",
+        "options": [
+          "answer",
+          "repeat",
+          "forget",
+          "correct"
+        ],
+        "correct": 1,
+        "explanation": [
+          "answer = לענות על. קודם צריך לשמוע אותה.",
+          "repeat = לחזור על. מבקשים לשמוע שוב.",
+          "forget = לשכוח. לא יעזור לשמוע.",
+          "correct = לתקן. הבעיה היא השמיעה, לא טעות."
+        ]
+      },
+      {
+        "id": "sc-easy-17-q3",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "Two firefighters ____ the old man from the burning house.",
+        "options": [
+          "invited",
+          "copied",
+          "rescued",
+          "borrowed"
+        ],
+        "correct": 2,
+        "explanation": [
+          "invited = הזמינו. לא מזמינים אדם מבית בוער.",
+          "copied = העתיקו. אין משמעות.",
+          "rescued = הצילו. זה תפקידם בשרפה.",
+          "borrowed = שאלו. לא שואלים אדם."
+        ]
+      },
+      {
+        "id": "sc-easy-17-q4",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "My brother is ____ of spiders and will not go into the garage.",
+        "options": [
+          "proud",
+          "fond",
+          "full",
+          "afraid"
+        ],
+        "correct": 3,
+        "explanation": [
+          "proud of = גאה ב. גאווה אינה מונעת כניסה.",
+          "fond of = אוהב. חיבה לעכבישים לא הייתה מונעת כניסה.",
+          "full of = מלא ב. אין משמעות לגבי אדם.",
+          "afraid of = מפחד מ. לכן אינו נכנס."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-20",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-20-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Ever since phones began to include good cameras, the ____ for ordinary cameras has fallen sharply.",
+        "options": [
+          "apology",
+          "cure",
+          "excuse",
+          "demand"
+        ],
+        "correct": 3,
+        "explanation": [
+          "apology = התנצלות. אינה \"יורדת בחדות\".",
+          "cure = תרופה. מצלמה אינה מחלה.",
+          "excuse = תירוץ. אין קשר למצלמות טובות בטלפון.",
+          "demand = ביקוש. הטלפון החליף את המצלמה, ופחות אנשים קונים אותה."
+        ]
+      },
+      {
+        "id": "sc-medium-20-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The lighthouse was built to ____ sailors of the rocks hidden beneath the waves.",
+        "options": [
+          "accuse",
+          "deprive",
+          "warn",
+          "relieve"
+        ],
+        "correct": 2,
+        "explanation": [
+          "accuse of = להאשים ב. מלחים אינם אשמים בסלעים.",
+          "deprive of = לשלול מ. לא שוללים ממלחים סלעים.",
+          "warn of = להזהיר מפני. סלעים נסתרים הם סכנה.",
+          "relieve of = לשחרר מנטל. סלעים אינם נטל שנושאים."
+        ]
+      },
+      {
+        "id": "sc-medium-20-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The play received ____ reviews: some critics loved it, while others left before the end.",
+        "options": [
+          "favorable",
+          "mixed",
+          "identical",
+          "hostile"
+        ],
+        "correct": 1,
+        "explanation": [
+          "favorable = חיוביות. מתעלם ממי שעזבו.",
+          "mixed = מעורבות. חלק אהבו וחלק לא.",
+          "identical = זהות. הדעות היו הפוכות.",
+          "hostile = עוינות. מתעלם ממי שאהבו."
+        ]
+      },
+      {
+        "id": "sc-medium-20-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The ancient book was so ____ that no one was allowed to turn its pages without special training.",
+        "options": [
+          "fragile",
+          "lengthy",
+          "amusing",
+          "ordinary"
+        ],
+        "correct": 0,
+        "explanation": [
+          "fragile = שברירי. דף עלול להיקרע במגע לא מיומן.",
+          "lengthy = ארוך. אורך אינו מחייב הכשרה לדפדוף.",
+          "amusing = משעשע. אין קשר לזהירות.",
+          "ordinary = רגיל. דבר רגיל אינו דורש טיפול מיוחד."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-21",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-21-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Because of a severe ____ of water, residents are not allowed to wash their cars this summer.",
+        "options": [
+          "surplus",
+          "purity",
+          "shortage",
+          "flow"
+        ],
+        "correct": 2,
+        "explanation": [
+          "surplus = עודף. בעודף אין סיבה להגביל.",
+          "purity = טוהר. מים טהורים אינם סיבה לאיסור.",
+          "shortage = מחסור. לכן מגבילים את השימוש.",
+          "flow = זרימה. זרימה חזקה אינה סיבה לחסוך."
+        ]
+      },
+      {
+        "id": "sc-medium-21-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The new manager wasted no time: she ____ three major changes in her first week.",
+        "options": [
+          "postponed",
+          "introduced",
+          "overlooked",
+          "resisted"
+        ],
+        "correct": 1,
+        "explanation": [
+          "postponed = דחתה. הפוך מ\"לא בזבזה זמן\".",
+          "introduced = הנהיגה. שלושה שינויים בשבוע מראים מהירות.",
+          "overlooked = לא שמה לב ל. אינו מעיד על פעולה מהירה.",
+          "resisted = התנגדה ל. \"לא בזבזה זמן\" מציג יוזמה, לא התנגדות."
+        ]
+      },
+      {
+        "id": "sc-medium-21-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "At first the two parties refused to speak to each other, but they ____ agreed to meet.",
+        "options": [
+          "eventually",
+          "previously",
+          "seldom",
+          "similarly"
+        ],
+        "correct": 0,
+        "explanation": [
+          "eventually = בסופו של דבר. at first... but מציג שינוי עם הזמן.",
+          "previously = קודם לכן. סותר את at first.",
+          "seldom = לעיתים נדירות. אינו מתאים להסכמה חד-פעמית.",
+          "similarly = באופן דומה. הסכמה אינה דומה לסירוב."
+        ]
+      },
+      {
+        "id": "sc-medium-21-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The artificial material ____ leather so closely that most buyers cannot tell the difference.",
+        "options": [
+          "damages",
+          "covers",
+          "outlasts",
+          "resembles"
+        ],
+        "correct": 3,
+        "explanation": [
+          "damages = מזיק ל. נזק אינו מקשה להבחין.",
+          "covers = מכסה. ההמשך עוסק בדמיון.",
+          "outlasts = מחזיק זמן רב יותר מ. עמידות אינה מקשה להבחין.",
+          "resembles = דומה ל. קשה להבחין בין השניים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-22",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-22-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The farmer's methods may seem old-fashioned, but they are remarkably ____; his harvest is always the best in the valley.",
+        "options": [
+          "effective",
+          "wasteful",
+          "traditional",
+          "harmful"
+        ],
+        "correct": 0,
+        "explanation": [
+          "effective = יעילות. היבול הטוב ביותר מוכיח זאת.",
+          "wasteful = בזבזניות. סותר תוצאה מצוינת.",
+          "traditional = מסורתיות. זהה ל-old-fashioned, ולכן אין ניגוד.",
+          "harmful = מזיקות. סותר יבול מצוין."
+        ]
+      },
+      {
+        "id": "sc-medium-22-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The guide ____ us to stay on the path, because the ground on either side was unstable.",
+        "options": [
+          "forbade",
+          "hesitated",
+          "tempted",
+          "urged"
+        ],
+        "correct": 3,
+        "explanation": [
+          "forbade = אסר על. הפוך: היציאה מהשביל היא שמסוכנת.",
+          "hesitated = היסס. אינו מקבל מושא us.",
+          "tempted = פיתה. לא מפתים אדם להיזהר.",
+          "urged = הפציר ב. סטייה מהשביל מסוכנת."
+        ]
+      },
+      {
+        "id": "sc-medium-22-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The hospital depends on ____ from the public, since the state pays for only half of its expenses.",
+        "options": [
+          "complaints",
+          "opinions",
+          "donations",
+          "patients"
+        ],
+        "correct": 2,
+        "explanation": [
+          "complaints = תלונות. אינן מכסות הוצאות.",
+          "opinions = דעות. אינן מכסות הוצאות.",
+          "donations = תרומות. הן מכסות את שאר ההוצאות.",
+          "patients = חולים. חולים אינם מממנים את החצי החסר \"מן הציבור\"."
+        ]
+      },
+      {
+        "id": "sc-medium-22-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The powerful new telescope revealed details that had been ____ to earlier astronomers.",
+        "options": [
+          "obvious",
+          "invisible",
+          "accessible",
+          "devoted"
+        ],
+        "correct": 1,
+        "explanation": [
+          "obvious = ברורים. דבר ברור אין צורך לגלות.",
+          "invisible = בלתי נראים. הטלסקופ גילה אותם לראשונה.",
+          "accessible = נגישים. סותר גילוי חדש.",
+          "devoted = מסורים. פרטים אינם מסורים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-hard-15",
+    "type": "sentence-completion",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "sc-hard-15-q1",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The ambassador's reply was a model of ____: it offended no one and committed her to nothing.",
+        "options": [
+          "bluntness",
+          "resolve",
+          "clarity",
+          "tact"
+        ],
+        "correct": 3,
+        "explanation": [
+          "bluntness = בוטות. בוטות עלולה לפגוע.",
+          "resolve = נחישות. היא לא התחייבה לדבר.",
+          "clarity = בהירות. תשובה שאינה מחייבת לדבר אינה מופת לבהירות.",
+          "tact = טקט. תשובה זהירה שאינה פוגעת באיש."
+        ]
+      },
+      {
+        "id": "sc-hard-15-q2",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The theory has been ____ by so many experiments that few scientists still question it.",
+        "options": [
+          "discredited",
+          "substantiated",
+          "inspired",
+          "constrained"
+        ],
+        "correct": 1,
+        "explanation": [
+          "discredited = הופרכה. אז רבים היו מפקפקים.",
+          "substantiated = אוששה, בוססה. לכן כמעט אין מי שמפקפק.",
+          "inspired = קיבלה השראה. מקור ההשראה אינו מסיר ספק.",
+          "constrained = הוגבלה. הגבלה אינה מסירה ספק."
+        ]
+      },
+      {
+        "id": "sc-hard-15-q3",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "Although the two terms are often used ____, there is a slight difference in meaning between them.",
+        "options": [
+          "sparingly",
+          "separately",
+          "interchangeably",
+          "figuratively"
+        ],
+        "correct": 2,
+        "explanation": [
+          "sparingly = במשורה. מיעוט שימוש אינו מנוגד להבדל.",
+          "separately = בנפרד. שימוש נפרד מתאים להבדל, ואין ניגוד.",
+          "interchangeably = זה במקום זה. although מנגיד בין השימוש להבדל.",
+          "figuratively = בהשאלה. אין ניגוד להבדל ביניהם."
+        ]
+      },
+      {
+        "id": "sc-hard-15-q4",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The talks reached an ____ when neither side would give up its principal demand.",
+        "options": [
+          "impasse",
+          "accord",
+          "optimum",
+          "equilibrium"
+        ],
+        "correct": 0,
+        "explanation": [
+          "impasse = מבוי סתום. אף צד לא ויתר.",
+          "accord = הסכם. סותר את העקשנות של שני הצדדים.",
+          "optimum = מצב מיטבי. סירוב הדדי אינו מצב מיטבי.",
+          "equilibrium = שיווי משקל. אינו מתאר משא ומתן שנתקע."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-hard-16",
+    "type": "sentence-completion",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "sc-hard-16-q1",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The scholar's interests were remarkably ____, ranging from medieval music to the chemistry of glass.",
+        "options": [
+          "narrow",
+          "superficial",
+          "conventional",
+          "eclectic"
+        ],
+        "correct": 3,
+        "explanation": [
+          "narrow = צרים. סותר טווח רחב כזה.",
+          "superficial = שטחיים. הרוחב אינו מעיד על שטחיות.",
+          "conventional = שגרתיים. השילוב הזה דווקא יוצא דופן.",
+          "eclectic = מגוונים ומתחומים רבים. ranging from... to מדגים זאת."
+        ]
+      },
+      {
+        "id": "sc-hard-16-q2",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The heat made us so ____ that even lifting a glass seemed an effort.",
+        "options": [
+          "restless",
+          "lethargic",
+          "agile",
+          "irate"
+        ],
+        "correct": 1,
+        "explanation": [
+          "restless = חסרי מנוחה. חסר מנוחה דווקא נע הרבה.",
+          "lethargic = חסרי אנרגיה. כל פעולה נראתה מאמץ.",
+          "agile = זריזים. הפוך.",
+          "irate = זועמים. כעס אינו מקשה להרים כוס."
+        ]
+      },
+      {
+        "id": "sc-hard-16-q3",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "Meant to simplify the system, the reform in fact ____ it by adding a new layer of bureaucracy.",
+        "options": [
+          "encumbered",
+          "streamlined",
+          "clarified",
+          "dismantled"
+        ],
+        "correct": 0,
+        "explanation": [
+          "encumbered = הכביד על. in fact מנגיד בין הכוונה לתוצאה.",
+          "streamlined = ייעל. זו הייתה הכוונה, לא התוצאה.",
+          "clarified = הבהיר. שכבת ביורוקרטיה אינה מבהירה.",
+          "dismantled = פירק. הוספת שכבה אינה פירוק."
+        ]
+      },
+      {
+        "id": "sc-hard-16-q4",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The critic's ____ remarks wounded the young actress, who had hoped for a word of encouragement.",
+        "options": [
+          "laudatory",
+          "cursory",
+          "caustic",
+          "benevolent"
+        ],
+        "correct": 2,
+        "explanation": [
+          "laudatory = משבחות. שבח אינו פוגע.",
+          "cursory = שטחיות וחטופות. ייתכן שיאכזבו, אך wounded מצביע על דברים פוגעניים.",
+          "caustic = עוקצניות, צורבות. הן פגעו בה.",
+          "benevolent = טובי לב. הפוך."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-hard-17",
+    "type": "sentence-completion",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "sc-hard-17-q1",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The region's prosperity proved ____; within a decade the mines were exhausted and the towns deserted.",
+        "options": [
+          "enduring",
+          "ephemeral",
+          "contagious",
+          "equitable"
+        ],
+        "correct": 1,
+        "explanation": [
+          "enduring = מתמשך. הפוך.",
+          "ephemeral = בן חלוף. השגשוג נמשך פחות מעשור.",
+          "contagious = מידבק. לא נאמר שהתפשט לאזורים אחרים.",
+          "equitable = מחולק בהגינות. ההמשך עוסק במשך, לא בחלוקה."
+        ]
+      },
+      {
+        "id": "sc-hard-17-q2",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The minister refused to be drawn into ____, saying that she would comment only on established facts.",
+        "options": [
+          "speculation",
+          "legislation",
+          "reconciliation",
+          "verification"
+        ],
+        "correct": 0,
+        "explanation": [
+          "speculation = השערות. היא מדברת רק על עובדות.",
+          "legislation = חקיקה. אינה מנוגדת לעובדות.",
+          "reconciliation = פיוס. אינו מנוגד לעובדות.",
+          "verification = אימות. אימות דווקא קשור לעובדות מבוססות."
+        ]
+      },
+      {
+        "id": "sc-hard-17-q3",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "Having read only a single introductory book, he has no more than a ____ knowledge of the law.",
+        "options": [
+          "profound",
+          "meticulous",
+          "rudimentary",
+          "privileged"
+        ],
+        "correct": 2,
+        "explanation": [
+          "profound = עמוק. סותר ספר מבוא יחיד.",
+          "meticulous = קפדני, מפורט. סותר ספר מבוא יחיד.",
+          "rudimentary = בסיסי ביותר. ספר מבוא אחד בלבד.",
+          "privileged = חסוי או מיוחס. אין קשר להיקף הידע."
+        ]
+      },
+      {
+        "id": "sc-hard-17-q4",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The judge warned the jury that the defendant's silence should not be ____ as an admission of guilt.",
+        "options": [
+          "imposed",
+          "revoked",
+          "deferred",
+          "construed"
+        ],
+        "correct": 3,
+        "explanation": [
+          "imposed = להיכפות. אינו מתחבר ל-as an admission.",
+          "revoked = להתבטל. שתיקה אינה מתבטלת.",
+          "deferred = להידחות. אינו מתחבר ל-as an admission.",
+          "construed as = להתפרש כ. שתיקה אינה הודאה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-easy-18",
+    "type": "sentence-completion",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "sc-easy-18-q1",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "I was so ____ that I fell asleep on the sofa at seven in the evening.",
+        "options": [
+          "tired",
+          "excited",
+          "worried",
+          "surprised"
+        ],
+        "correct": 0,
+        "explanation": [
+          "tired = עייף. לכן נרדמתי מוקדם.",
+          "excited = נרגש. התרגשות מקשה להירדם.",
+          "worried = מודאג. דאגה מקשה להירדם.",
+          "surprised = מופתע. הפתעה אינה גורמת להירדם."
+        ]
+      },
+      {
+        "id": "sc-easy-18-q2",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "She had a good map, ____ she got lost on the way to the hotel.",
+        "options": [
+          "so",
+          "or",
+          "yet",
+          "unless"
+        ],
+        "correct": 2,
+        "explanation": [
+          "so = לכן. מפה טובה אינה גורמת ללכת לאיבוד.",
+          "or = או. אין כאן שתי אפשרויות לבחירה.",
+          "yet = ובכל זאת. ניגוד: הייתה לה מפה טובה, והיא הלכה לאיבוד.",
+          "unless = אלא אם כן. שני הדברים כבר קרו, ואין תנאי."
+        ]
+      },
+      {
+        "id": "sc-easy-18-q3",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "Can you ____ me to use this machine? I have never seen one before.",
+        "options": [
+          "learn",
+          "know",
+          "study",
+          "teach"
+        ],
+        "correct": 3,
+        "explanation": [
+          "learn = ללמוד. מלכודת: מי שלומד הוא אני, לא מי שמסביר.",
+          "know = לדעת. אי אפשר \"לדעת אותי להשתמש\".",
+          "study = ללמוד, לחקור. גם כאן הפעולה היא של הלומד.",
+          "teach = ללמד מישהו. אני מבקש שתלמד אותי."
+        ]
+      },
+      {
+        "id": "sc-easy-18-q4",
+        "type": "sentence-completion",
+        "level": "easy",
+        "text": "Do not throw these clothes ____; someone else may need them.",
+        "options": [
+          "back",
+          "away",
+          "at",
+          "up"
+        ],
+        "correct": 1,
+        "explanation": [
+          "throw back = לזרוק בחזרה. לא מתאים לבגדים שמישהו צריך.",
+          "throw away = להשליך לפח. חבל, כי מישהו עשוי להזדקק להן.",
+          "throw at = לזרוק לעבר. דורש מטרה אחרי מילת היחס.",
+          "throw up = להקיא, או לזרוק למעלה. אינו מתאים לבגדים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-23",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-23-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The letters were ____ in a safe so that no one could read them without permission.",
+        "options": [
+          "displayed",
+          "discovered",
+          "locked",
+          "forgotten"
+        ],
+        "correct": 2,
+        "explanation": [
+          "displayed = הוצגו. הצגה מאפשרת לכולם לקרוא.",
+          "discovered = התגלו. גילוי אינו מונע קריאה.",
+          "locked = ננעלו. כדי למנוע קריאה בלי רשות.",
+          "forgotten = נשכחו. שכחה אינה נעשית \"כדי ש\"."
+        ]
+      },
+      {
+        "id": "sc-medium-23-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Not until she read the letter a second time did she ____ that it was a joke.",
+        "options": [
+          "intend",
+          "realize",
+          "insist",
+          "pretend"
+        ],
+        "correct": 1,
+        "explanation": [
+          "intend = להתכוון. היא קראה את המכתב, ולא תכננה את הבדיחה.",
+          "realize = להבין, לקלוט. רק בקריאה השנייה הבינה.",
+          "insist = להתעקש. קריאה חוזרת מובילה להבנה, לא להתעקשות.",
+          "pretend = להעמיד פנים. אין רמז להעמדת פנים."
+        ]
+      },
+      {
+        "id": "sc-medium-23-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The speech was translated ____, so the foreign guests heard each sentence only a moment after it was spoken.",
+        "options": [
+          "simultaneously",
+          "subsequently",
+          "inaccurately",
+          "privately"
+        ],
+        "correct": 0,
+        "explanation": [
+          "simultaneously = בו-זמנית. התרגום נשמע כמעט יחד עם הנאום.",
+          "subsequently = לאחר מכן. סותר תרגום באותו רגע.",
+          "inaccurately = לא במדויק. אינו מסביר את המהירות.",
+          "privately = באופן פרטי. אינו מסביר את המהירות."
+        ]
+      },
+      {
+        "id": "sc-medium-23-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The museum's collection is so large that only a small ____ of it can be exhibited at any one time.",
+        "options": [
+          "majority",
+          "addition",
+          "donation",
+          "fraction"
+        ],
+        "correct": 3,
+        "explanation": [
+          "majority = רוב. \"רוב קטן\" מהאוסף אינו מתאים ל-only.",
+          "addition = תוספת. לא מציגים \"תוספת של האוסף\".",
+          "donation = תרומה. לא מציגים \"תרומה של האוסף\".",
+          "fraction = חלק קטן. האוסף גדול מכדי להציג את כולו."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-24",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-24-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The farmers' protest was entirely ____: no one was hurt and nothing was damaged.",
+        "options": [
+          "peaceful",
+          "violent",
+          "pointless",
+          "unexpected"
+        ],
+        "correct": 0,
+        "explanation": [
+          "peaceful = שקטה, לא אלימה. איש לא נפגע.",
+          "violent = אלימה. הפוך.",
+          "pointless = חסרת טעם. ההסבר עוסק בהיעדר נזק, לא בתועלת.",
+          "unexpected = לא צפויה. ההסבר אינו עוסק בהפתעה."
+        ]
+      },
+      {
+        "id": "sc-medium-24-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "A good summary should ____ the main points and leave out minor details.",
+        "options": [
+          "omit",
+          "contradict",
+          "conceal",
+          "highlight"
+        ],
+        "correct": 3,
+        "explanation": [
+          "omit = להשמיט. את העיקר לא משמיטים.",
+          "contradict = לסתור. סיכום אינו סותר את המקור.",
+          "conceal = להסתיר. סיכום חושף את העיקר.",
+          "highlight = להדגיש. בניגוד להשמטת פרטים שוליים."
+        ]
+      },
+      {
+        "id": "sc-medium-24-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The two treatments are equally effective, but the second is ____ because it has fewer side effects.",
+        "options": [
+          "inferior",
+          "preferable",
+          "doubtful",
+          "equivalent"
+        ],
+        "correct": 1,
+        "explanation": [
+          "inferior = נחות. מיעוט תופעות לוואי הוא יתרון, לא חיסרון.",
+          "preferable = עדיף. פחות תופעות לוואי הן יתרון.",
+          "doubtful = מוטל בספק. סותר את equally effective.",
+          "equivalent = שווה ערך. but מציג הבדל ביניהם."
+        ]
+      },
+      {
+        "id": "sc-medium-24-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Despite his doctor's ____, he returned to work only two days after the operation.",
+        "options": [
+          "approval",
+          "encouragement",
+          "advice",
+          "success"
+        ],
+        "correct": 2,
+        "explanation": [
+          "approval = אישור. אם הרופא אישר, אין מקום ל-despite.",
+          "encouragement = עידוד. עידוד לחזור אינו מתאים ל-despite.",
+          "advice = עצה. despite = למרות. הרופא יעץ לנוח.",
+          "success = הצלחה. ניתוח מוצלח מסביר חזרה מהירה, ואין ניגוד."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-25",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-25-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "In winter, snow makes the valley ____ by car, and supplies have to be brought in by helicopter.",
+        "options": [
+          "reachable",
+          "uninhabited",
+          "attractive",
+          "inaccessible"
+        ],
+        "correct": 3,
+        "explanation": [
+          "reachable = שאפשר להגיע אליו. אז לא היה צורך במסוק.",
+          "uninhabited = לא מיושב. אילו לא גרו שם, לא היו מביאים אספקה.",
+          "attractive = מושך. אינו מסביר את הצורך במסוק.",
+          "inaccessible = לא נגיש. לכן נדרש מסוק."
+        ]
+      },
+      {
+        "id": "sc-medium-25-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Wolves were once common in the area, but they were hunted almost to ____.",
+        "options": [
+          "captivity",
+          "perfection",
+          "extinction",
+          "survival"
+        ],
+        "correct": 2,
+        "explanation": [
+          "captivity = שבי. ציד אינו מביא לשבי.",
+          "perfection = שלמות. אינו תוצאה של ציד.",
+          "extinction = הכחדה. but מנגיד ל\"נפוצים בעבר\".",
+          "survival = הישרדות. ציד פוגע בהישרדות."
+        ]
+      },
+      {
+        "id": "sc-medium-25-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The prize money was divided ____ among the four winners, each of them receiving one quarter.",
+        "options": [
+          "randomly",
+          "equally",
+          "reluctantly",
+          "gradually"
+        ],
+        "correct": 1,
+        "explanation": [
+          "randomly = באקראי. חלוקה אקראית לא הייתה נותנת לכולם רבע.",
+          "equally = שווה בשווה. כל אחד קיבל רבע.",
+          "reluctantly = באי-רצון. אין רמז לכך.",
+          "gradually = בהדרגה. ההמשך עוסק בגודל החלק, לא בקצב."
+        ]
+      },
+      {
+        "id": "sc-medium-25-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The teacher's sense of humor made even the dullest subjects ____.",
+        "options": [
+          "enjoyable",
+          "tedious",
+          "compulsory",
+          "theoretical"
+        ],
+        "correct": 0,
+        "explanation": [
+          "enjoyable = מהנים. even the dullest מציג ניגוד.",
+          "tedious = משעממים. זהה ל-dull, ואין השפעה של ההומור.",
+          "compulsory = חובה. הומור אינו הופך מקצוע לחובה.",
+          "theoretical = תאורטיים. אין קשר להומור."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-medium-26",
+    "type": "sentence-completion",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "sc-medium-26-q1",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "The company denied that it had ____ the river, although dead fish were found near its factory.",
+        "options": [
+          "purified",
+          "contaminated",
+          "crossed",
+          "protected"
+        ],
+        "correct": 1,
+        "explanation": [
+          "purified = טיהרה. אין סיבה להכחיש טיהור.",
+          "contaminated = זיהמה. הדגים המתים מחזקים את החשד.",
+          "crossed = חצתה. חצייה אינה הורגת דגים.",
+          "protected = הגנה על. אין סיבה להכחיש הגנה."
+        ]
+      },
+      {
+        "id": "sc-medium-26-q2",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "These plastic chairs can be ____ on top of one another when they are not in use.",
+        "options": [
+          "scattered",
+          "occupied",
+          "stretched",
+          "stacked"
+        ],
+        "correct": 3,
+        "explanation": [
+          "scattered = פוזרו. פיזור אינו \"זה על זה\".",
+          "occupied = תפוסים. כיסא שאינו בשימוש אינו תפוס.",
+          "stretched = נמתחו. כיסאות פלסטיק אינם נמתחים.",
+          "stacked = נערמו זה על זה. כך חוסכים מקום."
+        ]
+      },
+      {
+        "id": "sc-medium-26-q3",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "After a short ____ caused by rain, the match continued and ended in a draw.",
+        "options": [
+          "interruption",
+          "celebration",
+          "victory",
+          "performance"
+        ],
+        "correct": 0,
+        "explanation": [
+          "interruption = הפסקה. המשחק נמשך אחר כך.",
+          "celebration = חגיגה. גשם אינו גורם לחגיגה.",
+          "victory = ניצחון. המשחק הסתיים בתיקו.",
+          "performance = הופעה. הגשם אינו גורם להופעה."
+        ]
+      },
+      {
+        "id": "sc-medium-26-q4",
+        "type": "sentence-completion",
+        "level": "medium",
+        "text": "Her new novel is far longer than her ____ ones, none of which had more than two hundred pages.",
+        "options": [
+          "upcoming",
+          "present",
+          "previous",
+          "eventual"
+        ],
+        "correct": 2,
+        "explanation": [
+          "upcoming = הבאים. סותר את had, שמתאר ספרים קיימים.",
+          "present = נוכחי. הספר הנוכחי הוא החדש עצמו.",
+          "previous = קודמים. ניגוד ל-new, והזמן הוא עבר.",
+          "eventual = שיבואו בסוף. סותר את had."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-hard-18",
+    "type": "sentence-completion",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "sc-hard-18-q1",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The law does not apply ____; events that took place before it was passed are not affected.",
+        "options": [
+          "uniformly",
+          "retroactively",
+          "impartially",
+          "indefinitely"
+        ],
+        "correct": 1,
+        "explanation": [
+          "uniformly = באופן אחיד. ההסבר עוסק בזמן, לא באחידות.",
+          "retroactively = למפרע. החוק אינו חל על אירועים קודמים.",
+          "impartially = ללא משוא פנים. ההסבר עוסק בזמן.",
+          "indefinitely = ללא הגבלת זמן. ההסבר עוסק בעבר, לא בתוקף עתידי."
+        ]
+      },
+      {
+        "id": "sc-hard-18-q2",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The speech was a thinly ____ attack on her rival, whose name she was careful never to mention.",
+        "options": [
+          "veiled",
+          "dispersed",
+          "sliced",
+          "populated"
+        ],
+        "correct": 0,
+        "explanation": [
+          "thinly veiled = מוסווה בקושי. ברור במי מדובר, אף שהשם לא נאמר.",
+          "dispersed = מפוזר. אינו מתאים להתקפה בלי שם.",
+          "sliced = פרוס. מתאים ללחם, לא לנאום.",
+          "populated = מאוכלס. מתאים לאזור, לא לנאום."
+        ]
+      },
+      {
+        "id": "sc-hard-18-q3",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The chronicle contains so many errors that its value as a historical source is ____.",
+        "options": [
+          "inestimable",
+          "undisputed",
+          "intrinsic",
+          "negligible"
+        ],
+        "correct": 3,
+        "explanation": [
+          "inestimable = שלא יסולא בפז. הפוך.",
+          "undisputed = שאין עליו עוררין. הפוך.",
+          "intrinsic = פנימי, מהותי. אינו נובע מטעויות.",
+          "negligible = זניח. ריבוי טעויות פוגע בערכו."
+        ]
+      },
+      {
+        "id": "sc-hard-18-q4",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "Nothing in his calm manner ____ the anxiety that he was later to describe in his diary.",
+        "options": [
+          "relieved",
+          "provoked",
+          "betrayed",
+          "deserved"
+        ],
+        "correct": 2,
+        "explanation": [
+          "relieved = הקל. המשפט עוסק בכך שאיש לא ראה את החרדה.",
+          "provoked = עורר. רוגע אינו מעורר חרדה, ואין כאן הסתרה.",
+          "betrayed = הסגיר, גילה. החרדה לא ניכרה בהתנהגותו.",
+          "deserved = היה ראוי ל. אין משמעות."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-hard-19",
+    "type": "sentence-completion",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "sc-hard-19-q1",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The two accounts ____ so perfectly that the detective suspected the witnesses of having rehearsed them.",
+        "options": [
+          "diverged",
+          "wavered",
+          "lapsed",
+          "tallied"
+        ],
+        "correct": 3,
+        "explanation": [
+          "diverged = נבדלו. עדויות שונות אינן מרמזות על תיאום.",
+          "wavered = היססו. היסוס אינו \"מושלם\".",
+          "lapsed = פגו. אינו מתאים לעדויות שהושמעו.",
+          "tallied = התאימו זה לזה. התאמה מושלמת עוררה חשד."
+        ]
+      },
+      {
+        "id": "sc-hard-19-q2",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "Years of irrigation have reduced the once ____ river to a mere trickle.",
+        "options": [
+          "mighty",
+          "meager",
+          "stagnant",
+          "seasonal"
+        ],
+        "correct": 0,
+        "explanation": [
+          "mighty = אדיר. once... reduced to מציג ניגוד לטפטוף.",
+          "meager = דל. אין ניגוד לטפטוף.",
+          "stagnant = עומד. נהר עומד אינו ניגוד מתאים לטפטוף.",
+          "seasonal = עונתי. אינו מציג ניגוד בגודל."
+        ]
+      },
+      {
+        "id": "sc-hard-19-q3",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "Far from being a ____, the artist sold his paintings for large sums and dined with the wealthy.",
+        "options": [
+          "celebrity",
+          "pauper",
+          "patron",
+          "craftsman"
+        ],
+        "correct": 1,
+        "explanation": [
+          "celebrity = ידוען. ההמשך דווקא מתאים לידוען.",
+          "pauper = עני מרוד. far from מציב אותו מול עושר.",
+          "patron = פטרון אמנות. ההמשך אינו שולל זאת בבירור, ואינו ניגוד לעושר.",
+          "craftsman = בעל מלאכה. אינו ניגוד לעושר."
+        ]
+      },
+      {
+        "id": "sc-hard-19-q4",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The committee's ruling is ____: no court or higher authority has the power to change it.",
+        "options": [
+          "provisional",
+          "unprecedented",
+          "irrevocable",
+          "arbitrary"
+        ],
+        "correct": 2,
+        "explanation": [
+          "provisional = זמני. הפוך.",
+          "unprecedented = חסר תקדים. ההסבר עוסק בסופיות, לא בחידוש.",
+          "irrevocable = שאין לבטלו. אין מי שיכול לשנות.",
+          "arbitrary = שרירותי. ההסבר עוסק בסופיות, לא בנימוקים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-hard-20",
+    "type": "sentence-completion",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "sc-hard-20-q1",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The chemical is added in such ____ quantities that no one can taste it.",
+        "options": [
+          "lavish",
+          "erratic",
+          "minute",
+          "exact"
+        ],
+        "correct": 2,
+        "explanation": [
+          "lavish = נדיבות. כמות גדולה הייתה מורגשת.",
+          "erratic = לא קבועות. לא מסביר היעדר טעם.",
+          "minute (נהגה מַיינְיוּט) = זעירות. לכן אי אפשר לטעום.",
+          "exact = מדויקות. דיוק אינו מבטל טעם."
+        ]
+      },
+      {
+        "id": "sc-hard-20-q2",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "Scholars were quick to ____ the letter as a forgery, but the public went on believing in it for years.",
+        "options": [
+          "authenticate",
+          "commission",
+          "emulate",
+          "denounce"
+        ],
+        "correct": 3,
+        "explanation": [
+          "authenticate = לאמת. אין מאמתים מסמך כזיוף.",
+          "commission = להזמין עבודה. חוקרים אינם מזמינים את הזיוף.",
+          "emulate = לחקות. אין ניגוד לאמונת הציבור.",
+          "denounce as = לגנות, להוקיע כ. but מנגיד לאמונת הציבור."
+        ]
+      },
+      {
+        "id": "sc-hard-20-q3",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "Whatever its ____ as a work of art, the film is an invaluable record of village life.",
+        "options": [
+          "shortcomings",
+          "virtues",
+          "accolades",
+          "origins"
+        ],
+        "correct": 0,
+        "explanation": [
+          "shortcomings = חסרונות. whatever its... = יהיו חסרונותיו אשר יהיו, הוא תיעוד יקר ערך.",
+          "virtues = מעלות. אין ניגוד בין מעלות לערך התיעודי.",
+          "accolades = שבחים. אין ניגוד לערך התיעודי.",
+          "origins = מקורות. אין ניגוד לערך התיעודי."
+        ]
+      },
+      {
+        "id": "sc-hard-20-q4",
+        "type": "sentence-completion",
+        "level": "hard",
+        "text": "The negotiator remained ____ in the face of repeated insults, never once raising his voice.",
+        "options": [
+          "belligerent",
+          "composed",
+          "indignant",
+          "garrulous"
+        ],
+        "correct": 1,
+        "explanation": [
+          "belligerent = לוחמני. הפוך.",
+          "composed = רגוע, מאופק. הוא לא הרים את קולו.",
+          "indignant = ממורמר, נזעם. סותר איפוק.",
+          "garrulous = פטפטן. אינו קשור לאיפוק מול עלבונות."
+        ]
+      }
+    ]
   }
 ]

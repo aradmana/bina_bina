@@ -999,5 +999,3786 @@
         ]
       }
     ]
+  },
+  {
+    "id": "rc-easy-4",
+    "type": "reading",
+    "level": "easy",
+    "passage": {
+      "title": "The Dance of the Bees",
+      "paragraphs": [
+        "A honeybee that finds a field full of flowers has a problem. The field may be far from her home, and she can carry only a little food at a time. It would be much better if other bees came to help. But how can she tell them where to go? Bees cannot speak or draw a map. Instead, they dance.",
+        "When the bee returns to the hive, she moves in a special way on the wall, in the dark. She walks in a straight line while shaking her body from side to side. Then she turns, goes back to the beginning and does it again. Other bees stand close to her and follow her movements by touching her.",
+        "The straight part of the dance gives two pieces of information. Its direction shows the way to the flowers in relation to the sun. If the bee walks straight up the wall, for example, the flowers are in the same direction as the sun. The time she spends on the straight line shows the distance: a longer dance means that the flowers are farther away.",
+        "The dancing bee also brings the smell of the flowers on her body, and this helps the others to find the right place. After a short time, many of them fly out. They have never seen the field, but they know where to look for it.",
+        "Scientists needed many years to understand this dance. Today it is one of the best-known examples of the way in which animals share information."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-easy-4-q1",
+        "type": "reading",
+        "level": "easy",
+        "text": "What is the passage mainly about?",
+        "options": [
+          "Why bees like some flowers more than others",
+          "How bees build their homes in the dark",
+          "Why scientists find it hard to study bees",
+          "How bees tell one another where to find food"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הקטע אינו משווה בין סוגי פרחים.",
+          "הכוורת החשוכה היא רק המקום שבו רוקדים.",
+          "הזמן שנדרש למדענים מוזכר רק בסוף.",
+          "נכון: הקטע מסביר את הריקוד, שמוסר היכן נמצאים הפרחים."
+        ]
+      },
+      {
+        "id": "rc-easy-4-q2",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the first paragraph, why does the bee need help?",
+        "options": [
+          "She does not remember where the field is.",
+          "She cannot carry much food by herself.",
+          "She is afraid to fly far from her home.",
+          "She has not found enough flowers."
+        ],
+        "correct": 1,
+        "explanation": [
+          "הבעיה היא איך לספר לאחרות, לא שהיא שכחה.",
+          "נכון: she can carry only a little food at a time.",
+          "הפחד אינו מוזכר.",
+          "סותר: השדה מלא פרחים."
+        ]
+      },
+      {
+        "id": "rc-easy-4-q3",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the third paragraph, a longer dance means that",
+        "options": [
+          "there are more flowers in the field",
+          "the flowers are farther from the hive",
+          "the bee is more tired than usual",
+          "the sun is higher in the sky"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הקטע קושר את האורך למרחק, לא לכמות.",
+          "נכון: a longer dance means that the flowers are farther away.",
+          "עייפות אינה מוזכרת.",
+          "השמש קשורה לכיוון, לא לאורך הריקוד."
+        ]
+      },
+      {
+        "id": "rc-easy-4-q4",
+        "type": "reading",
+        "level": "easy",
+        "text": "In the fourth paragraph, the word \"others\" refers to",
+        "options": [
+          "flowers",
+          "smells",
+          "places",
+          "bees"
+        ],
+        "correct": 3,
+        "explanation": [
+          "flowers = פרחים. הפרחים אינם מחפשים מקום.",
+          "smells = ריחות. הריח הוא מה שעוזר, לא מי שנעזר.",
+          "places = מקומות. מחפשים מקום, והמקום אינו מחפש.",
+          "נכון: the others = הדבורים האחרות בכוורת."
+        ]
+      },
+      {
+        "id": "rc-easy-4-q5",
+        "type": "reading",
+        "level": "easy",
+        "text": "It can be understood from the passage that the bees that follow the dance",
+        "options": [
+          "reach the field although they have never been there",
+          "need the light of the sun in order to follow the dance",
+          "wait for the dancing bee to lead the way",
+          "learn the dance only after many years"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: They have never seen the field, but they know where to look.",
+          "סותר: הריקוד נעשה בחושך, והן עוקבות במגע.",
+          "הקטע אומר שהן יודעות בעצמן היכן לחפש.",
+          "השנים הרבות מתייחסות למדענים, לא לדבורים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-medium-4",
+    "type": "reading",
+    "level": "medium",
+    "passage": {
+      "title": "The Rules of the Line",
+      "paragraphs": [
+        "Few social arrangements are as simple as the line. People who have never met stand one behind another, and whoever came first is served first. There is usually no guard to enforce this order and no law that requires it. Nevertheless, anyone who walks straight to the front will quickly discover how strongly the others feel about it.",
+        "The reason is not only that we dislike losing time. A single person who pushes in may delay each of the others by no more than a minute, yet their anger is far greater than such a delay would justify. What offends them is the unfairness. A line treats everyone alike: the rich and the poor, the important and the unknown all wait their turn. To jump the line is to claim that one's own time is worth more than that of other people.",
+        "Not every line, however, follows the rule of first come, first served, and people do not always object. In a hospital emergency room, a patient who has just arrived may be treated before others who have waited for hours. Most accept this, provided that the reason is clear. Similarly, many people will let a stranger with a single item go ahead of them in a shop. What matters, it seems, is not the order itself but the feeling that it rests on a principle that everyone could accept.",
+        "Those who design public places have learned from this. In many banks and airports, several separate lines have been replaced by one long line that leads to all the counters. It may look discouraging, but no one has to watch a neighboring line move faster. The wait is not necessarily shorter, but it is easier to bear, because nobody who arrived later can be served earlier."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-medium-4-q1",
+        "type": "reading",
+        "level": "medium",
+        "text": "What is the main idea of the passage?",
+        "options": [
+          "People would behave badly in lines if there were no laws.",
+          "People dislike lines mainly because they waste time.",
+          "People accept waiting when they feel that the order is fair.",
+          "People in modern cities spend too much time in lines."
+        ],
+        "correct": 2,
+        "explanation": [
+          "סותר: אין חוק, ובכל זאת הסדר נשמר.",
+          "סותר: The reason is not only that we dislike losing time.",
+          "נכון: העיקרון ההוגן חשוב יותר מהסדר או מהזמן.",
+          "הקטע אינו עוסק בכמות הזמן הכוללת."
+        ]
+      },
+      {
+        "id": "rc-medium-4-q2",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the second paragraph, people's anger at someone who pushes in",
+        "options": [
+          "depends on whether that person is rich or poor",
+          "is greater than the lost time alone can explain",
+          "lasts no longer than about a minute",
+          "disappears once they have been served"
+        ],
+        "correct": 1,
+        "explanation": [
+          "העשירים והעניים מוזכרים כדי להראות שהתור שוויוני.",
+          "נכון: far greater than such a delay would justify.",
+          "דקה היא משך העיכוב, לא משך הכעס.",
+          "הקטע אינו אומר מתי הכעס חולף."
+        ]
+      },
+      {
+        "id": "rc-medium-4-q3",
+        "type": "reading",
+        "level": "medium",
+        "text": "The emergency room is mentioned as an example of a place where",
+        "options": [
+          "people become angry because they must wait for hours",
+          "the rule of first come, first served is most useful",
+          "people accept an order that is not based on arrival",
+          "lines are managed better than they are in shops"
+        ],
+        "correct": 2,
+        "explanation": [
+          "סותר: רובם מקבלים זאת כשהסיבה ברורה.",
+          "הפוך: שם הכלל הזה אינו נשמר.",
+          "נכון: מי שהגיע עכשיו עשוי להיכנס קודם, והאנשים מקבלים זאת.",
+          "אין השוואה של איכות הניהול."
+        ]
+      },
+      {
+        "id": "rc-medium-4-q4",
+        "type": "reading",
+        "level": "medium",
+        "text": "In the third paragraph, the word \"provided\" could best be replaced by",
+        "options": [
+          "even though",
+          "as soon as",
+          "in order",
+          "as long as"
+        ],
+        "correct": 3,
+        "explanation": [
+          "even though = אף על פי ש. היה הופך תנאי לניגוד.",
+          "as soon as = מיד כאשר. מציין זמן, לא תנאי.",
+          "in order that = כדי ש. מציין מטרה.",
+          "נכון: provided that = בתנאי ש, כל עוד."
+        ]
+      },
+      {
+        "id": "rc-medium-4-q5",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the last paragraph, the advantage of one long line is that",
+        "options": [
+          "no one is overtaken by a person who came later",
+          "customers are served in a much shorter time",
+          "banks and airports need fewer counters",
+          "it looks shorter than several separate lines"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: nobody who arrived later can be served earlier.",
+          "סותר: The wait is not necessarily shorter.",
+          "מספר הדלפקים אינו מוזכר כיתרון.",
+          "סותר: It may look discouraging."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-medium-5",
+    "type": "reading",
+    "level": "medium",
+    "passage": {
+      "title": "Paths That Nobody Planned",
+      "paragraphs": [
+        "In almost every park there is a path that does not appear on any map. It leaves the paved walkway, cuts across the grass and joins the walkway again a little farther on. No architect designed it and no worker built it. It was made, one step at a time, by people who were in a hurry. City planners call such tracks \"desire paths,\" because they show where people actually wish to go.",
+        "A desire path usually begins with a single person who takes a shortcut. The first walkers leave hardly any trace, but the bent grass suggests to those who follow that this way is possible. As more people use it, the grass dies, the soil hardens and the track becomes easier to see and to walk on. The path thus grows more attractive precisely because it has been used.",
+        "Planners react to these tracks in different ways. Some regard them as damage. They put up fences or plant bushes, only to find that a new track soon appears beside the obstacle. Others treat them as useful information. Instead of asking why people refuse to use the official route, they ask what is wrong with it. There are even designers who prefer to plant grass between new buildings, wait several months and pave the paths that have formed.",
+        "This last approach has obvious appeal, but it should not be adopted without thought. The shortest way is not always the best one: it may run through a place where rare flowers grow or force pedestrians to cross a dangerous road. Furthermore, the tracks reflect the habits of those who walk most, and may tell us little about people who find walking difficult. A desire path is therefore best understood as a suggestion. It deserves an answer, although the answer need not always be yes."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-medium-5-q1",
+        "type": "reading",
+        "level": "medium",
+        "text": "What is the main purpose of the passage?",
+        "options": [
+          "To complain about people who damage public parks",
+          "To discuss what unplanned paths can teach planners",
+          "To explain how paved walkways are designed and built",
+          "To advise walkers on finding shorter routes in a city"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הנזק הוא רק דעתם של חלק מהמתכננים.",
+          "נכון: הקטע מסביר כיצד נוצרים השבילים ומה אפשר ללמוד מהם, כולל מגבלות.",
+          "הקטע עוסק דווקא בשבילים שלא תוכננו.",
+          "אין בקטע עצות להולכי רגל."
+        ]
+      },
+      {
+        "id": "rc-medium-5-q2",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the second paragraph, a desire path becomes easier to use as",
+        "options": [
+          "the grass on it grows back",
+          "planners mark it more clearly",
+          "people stop taking shortcuts",
+          "more people walk on it"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הפוך: הדשא מת.",
+          "השביל נוצר בלי מתכננים.",
+          "הפוך: השביל הוא עצמו קיצור דרך.",
+          "נכון: ככל שמשתמשים בו יותר, הדשא מת והאדמה מתקשה."
+        ]
+      },
+      {
+        "id": "rc-medium-5-q3",
+        "type": "reading",
+        "level": "medium",
+        "text": "What does the third paragraph say about fences and bushes?",
+        "options": [
+          "They often fail to stop people from leaving the walkway.",
+          "They are the best way to protect new grass.",
+          "They are used mainly between new buildings.",
+          "They help designers to see where people wish to go."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: a new track soon appears beside the obstacle.",
+          "סותר: שביל חדש מופיע לידם.",
+          "בין בניינים חדשים שותלים דשא ומחכים.",
+          "מה שעוזר לכך הוא השבילים עצמם."
+        ]
+      },
+      {
+        "id": "rc-medium-5-q4",
+        "type": "reading",
+        "level": "medium",
+        "text": "In the last paragraph, the author mentions rare flowers in order to show that",
+        "options": [
+          "people enjoy walking through beautiful places",
+          "planners seldom know what grows in a park",
+          "a popular route may have disadvantages",
+          "grass is not the only plant harmed by fences"
+        ],
+        "correct": 2,
+        "explanation": [
+          "הפרחים הם סיבה לא לסלול שם, ולא משיכה.",
+          "הקטע אינו מאשים את המתכננים בחוסר ידע.",
+          "נכון: הדרך הקצרה אינה תמיד הטובה, למשל כשהיא פוגעת בפרחים.",
+          "הנזק בדוגמה נגרם מהליכה, לא מגדרות."
+        ]
+      },
+      {
+        "id": "rc-medium-5-q5",
+        "type": "reading",
+        "level": "medium",
+        "text": "By saying that a desire path \"deserves an answer,\" the author means that planners should",
+        "options": [
+          "ask walkers in person why they created it",
+          "pave it before it causes any further damage",
+          "consider it seriously, even if they do not pave it",
+          "explain to the public in detail why using it is forbidden"
+        ],
+        "correct": 2,
+        "explanation": [
+          "ה\"תשובה\" היא דימוי, לא ריאיון.",
+          "סותר: the answer need not always be yes.",
+          "נכון: השביל הוא הצעה, והתשובה לא חייבת להיות חיובית.",
+          "הקטע אינו מציע לאסור."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-hard-4",
+    "type": "reading",
+    "level": "hard",
+    "passage": {
+      "title": "When the Measure Becomes the Goal",
+      "paragraphs": [
+        "Suppose that a hospital wishes to know how well its emergency department is performing. Quality of care is difficult to observe directly, so the managers choose something that can be counted: the average time patients wait before seeing a doctor. At first the figure is illuminating. Then bonuses are attached to it, and it begins, almost imperceptibly, to lose its meaning. Patients are greeted promptly by a doctor who asks one question and disappears. The waiting time falls; the care does not improve.",
+        "The difficulty is a general one. A measure is useful because it is correlated with something we value but cannot easily quantify. Once people are rewarded for the measure itself, however, they have reason to raise it by whatever means are cheapest, and these need not include the behavior it was meant to reflect. Schools judged by examination results may teach little but examination technique. Researchers judged by the number of their publications may divide one good article into three thin ones. No one need be dishonest for this to occur; it is enough that everyone respond sensibly to the incentives.",
+        "It is tempting to conclude that measurement should be abandoned in favor of the judgment of experienced people. Yet judgment has failings of its own. It can be swayed by friendship, prejudice or mere habit, and those who are harmed by it often have no way of proving that they were. Numbers, for all their limitations, can at least be challenged in public.",
+        "A more modest conclusion seems warranted. Measures do most good when they prompt questions and most harm when they are allowed to settle them. Using several indicators at once makes each harder to manipulate, and changing them from time to time helps as well. Above all, those who rely on a figure ought to keep asking what it was originally supposed to tell them, for that is precisely what is forgotten first."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-hard-4-q1",
+        "type": "reading",
+        "level": "hard",
+        "text": "Which of the following best expresses the main idea of the passage?",
+        "options": [
+          "Measures are valuable, but they become misleading when treated as goals.",
+          "Measures should be replaced by the judgment of experienced people.",
+          "Hospitals and schools suffer from having too few reliable measures.",
+          "People who are measured at work tend to become dishonest."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: הקטע מציג תועלת, עיוות ומסקנה מתונה.",
+          "המחבר דוחה את המסקנה הזו בפסקה השלישית.",
+          "הבעיה היא השימוש במדדים, לא מיעוטם.",
+          "סותר: No one need be dishonest for this to occur."
+        ]
+      },
+      {
+        "id": "rc-hard-4-q2",
+        "type": "reading",
+        "level": "hard",
+        "text": "In the hospital example, the waiting time falls because",
+        "options": [
+          "the bonuses attract a larger number of doctors",
+          "fewer patients come to the emergency department",
+          "managers stop counting the patients who wait longest",
+          "doctors see patients quickly without truly treating them"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הקטע אינו מזכיר גיוס רופאים.",
+          "מספר החולים אינו מוזכר.",
+          "הקטע אינו אומר שהנתונים זויפו.",
+          "נכון: הרופא שואל שאלה אחת ונעלם."
+        ]
+      },
+      {
+        "id": "rc-hard-4-q3",
+        "type": "reading",
+        "level": "hard",
+        "text": "According to the second paragraph, a measure loses its value when",
+        "options": [
+          "it is correlated with something that is hard to quantify",
+          "people can improve it without improving what it represents",
+          "those who are measured do not understand it",
+          "it is applied to schools as well as to researchers"
+        ],
+        "correct": 1,
+        "explanation": [
+          "זו דווקא הסיבה שמדד מועיל.",
+          "נכון: אפשר להעלות את המדד בלי ההתנהגות שהוא אמור לשקף.",
+          "הבעיה היא תגובה הגיונית לתמריץ, לא חוסר הבנה.",
+          "אלה דוגמאות לתופעה, לא הסיבה לה."
+        ]
+      },
+      {
+        "id": "rc-hard-4-q4",
+        "type": "reading",
+        "level": "hard",
+        "text": "The author discusses the failings of judgment in order to",
+        "options": [
+          "prove that numbers are never influenced by prejudice",
+          "explain why experienced people dislike being measured",
+          "suggest that judgment and measurement fail for the same reason",
+          "show that giving up measurement would not solve the problem"
+        ],
+        "correct": 3,
+        "explanation": [
+          "המחבר מודה שלמספרים יש מגבלות.",
+          "הקטע אינו עוסק ברגשותיהם.",
+          "הסיבות שונות: כאן חברות ודעה קדומה, שם תמריצים.",
+          "נכון: גם לשיפוט יש פגמים, ולכן אין לזנוח את המדידה."
+        ]
+      },
+      {
+        "id": "rc-hard-4-q5",
+        "type": "reading",
+        "level": "hard",
+        "text": "By saying that measures do most harm when they are \"allowed to settle\" questions, the author warns against",
+        "options": [
+          "asking too many questions about a figure",
+          "treating a figure as the final word",
+          "changing the figures that are used too often",
+          "using more than one figure at the same time"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הפוך: המחבר מעודד שאלות.",
+          "נכון: to settle a question = להכריע בה. הסכנה היא לסיים את הדיון במספר.",
+          "המחבר דווקא ממליץ להחליף מדדים מדי פעם.",
+          "המחבר ממליץ על כמה מדדים יחד."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-easy-5",
+    "type": "reading",
+    "level": "easy",
+    "passage": {
+      "title": "The Moon and the Sea",
+      "paragraphs": [
+        "Visitors to the beach are sometimes surprised. In the morning, they put their towels near the water. A few hours later, the water has come up and the towels are wet. In other places, boats that were floating at noon lie on the sand in the evening. The sea has gone away, but it will come back. This regular movement of the sea, up and down, is called the tide.",
+        "The main cause of the tide is the moon. The moon pulls the earth toward it, and the water of the oceans moves more easily than the land. On the side of the earth that is near the moon, the water rises a little. At the same time, the water also rises on the opposite side of the earth. Because the earth turns, most beaches pass through both of these high areas every day. This is why there are usually two high tides and two low tides in about twenty-five hours.",
+        "The sun pulls the water too, but it is much farther away, so its effect is smaller. When the sun, the moon and the earth stand in one line, the two pulls work together, and the tide is especially high.",
+        "The tide is not the same everywhere. In the open ocean, and in seas that are almost closed, such as the Mediterranean, the change is so small that many people never notice it. In some narrow bays, however, the water may rise more than ten meters. Sailors and fishermen in such places must know the hours of the tide well, because a harbor that is deep in the morning may be empty by the afternoon."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-easy-5-q1",
+        "type": "reading",
+        "level": "easy",
+        "text": "What is the passage mainly about?",
+        "options": [
+          "What the tide is and what causes it",
+          "How sailors and fishermen use the moon",
+          "Why it is dangerous to swim in the sea",
+          "How far the moon and the sun are from us"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: הקטע מגדיר את הגאות והשפל ומסביר את סיבותיהם.",
+          "הדייגים והמלחים מוזכרים רק בסוף, בהקשר של שעות הגאות.",
+          "סכנה בשחייה אינה מוזכרת.",
+          "המרחק מוזכר רק כדי להסביר השפעה."
+        ]
+      },
+      {
+        "id": "rc-easy-5-q2",
+        "type": "reading",
+        "level": "easy",
+        "text": "The author tells about the wet towels in order to",
+        "options": [
+          "explain why visitors should come early",
+          "give an example of how the water rises",
+          "show that many beaches are too small",
+          "describe the weather near the sea"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הקטע אינו נותן עצות למבקרים.",
+          "נכון: המגבות נרטבות כי המים עלו.",
+          "גודל החוף אינו הנושא.",
+          "מזג האוויר אינו מוזכר."
+        ]
+      },
+      {
+        "id": "rc-easy-5-q3",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the second paragraph, most beaches have two high tides because",
+        "options": [
+          "the moon goes around the earth twice a day",
+          "the earth turns through two areas of high water",
+          "the land moves more easily than the water",
+          "the sun and the moon each cause one of them"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הקטע מדבר על סיבוב כדור הארץ, לא על הקפה כפולה של הירח.",
+          "נכון: המים עולים בשני צדדים, וכדור הארץ מסתובב דרכם.",
+          "הפוך: המים נעים ביתר קלות.",
+          "שתי הגאויות נגרמות בעיקר מהירח."
+        ]
+      },
+      {
+        "id": "rc-easy-5-q4",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the third paragraph, the sun has a smaller effect than the moon because it",
+        "options": [
+          "is farther away",
+          "is much hotter",
+          "cannot be seen at night",
+          "does not pull the water"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: it is much farther away, so its effect is smaller.",
+          "החום אינו מוזכר.",
+          "הלילה אינו מוזכר.",
+          "סותר: The sun pulls the water too."
+        ]
+      },
+      {
+        "id": "rc-easy-5-q5",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the last paragraph, sailors in some narrow bays must be careful because",
+        "options": [
+          "the tide there is too small to be noticed",
+          "the hours of the tide are not known",
+          "many boats come to the harbor together",
+          "the harbor may lose its water in a few hours"
+        ],
+        "correct": 3,
+        "explanation": [
+          "זה נכון לים הפתוח ולים התיכון, לא למפרצים האלה.",
+          "סותר: הם צריכים להכיר את השעות, ולכן הן ידועות.",
+          "צפיפות סירות אינה מוזכרת.",
+          "נכון: a harbor that is deep in the morning may be empty by the afternoon."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-easy-6",
+    "type": "reading",
+    "level": "easy",
+    "passage": {
+      "title": "There Is No Lead in a Pencil",
+      "paragraphs": [
+        "Many people believe that there is lead in a pencil. In English, the dark part in the middle is even called \"the lead.\" In fact, a pencil does not contain any lead at all. The dark material is graphite, a soft kind of carbon. So where does the wrong name come from?",
+        "In the 1500s, a large amount of very pure graphite was found in the north of England. The people of the area did not know what it was. It was dark and shiny, and it left a mark when it was rubbed on something, so they thought that it was a kind of lead. Shepherds used it to mark their sheep. Later, chemists discovered that the material was not a metal, but by that time everyone was used to the old name.",
+        "The first pencils were simply sticks of graphite. They broke easily and made the fingers dirty, so people put string around them. Later, they put the graphite between two pieces of wood, as we do today.",
+        "Pure graphite was rare and expensive. At the end of the 1700s, a French inventor found a way to use less of it. He mixed graphite powder with clay and baked the mixture in an oven. This method had another advantage. By changing the amount of clay, he could make pencils that were harder or softer. More clay gives a hard pencil with a light line, and less clay gives a soft pencil with a dark one.",
+        "Pencils are still made in this way today. They are cheap, they work without electricity, and a mistake can easily be erased."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-easy-6-q1",
+        "type": "reading",
+        "level": "easy",
+        "text": "What is the main purpose of the passage?",
+        "options": [
+          "To show that pencils are better than pens",
+          "To warn people about the dangers of lead",
+          "To explain what pencils are made of and how they developed",
+          "To teach readers how to choose the right pencil for drawing"
+        ],
+        "correct": 2,
+        "explanation": [
+          "אין בקטע השוואה לעטים.",
+          "סכנות העופרת אינן מוזכרות.",
+          "נכון: הקטע מסביר את החומר, את מקור השם ואת התפתחות העיפרון.",
+          "אין הדרכה לבחירת עיפרון."
+        ]
+      },
+      {
+        "id": "rc-easy-6-q2",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the second paragraph, people thought that graphite was lead because",
+        "options": [
+          "it looked like metal and left a mark",
+          "it was found in the same place as lead",
+          "chemists had told them so",
+          "it was used by shepherds"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: It was dark and shiny, and it left a mark.",
+          "מקום המצאה של עופרת אינו מוזכר.",
+          "הפוך: הכימאים גילו שזו טעות.",
+          "השימוש אצל רועים הוא תוצאה, לא סיבה לטעות."
+        ]
+      },
+      {
+        "id": "rc-easy-6-q3",
+        "type": "reading",
+        "level": "easy",
+        "text": "In the third paragraph, why did people put string around the graphite?",
+        "options": [
+          "To join it to another piece and make a longer pencil",
+          "To make its line darker",
+          "To keep it from breaking and their hands from getting dirty",
+          "To hang it around their necks"
+        ],
+        "correct": 2,
+        "explanation": [
+          "חיבור בין מקלות אינו מוזכר.",
+          "כהות הקו תלויה בכמות החימר.",
+          "נכון: They broke easily and made the fingers dirty.",
+          "תלייה אינה מוזכרת."
+        ]
+      },
+      {
+        "id": "rc-easy-6-q4",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the fourth paragraph, a pencil with more clay",
+        "options": [
+          "is softer and makes a darker line",
+          "is harder and makes a lighter line",
+          "costs more than one with less clay",
+          "breaks more easily than one of pure graphite"
+        ],
+        "correct": 1,
+        "explanation": [
+          "זה נכון לפחות חימר.",
+          "נכון: More clay gives a hard pencil with a light line.",
+          "הגרפיט הוא החומר היקר, לא החימר.",
+          "הקטע אינו משווה שבירות בין השניים."
+        ]
+      },
+      {
+        "id": "rc-easy-6-q5",
+        "type": "reading",
+        "level": "easy",
+        "text": "The name \"lead\" is still used today because",
+        "options": [
+          "some of the pencils sold today still contain lead",
+          "the French inventor chose to call it so",
+          "graphite is now known to be a kind of lead",
+          "people were already used to it when the truth was found"
+        ],
+        "correct": 3,
+        "explanation": [
+          "סותר: a pencil does not contain any lead at all.",
+          "הממציא אינו קשור לשם.",
+          "סותר: גרפיט הוא סוג של פחמן.",
+          "נכון: by that time everyone was used to the old name."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-medium-6",
+    "type": "reading",
+    "level": "medium",
+    "passage": {
+      "title": "Reading at the Speed of Speech",
+      "paragraphs": [
+        "When we watch a foreign film, we rarely think about the subtitles unless something is wrong with them. A clumsy phrase or a line that vanishes too soon is noticed at once; good work passes unseen. Yet the few words at the bottom of the screen are the result of a surprising number of decisions.",
+        "The first difficulty is space. A subtitle usually occupies no more than two short lines and remains on the screen for only a few seconds. Actors, however, can speak faster than most viewers can read. The translator must therefore leave things out. Repetitions, greetings and names that the audience already knows are the first to go. The skill lies in shortening what a character says without changing who the character seems to be. A nervous man who never finishes his sentences should not sound calm and precise merely because precise sentences are shorter.",
+        "Humor presents a different kind of problem. A joke that depends on two words sounding alike in one language will almost never work in another. The translator may explain it, but an explained joke is seldom funny. More often she replaces it with another joke, one that keeps the mood of the scene even though the words are new. Viewers who know both languages sometimes protest that the subtitle is \"wrong.\" In a sense they are right, but a faithful translation that leaves the audience puzzled while the characters laugh would be a greater failure.",
+        "It is sometimes suggested that subtitles are only a poor substitute for understanding the original. This may be so, but they also offer something that dubbing does not. We hear the actors' real voices, with all their anger or hesitation, while the text quietly supplies the meaning. The best subtitles are those that allow us to forget, by the end of the film, that we have been reading at all."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-medium-6-q1",
+        "type": "reading",
+        "level": "medium",
+        "text": "What is the passage mainly about?",
+        "options": [
+          "The reasons why foreign films are popular",
+          "The choices involved in writing good subtitles",
+          "The best way to learn a language from films",
+          "The mistakes that translators make most often"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הפופולריות של סרטים אינה נדונה.",
+          "נכון: הקטע מתאר את ההחלטות שמאחורי הכתוביות: קיצור, הומור ורושם.",
+          "לימוד שפה אינו מוזכר.",
+          "טעויות מוזכרות בקצרה, אך אינן הנושא."
+        ]
+      },
+      {
+        "id": "rc-medium-6-q2",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the second paragraph, translators must shorten what is said because",
+        "options": [
+          "viewers cannot read as fast as actors speak",
+          "long sentences make characters seem nervous",
+          "audiences dislike films with too much talking",
+          "the names of characters are often too long"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: Actors can speak faster than most viewers can read.",
+          "הדמות הלחוצה היא דוגמה לשמירה על אופי.",
+          "הקטע אינו אומר זאת.",
+          "שמות מושמטים כי הצופים כבר מכירים אותם."
+        ]
+      },
+      {
+        "id": "rc-medium-6-q3",
+        "type": "reading",
+        "level": "medium",
+        "text": "The example of the nervous man is used to show that a translator should",
+        "options": [
+          "correct sentences that are not finished",
+          "give nervous characters fewer lines",
+          "preserve a character's way of speaking",
+          "choose the most precise words available"
+        ],
+        "correct": 2,
+        "explanation": [
+          "הפוך: תיקון היה משנה את הדמות.",
+          "הקטע אינו מציע זאת.",
+          "נכון: אסור שהקיצור ישנה את הרושם שהדמות יוצרת.",
+          "הדיוק עלול דווקא לפגוע באופי."
+        ]
+      },
+      {
+        "id": "rc-medium-6-q4",
+        "type": "reading",
+        "level": "medium",
+        "text": "The author would most likely agree that a joke in a film",
+        "options": [
+          "should be translated as literally as possible",
+          "should be left out if it cannot be explained",
+          "is usually funnier in translation than in the original",
+          "may be changed completely if the new one suits the scene"
+        ],
+        "correct": 3,
+        "explanation": [
+          "סותר: תרגום נאמן שמבלבל הוא כישלון גדול יותר.",
+          "המחבר מעדיף החלפה, ולא השמטה או הסבר.",
+          "הקטע אינו טוען זאת.",
+          "נכון: עדיף להחליף בדיחה ולשמור על האווירה."
+        ]
+      },
+      {
+        "id": "rc-medium-6-q5",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the last paragraph, one advantage of subtitles over dubbing is that they",
+        "options": [
+          "let the audience hear the actors' own voices",
+          "make the original language easy to learn",
+          "are cheaper and quicker to produce",
+          "help viewers remember the film for longer"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: We hear the actors' real voices.",
+          "לימוד השפה אינו מוזכר.",
+          "עלות וזמן אינם מוזכרים.",
+          "זכירת הסרט אינה מוזכרת."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-medium-7",
+    "type": "reading",
+    "level": "medium",
+    "passage": {
+      "title": "The Vanishing Night",
+      "paragraphs": [
+        "For most of human history, night was truly dark. Anyone who looked up on a clear evening could see thousands of stars and the pale band of the Milky Way. Today many children grow up in cities without ever having seen that band. The stars have not moved, of course. They are hidden behind a glow that we ourselves have created.",
+        "The glow comes from lamps that send much of their light where it is not needed. A street lamp is meant to illuminate the pavement, but a badly designed one shines sideways and upward as well. The light strikes dust and drops of water in the air and is scattered in every direction, so that the entire sky above a town turns a dull orange or gray. This is known as light pollution.",
+        "Astronomers were the first to complain, but they are not the only ones affected. Many insects circle a lamp until they are exhausted, instead of feeding or finding a mate. Newly hatched sea turtles, which head for the brightest horizon in order to reach the sea, may crawl toward a hotel instead. Birds that migrate at night can lose their way over brightly lit cities. Human beings, too, have bodies that are adjusted to the alternation of light and darkness.",
+        "What distinguishes light pollution from most other kinds is how easily it can be reversed. Oil that has been spilled may remain for decades, but unwanted light is gone as soon as the lamp is turned off. Nor does the cure require people to walk in darkness. Lamps can be covered so that they shine only downward, dimmed when the streets are empty and fitted with bulbs of a warmer color. Such measures often save money as well. The main obstacle is not technical at all. It is the widespread belief that a brighter street must be a safer one, a belief that is not always justified: a harsh light also creates deep shadows."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-medium-7-q1",
+        "type": "reading",
+        "level": "medium",
+        "text": "What is the main purpose of the passage?",
+        "options": [
+          "To explain why astronomers prefer to work far from cities",
+          "To argue that the streets of cities should be left dark at night",
+          "To describe the problem of light pollution and ways to reduce it",
+          "To compare the behavior of animals by day and by night"
+        ],
+        "correct": 2,
+        "explanation": [
+          "האסטרונומים מוזכרים רק כראשונים שהתלוננו.",
+          "סותר: Nor does the cure require people to walk in darkness.",
+          "נכון: הקטע מתאר את התופעה, את נזקיה ואת הפתרונות.",
+          "בעלי החיים הם דוגמאות לנזק."
+        ]
+      },
+      {
+        "id": "rc-medium-7-q2",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the second paragraph, the sky above a town glows because",
+        "options": [
+          "the pavement reflects the light of the stars",
+          "orange lamps are brighter than others",
+          "there are more clouds over cities",
+          "light is scattered by particles in the air"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הכוכבים אינם המקור לזוהר.",
+          "הצבע הכתום הוא תיאור השמיים, לא של עוצמת המנורות.",
+          "עננים אינם מוזכרים.",
+          "נכון: האור פוגע באבק ובטיפות מים ומתפזר."
+        ]
+      },
+      {
+        "id": "rc-medium-7-q3",
+        "type": "reading",
+        "level": "medium",
+        "text": "The sea turtles are mentioned as an example of animals that",
+        "options": [
+          "are attracted to the warmth of lamps",
+          "are misled by artificial light",
+          "avoid beaches on which there are hotels",
+          "can find the sea only in total darkness"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הם נמשכים לאופק הבהיר, לא לחום.",
+          "נכון: הם פונים אל האור של המלון במקום אל הים.",
+          "הפוך: הם עלולים לזחול לעבר המלון.",
+          "הם מסתמכים דווקא על האופק הבהיר."
+        ]
+      },
+      {
+        "id": "rc-medium-7-q4",
+        "type": "reading",
+        "level": "medium",
+        "text": "The author compares light with spilled oil in order to show that light pollution",
+        "options": [
+          "is just as harmful to sea animals",
+          "can be ended much more quickly",
+          "receives less attention in the news",
+          "is caused by the same industries"
+        ],
+        "correct": 1,
+        "explanation": [
+          "ההשוואה עוסקת במשך הנזק, לא בחומרתו.",
+          "נכון: האור נעלם ברגע שמכבים, והנפט נשאר עשרות שנים.",
+          "סיקור אינו מוזכר.",
+          "גורמי הזיהום אינם מושווים."
+        ]
+      },
+      {
+        "id": "rc-medium-7-q5",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the last paragraph, the greatest difficulty in reducing light pollution is",
+        "options": [
+          "the high cost of replacing the lamps in every street",
+          "the lack of suitable technology",
+          "the assumption that more light means more safety",
+          "the deep shadows found in empty streets"
+        ],
+        "correct": 2,
+        "explanation": [
+          "סותר: האמצעים לעיתים חוסכים כסף.",
+          "סותר: The main obstacle is not technical at all.",
+          "נכון: the widespread belief that a brighter street must be a safer one.",
+          "הצללים מובאים כטענה נגד אור חזק מדי."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-hard-5",
+    "type": "reading",
+    "level": "hard",
+    "passage": {
+      "title": "In Praise of Useless Knowledge",
+      "paragraphs": [
+        "Governments that finance scientific research understandably want to know what they will receive in return. Applicants for grants are accordingly asked to describe the \"impact\" of their work before it has been carried out. The question sounds reasonable, but it rests on an assumption that the history of science does little to support: that the usefulness of knowledge can be recognized in advance.",
+        "Consider the study of prime numbers. For more than two thousand years, mathematicians investigated them for no better reason than that they found them beautiful, and some were positively proud that their subject had no application whatever. In the second half of the twentieth century, prime numbers became the basis of methods for protecting information sent between computers. Nobody could have justified the earlier research on such grounds, since the machines in question had not yet been imagined.",
+        "It might be objected that such examples prove little, because they are chosen with hindsight. For every idle curiosity that turned out to be valuable, there must be many that led nowhere, and these are not celebrated. The objection is sound as far as it goes. It shows that no particular piece of research can be defended by the promise of an unexpected benefit. What it does not show is that we would do better by supporting only projects whose benefits are obvious. If the failures cannot be told apart from the successes beforehand, a policy that eliminates the one will eliminate the other.",
+        "There is, besides, something odd about defending curiosity solely on the ground that it may eventually pay. We do not ask of a symphony what industry it will serve. To understand why the sky is dark at night or how language began is, for many people, simply worthwhile. A society that could no longer afford such questions might well be prosperous, but it would be difficult to call it rich."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-hard-5-q1",
+        "type": "reading",
+        "level": "hard",
+        "text": "The main argument of the passage is that",
+        "options": [
+          "research should not be judged only by its foreseeable benefits",
+          "governments should stop asking how public money is spent",
+          "mathematics is more useful than the experimental sciences",
+          "research that seems useless usually proves to be valuable"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: אי אפשר לזהות תועלת מראש, ויש לידע גם ערך עצמי.",
+          "המחבר מכנה את השאלה מובנת, ואינו דורש לבטל פיקוח.",
+          "אין השוואה בין תחומים.",
+          "סותר: המחבר מודה שמחקרים רבים לא הובילו לדבר."
+        ]
+      },
+      {
+        "id": "rc-hard-5-q2",
+        "type": "reading",
+        "level": "hard",
+        "text": "The author discusses prime numbers in order to show that",
+        "options": [
+          "mathematicians have often hidden the uses of their work",
+          "old problems are more important than new ones",
+          "computers have changed the way mathematics is taught",
+          "a use may appear that no one could have foreseen"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הם התגאו שאין שימוש, ולא הסתירו אותו.",
+          "גיל הבעיה אינו קנה מידה לחשיבות.",
+          "הוראת המתמטיקה אינה מוזכרת.",
+          "נכון: השימוש בהגנה על מידע הופיע אחרי אלפי שנים."
+        ]
+      },
+      {
+        "id": "rc-hard-5-q3",
+        "type": "reading",
+        "level": "hard",
+        "text": "According to the objection in the third paragraph, examples such as prime numbers are misleading because",
+        "options": [
+          "their benefits were smaller than is generally believed",
+          "cases in which curiosity led nowhere are not mentioned",
+          "they were financed by governments in search of profit",
+          "they come from a single field of knowledge"
+        ],
+        "correct": 1,
+        "explanation": [
+          "ההתנגדות אינה מפקפקת בתועלת עצמה.",
+          "נכון: בוחרים בדיעבד את ההצלחות, והכישלונות אינם נחגגים.",
+          "מימון ממשלתי אינו חלק מהטענה.",
+          "ההתנגדות אינה נוגעת למגוון התחומים."
+        ]
+      },
+      {
+        "id": "rc-hard-5-q4",
+        "type": "reading",
+        "level": "hard",
+        "text": "How does the author respond to this objection?",
+        "options": [
+          "He rejects it as being based on false information.",
+          "He accepts it fully and changes his original position.",
+          "He ignores it and turns to the entirely different subject of music.",
+          "He accepts it in part but denies that it supports a narrower policy."
+        ],
+        "correct": 3,
+        "explanation": [
+          "סותר: הוא מכיר בכך שהיא נכונה בגבולותיה.",
+          "הוא אינו משנה את עמדתו.",
+          "הוא משיב לה בפירוט.",
+          "נכון: The objection is sound as far as it goes, אך אינו מצדיק תמיכה רק במחקר שתועלתו ברורה."
+        ]
+      },
+      {
+        "id": "rc-hard-5-q5",
+        "type": "reading",
+        "level": "hard",
+        "text": "In the last sentence, the author uses the word \"rich\" to refer to",
+        "options": [
+          "more than material wealth",
+          "profits gained from industry",
+          "money set aside for research",
+          "a large number of inhabitants"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: החברה יכולה להיות משגשגת כלכלית, ובכל זאת לא \"עשירה\" ברוח.",
+          "זהו ה-prosperous, שהמחבר מבחין ממנו.",
+          "המשפט עוסק באופי החברה, לא בתקציב.",
+          "גודל האוכלוסייה אינו מוזכר."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-hard-6",
+    "type": "reading",
+    "level": "hard",
+    "passage": {
+      "title": "Taking Their Word for It",
+      "paragraphs": [
+        "Philosophers have long admired the independent thinker, who accepts nothing on authority and examines every claim for himself. The ideal is an attractive one, but no one has ever lived by it. I know that I was born on a certain date, that Antarctica is cold and that my blood circulates, yet I have verified none of these things. I believe them because I was told. If everything learned from others were subtracted from what we claim to know, very little would remain.",
+        "One response is to say that such beliefs are justified only indirectly. According to this view, I am entitled to trust a speaker if I have myself observed that she, or people like her, have generally been right. Trust is thus reduced to a kind of private experiment. The trouble is that few of us have conducted anything of the sort. We could hardly have done so, for in order to check one report we normally rely on others: a map, a textbook, a second witness.",
+        "A rival view holds that we are entitled to accept what we are told unless there is some reason for doubt. On this account testimony resembles sight. I need not prove that my eyes are reliable before believing that there is a table in front of me, although I should think again if the light were poor. In the same way, a stranger who tells me the time deserves to be believed unless he is laughing or his watch has stopped.",
+        "This second view describes our habits more accurately, but it leaves us with a responsibility that is easily overlooked. If trust is the starting point, much depends on our noticing when it should be withdrawn. In a village, where speakers are known and lies are remembered, this may require little effort. Where messages arrive from unknown sources by the hundred, the signs that once put us on our guard are often missing. The remedy is not to trust no one, which is impossible, but to become better judges of the circumstances in which trust is deserved."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-hard-6-q1",
+        "type": "reading",
+        "level": "hard",
+        "text": "The main purpose of the passage is to",
+        "options": [
+          "urge readers to verify every claim for themselves",
+          "show that people lied less often in the past than they do now",
+          "consider what entitles us to believe what others tell us",
+          "prove that sight is more reliable than testimony"
+        ],
+        "correct": 2,
+        "explanation": [
+          "סותר: המחבר אומר שזה בלתי אפשרי.",
+          "הכפר מוזכר כי שם קל לזהות שקר, לא כי שיקרו פחות.",
+          "נכון: הקטע משווה בין שתי תפיסות על הצדקת האמון.",
+          "הראייה מובאת כדבר דומה לעדות."
+        ]
+      },
+      {
+        "id": "rc-hard-6-q2",
+        "type": "reading",
+        "level": "hard",
+        "text": "In the first paragraph, the author mentions Antarctica as an example of something that",
+        "options": [
+          "independent thinkers refuse to believe",
+          "he discovered through his own observation",
+          "is widely believed although it is false",
+          "he knows only because others have told him"
+        ],
+        "correct": 3,
+        "explanation": [
+          "המחבר אינו טוען שמישהו מסרב להאמין בכך.",
+          "סותר: הוא לא בדק זאת בעצמו.",
+          "המחבר מציג זאת כידע, ולא כטעות.",
+          "נכון: I have verified none of these things."
+        ]
+      },
+      {
+        "id": "rc-hard-6-q3",
+        "type": "reading",
+        "level": "hard",
+        "text": "What is the author's criticism of the view presented in the second paragraph?",
+        "options": [
+          "People who conduct private experiments are seldom honest.",
+          "Speakers are right less often than this view supposes.",
+          "People cannot check reports without relying on further reports.",
+          "Maps and textbooks are less reliable than witnesses."
+        ],
+        "correct": 2,
+        "explanation": [
+          "היושר אינו מוזכר.",
+          "הביקורת אינה על שיעור הדיוק.",
+          "נכון: in order to check one report we normally rely on others.",
+          "כולם מובאים יחד כמקורות של אחרים."
+        ]
+      },
+      {
+        "id": "rc-hard-6-q4",
+        "type": "reading",
+        "level": "hard",
+        "text": "According to the view presented in the third paragraph, a stranger who tells us the time should be",
+        "options": [
+          "believed, as long as nothing suggests that he is wrong",
+          "doubted, until his watch has been examined",
+          "believed, but only if he is known to have been right before",
+          "asked to explain how he knows it"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: deserves to be believed unless he is laughing or his watch has stopped.",
+          "הפוך: נקודת המוצא היא אמון.",
+          "זו התפיסה של הפסקה השנייה.",
+          "הקטע אינו דורש הסבר."
+        ]
+      },
+      {
+        "id": "rc-hard-6-q5",
+        "type": "reading",
+        "level": "hard",
+        "text": "The author contrasts the village with \"messages from unknown sources\" to suggest that today",
+        "options": [
+          "it is no longer possible to trust anyone",
+          "it is harder to notice when trust is not justified",
+          "people should return to a simpler way of life",
+          "lies are remembered for longer than they used to be"
+        ],
+        "correct": 1,
+        "explanation": [
+          "המחבר אומר שאי אפשר שלא לתת אמון כלל.",
+          "נכון: the signs that once put us on our guard are often missing.",
+          "הקטע אינו ממליץ על כך.",
+          "הזיכרון מיוחס לכפר, לא להיום."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-easy-7",
+    "type": "reading",
+    "level": "easy",
+    "passage": {
+      "title": "Why Onions Make Us Cry",
+      "paragraphs": [
+        "Almost everyone who cooks knows the problem. You take an onion, cut it into pieces, and after a minute your eyes begin to burn. Soon you are crying, although you are not sad at all. Why does this small vegetable have such a strong effect on us?",
+        "The onion is not trying to hurt the cook. It grows in the ground, where many small animals and insects would like to eat it, and it cannot run away. While it is growing, the onion takes a material called sulfur from the soil. It keeps the sulfur inside its cells, separate from other materials. When an animal bites the onion, the cells break, everything mixes together, and a gas is made. The gas is unpleasant, so the animal learns to leave onions alone.",
+        "A knife does the same thing as the teeth of an animal. It breaks the cells, and the gas rises into the air and reaches our eyes. There it mixes with the water that always covers the eye and becomes a weak acid. The eye feels pain and sends a message to the brain. The brain answers by making tears, which wash the acid away. The tears are not a problem, therefore, but a solution.",
+        "Cooks have many ideas for stopping the tears. Some of them really help. If you put the onion in the refrigerator before you cut it, the gas is made more slowly. A sharp knife is useful too, because it breaks fewer cells than an old one. Opening a window carries the gas away from your face. When the onion is cooked, the problem disappears, because heat stops the gas from being made."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-easy-7-q1",
+        "type": "reading",
+        "level": "easy",
+        "text": "What is the passage mainly about?",
+        "options": [
+          "Why onions are used in so many different kinds of dishes",
+          "How onions cause tears and what can be done about it",
+          "How small animals and insects find food in the ground",
+          "Why people cry more often in the kitchen than elsewhere"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הקטע אינו עוסק בשימושים בבישול.",
+          "נכון: הקטע מסביר את הסיבה לדמעות ואת הדרכים למנוע אותן.",
+          "בעלי החיים מוזכרים רק כדי להסביר את ההגנה של הבצל.",
+          "הבכי נגרם מהבצל, ולא מהמקום."
+        ]
+      },
+      {
+        "id": "rc-easy-7-q2",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the second paragraph, the gas helps the onion because it",
+        "options": [
+          "keeps animals from eating it",
+          "makes it grow faster in the soil",
+          "gives it a taste that animals like",
+          "takes sulfur out of the ground"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: the animal learns to leave onions alone.",
+          "הגז נוצר רק כשהתאים נשברים.",
+          "הפוך: הגז אינו נעים.",
+          "הגופרית נקלטת בזמן הגידול, לפני שנוצר גז."
+        ]
+      },
+      {
+        "id": "rc-easy-7-q3",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the third paragraph, what is the purpose of the tears?",
+        "options": [
+          "To tell the brain that there is pain",
+          "To turn the gas into a weak acid",
+          "To show other people that we are sad",
+          "To clean the acid out of the eye"
+        ],
+        "correct": 3,
+        "explanation": [
+          "ההודעה נשלחת מהעין לפני הדמעות.",
+          "הגז הופך לחומצה במים שכבר נמצאים על העין.",
+          "סותר: you are not sad at all.",
+          "נכון: tears, which wash the acid away."
+        ]
+      },
+      {
+        "id": "rc-easy-7-q4",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the last paragraph, why is a sharp knife better than an old one?",
+        "options": [
+          "It cuts the onion into larger pieces.",
+          "It keeps the onion cold.",
+          "It breaks fewer cells.",
+          "It carries the gas away."
+        ],
+        "correct": 2,
+        "explanation": [
+          "גודל החתיכות אינו מוזכר.",
+          "הקור קשור למקרר, לא לסכין.",
+          "נכון: it breaks fewer cells than an old one.",
+          "זו פעולת החלון הפתוח."
+        ]
+      },
+      {
+        "id": "rc-easy-7-q5",
+        "type": "reading",
+        "level": "easy",
+        "text": "We can understand from the passage that a cooked onion",
+        "options": [
+          "contains more gas than before",
+          "must be cut with a sharp knife",
+          "should be kept in the refrigerator",
+          "does not make people cry"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הפוך: החום עוצר את יצירת הגז.",
+          "הסכין החדה מומלצת לחיתוך בצל חי.",
+          "הקירור מומלץ לפני החיתוך של בצל חי.",
+          "נכון: heat stops the gas from being made."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-easy-8",
+    "type": "reading",
+    "level": "easy",
+    "passage": {
+      "title": "The Machine That Changed the Top Floor",
+      "paragraphs": [
+        "Today, the most expensive apartment in a building is often on the top floor. It is quiet, it has a lot of light and the view is beautiful. In the past, however, the opposite was true. In many cities of the 1800s, rich families lived on the lower floors, and the top floor was for people who had very little money. The reason was simple: stairs.",
+        "Without a machine to carry them, people had to climb. Water, wood and food also had to be carried up by hand. Few people wanted to live higher than the fifth or sixth floor, so there was no reason to build higher than that.",
+        "Machines for lifting things were not new. Builders had used ropes and wheels to raise heavy stones for thousands of years. But ropes sometimes broke, and people were afraid to ride in such machines themselves. In the 1850s, an American builder named Elisha Otis showed the public a solution. He stood on a platform high above a crowd and ordered a man to cut the rope that was holding it. The people were frightened, but the platform fell only a little and then stopped. A special brake had caught it.",
+        "After this, elevators slowly became common in shops, hotels and offices. Together with a second invention, the strong steel frame, they made it possible to build much taller buildings. They also changed the way people thought about height. The top floor, which had been the worst place to live, was now far from the noise and dirt of the street, and anyone could reach it without effort. Prices rose together with the elevator."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-easy-8-q1",
+        "type": "reading",
+        "level": "easy",
+        "text": "What is the main idea of the passage?",
+        "options": [
+          "The elevator was invented in order to help poor families move.",
+          "Tall buildings are more dangerous than people used to believe.",
+          "The elevator changed buildings and the value of their upper floors.",
+          "Living near the street has always been the choice of rich families."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הקטע אינו מציג זאת כמטרת ההמצאה.",
+          "הסכנה מוזכרת לגבי חבלים, לא לגבי בניינים גבוהים.",
+          "נכון: הקטע מראה איך המעלית אפשרה בנייה לגובה ושינתה את ערך הקומה העליונה.",
+          "סותר: היום הקומה העליונה היא היקרה."
+        ]
+      },
+      {
+        "id": "rc-easy-8-q2",
+        "type": "reading",
+        "level": "easy",
+        "text": "In the 1800s, rich families lived on the lower floors because",
+        "options": [
+          "they did not have to climb many stairs",
+          "the lower floors had more light",
+          "the street was quiet at that time",
+          "they wanted to live near the shops"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: The reason was simple: stairs.",
+          "האור הוא יתרון של הקומה העליונה.",
+          "סותר: הרחוב מתואר כרועש ומלוכלך.",
+          "קרבה לחנויות אינה מוזכרת."
+        ]
+      },
+      {
+        "id": "rc-easy-8-q3",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the third paragraph, people did not ride in lifting machines because they",
+        "options": [
+          "did not know that such machines existed",
+          "were afraid that the rope would break",
+          "believed that the machines were too slow",
+          "could not pay for them"
+        ],
+        "correct": 1,
+        "explanation": [
+          "סותר: מכונות כאלה היו מוכרות אלפי שנים.",
+          "נכון: ropes sometimes broke, and people were afraid.",
+          "מהירות אינה מוזכרת.",
+          "מחיר הנסיעה אינו מוזכר."
+        ]
+      },
+      {
+        "id": "rc-easy-8-q4",
+        "type": "reading",
+        "level": "easy",
+        "text": "Why did Otis order a man to cut the rope?",
+        "options": [
+          "To show that ropes were not strong enough for stones",
+          "To bring the platform down to the crowd more quickly",
+          "To prove that his brake would stop the platform",
+          "To frighten people who did not believe in machines"
+        ],
+        "correct": 2,
+        "explanation": [
+          "מטרתו הייתה להראות פתרון, ולא רק את הבעיה.",
+          "הפלטפורמה ירדה רק מעט ונעצרה.",
+          "נכון: הבלם עצר את הפלטפורמה, וכך הוא הוכיח שהיא בטוחה.",
+          "הפחד היה תוצאה, לא המטרה."
+        ]
+      },
+      {
+        "id": "rc-easy-8-q5",
+        "type": "reading",
+        "level": "easy",
+        "text": "What does the last sentence, \"Prices rose together with the elevator,\" mean?",
+        "options": [
+          "Riding in an elevator cost more on every floor.",
+          "Apartments on high floors became more expensive.",
+          "Elevators became more expensive as buildings grew taller.",
+          "Food and wood cost more when they were carried up."
+        ],
+        "correct": 1,
+        "explanation": [
+          "המשפט עוסק במחירי דירות, לא בנסיעה.",
+          "נכון: משחק מילים. כשהמעלית הקלה על ההגעה, מחירי הקומות העליונות עלו.",
+          "הקטע אינו עוסק במחיר המעליות.",
+          "זה קשור לתקופה שלפני המעלית."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-easy-9",
+    "type": "reading",
+    "level": "easy",
+    "passage": {
+      "title": "How Popcorn Pops",
+      "paragraphs": [
+        "Popcorn is one of the oldest snacks in the world. People in the Americas were eating it thousands of years ago, long before there were cinemas. It seems like magic: a small, hard, yellow seed jumps into the air and becomes something white, soft and many times larger. The explanation, however, is a drop of water.",
+        "Every seed of popcorn has a little water inside it. Around the seed there is a very hard cover. When the seed is heated, the water becomes steam. Steam needs much more space than water, but the cover does not let it out. The steam pushes harder and harder. When the temperature reaches about 180 degrees, the cover cannot hold it any longer, and the seed explodes. The soft material inside the seed fills with air, becomes cold and turns into the white shape that we eat. The sound we hear is the steam as it suddenly escapes.",
+        "Not every kind of corn can do this. In most kinds, the cover is too soft or has tiny holes, so the steam leaves slowly and nothing happens. Popcorn is special because its cover is so strong.",
+        "At the bottom of the bowl there are usually a few seeds that did not pop. Some of them were too dry. Others had a small crack in the cover, so the steam escaped before it became strong enough. This is why popcorn should be kept in a closed jar. In an open bag, the seeds lose their water day after day, and even a very hot pan cannot help them."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-easy-9-q1",
+        "type": "reading",
+        "level": "easy",
+        "text": "What is the main purpose of the passage?",
+        "options": [
+          "To describe the history of cinemas",
+          "To compare different healthy snacks",
+          "To teach readers how to grow corn",
+          "To explain why popcorn pops"
+        ],
+        "correct": 3,
+        "explanation": [
+          "בתי הקולנוע מוזכרים רק בבדיחות הדעת בפתיחה.",
+          "אין השוואה בין חטיפים.",
+          "גידול תירס אינו מוזכר.",
+          "נכון: הקטע מסביר את תפקיד המים, הקליפה והחום."
+        ]
+      },
+      {
+        "id": "rc-easy-9-q2",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the second paragraph, the seed explodes because",
+        "options": [
+          "the steam inside it pushes too hard",
+          "its cover melts in the hot pan",
+          "cold air enters it from outside",
+          "the water inside it becomes cold"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: הקליפה אינה מחזיקה עוד בלחץ האדים.",
+          "הקליפה נשברת מלחץ, ואינה נמסה.",
+          "האוויר ממלא את החומר רק אחרי הפיצוץ.",
+          "הפוך: המים מתחממים והופכים לאדים."
+        ]
+      },
+      {
+        "id": "rc-easy-9-q3",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the third paragraph, most kinds of corn do not pop because",
+        "options": [
+          "they contain no water at all",
+          "their seeds are much too small",
+          "they need a hotter pan",
+          "their covers let the steam out"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הבעיה שמתוארת היא בקליפה, לא במים.",
+          "גודל הזרעים אינו מוזכר.",
+          "הטמפרטורה אינה הסיבה שמובאת.",
+          "נכון: הקליפה רכה מדי או מחוררת, והאדים יוצאים לאט."
+        ]
+      },
+      {
+        "id": "rc-easy-9-q4",
+        "type": "reading",
+        "level": "easy",
+        "text": "In the last paragraph, the word \"others\" refers to",
+        "options": [
+          "bowls",
+          "seeds",
+          "covers",
+          "jars"
+        ],
+        "correct": 1,
+        "explanation": [
+          "bowls = קערות. הקערה היא רק המקום שבו נשארו.",
+          "נכון: some of them... others = זרעים אחרים שלא התפוצצו.",
+          "covers = קליפות. לזרעים יש קליפה, והקליפה אינה \"אחרים\".",
+          "jars = צנצנות. מוזכרות רק אחר כך."
+        ]
+      },
+      {
+        "id": "rc-easy-9-q5",
+        "type": "reading",
+        "level": "easy",
+        "text": "Popcorn should be kept in a closed jar so that it",
+        "options": [
+          "does not pop too early",
+          "stays warm until it is used",
+          "does not become too dry",
+          "is not eaten by insects"
+        ],
+        "correct": 2,
+        "explanation": [
+          "הזרע מתפוצץ רק בחום גבוה.",
+          "חימום אינו מטרת הצנצנת.",
+          "נכון: בשקית פתוחה הזרעים מאבדים מים.",
+          "חרקים אינם מוזכרים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-medium-8",
+    "type": "reading",
+    "level": "medium",
+    "passage": {
+      "title": "The Map That Cannot Be Right",
+      "paragraphs": [
+        "Peel an orange and try to press the peel flat on a table. It will tear, or stretch, or both. Mapmakers face exactly this problem. The earth is round and a page is flat, and there is no way of transferring one to the other without distorting something. Every flat map of the world is therefore wrong. The only question is how.",
+        "The map that hangs in many classrooms is based on a method published by Gerardus Mercator in 1569. It was intended for sailors. On his map, a straight line between two ports corresponds to a constant direction on the compass, so that a captain could draw the line, measure its angle and follow it across the ocean. For this purpose the map was a brilliant success.",
+        "The price of this convenience is size. In order to keep directions correct, the map must stretch the areas near the poles. The farther a country lies from the equator, the larger it looks. Greenland seems to be about as big as Africa, although Africa is in fact some fourteen times larger. A child who sees such a map every day may grow up with a false idea of the world without ever having been told anything untrue.",
+        "Other maps have been designed to show areas in their correct proportions, but they pay for this in a different way: the shapes of the continents look strangely long or flattened. There are also compromises, which distort everything a little and nothing very much. None of them is the \"true\" map. A map is a tool, and the right one depends on the job. A navigator, a teacher and a student of population need different tools. The real mistake is to forget that a choice has been made."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-medium-8-q1",
+        "type": "reading",
+        "level": "medium",
+        "text": "What is the main idea of the passage?",
+        "options": [
+          "Every flat map distorts the world, so a map should suit its purpose.",
+          "Maps made by modern methods no longer contain any distortion.",
+          "Mercator's map should never have been used by sailors.",
+          "Children should learn geography without the help of any maps."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: אין מפה \"אמיתית\", והבחירה תלויה בצורך.",
+          "סותר: כל מפה שטוחה מעוותת משהו.",
+          "סותר: למלחים היא הייתה הצלחה מזהירה.",
+          "הקטע אינו מציע זאת."
+        ]
+      },
+      {
+        "id": "rc-medium-8-q2",
+        "type": "reading",
+        "level": "medium",
+        "text": "The orange peel is mentioned in order to",
+        "options": [
+          "explain how the first maps of the world were actually drawn",
+          "illustrate why a round surface cannot be shown flat without damage",
+          "show that the earth is not a perfectly round object",
+          "suggest a better material on which maps can be printed"
+        ],
+        "correct": 1,
+        "explanation": [
+          "זה דימוי, לא תיאור היסטורי.",
+          "נכון: הקליפה נקרעת או נמתחת, כמו מפה.",
+          "צורתו המדויקת של כדור הארץ אינה הנושא.",
+          "הקטע אינו עוסק בחומרי הדפסה."
+        ]
+      },
+      {
+        "id": "rc-medium-8-q3",
+        "type": "reading",
+        "level": "medium",
+        "text": "Mercator's map was useful to sailors because it",
+        "options": [
+          "showed the correct size of each ocean",
+          "marked the shortest way between ports",
+          "allowed them to follow a fixed direction",
+          "was easier to carry than a round globe"
+        ],
+        "correct": 2,
+        "explanation": [
+          "הפוך: הגדלים מעוותים.",
+          "הקטע מדבר על כיוון קבוע, לא על הדרך הקצרה.",
+          "נכון: קו ישר מתאים לכיוון קבוע במצפן.",
+          "נוחות הנשיאה אינה מוזכרת."
+        ]
+      },
+      {
+        "id": "rc-medium-8-q4",
+        "type": "reading",
+        "level": "medium",
+        "text": "What does the example of Greenland show?",
+        "options": [
+          "Mercator did not know the real size of Greenland or of Africa.",
+          "Greenland is larger than most people have been taught.",
+          "Africa looks larger on the map than it is in reality.",
+          "The areas of northern lands are exaggerated on Mercator's map."
+        ],
+        "correct": 3,
+        "explanation": [
+          "העיוות נובע מהשיטה, לא מחוסר ידע.",
+          "הפוך: היא קטנה ממה שנדמה.",
+          "הפוך: העיוות גדל דווקא רחוק מקו המשווה.",
+          "נכון: גרינלנד נראית כמו אפריקה, אף שהיא קטנה בהרבה."
+        ]
+      },
+      {
+        "id": "rc-medium-8-q5",
+        "type": "reading",
+        "level": "medium",
+        "text": "By \"the real mistake\" in the last sentence, the author means",
+        "options": [
+          "treating one kind of map as the only correct picture",
+          "choosing a map that distorts the shapes of continents",
+          "using the same map in classrooms for hundreds of years",
+          "asking navigators to help in the design of maps"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: שוכחים שהמפה היא תוצאה של בחירה.",
+          "כל מפה מעוותת משהו, ולכן זו אינה הטעות.",
+          "הבעיה היא השכחה שיש כאן בחירה, לא ותק המפה.",
+          "הקטע אינו מזכיר זאת."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-medium-9",
+    "type": "reading",
+    "level": "medium",
+    "passage": {
+      "title": "Libraries of Seeds",
+      "paragraphs": [
+        "Inside a mountain on an island far to the north of Norway, there is a storeroom that contains neither gold nor secret documents. On its shelves, in sealed packets, lie seeds: wheat, rice, beans and thousands of other crops, sent there from almost every part of the world. The rooms are kept at eighteen degrees below zero. Even if the electricity failed, the frozen ground around them would keep the seeds cold for a long time.",
+        "Why should anyone wish to preserve so many varieties of the same plants? Farmers today tend to grow a small number of types, chosen because they produce large harvests. This is efficient, but it is also risky. When a whole region depends on a single variety, one new disease or one unusually dry summer can destroy everything at once. An old variety that gives less grain may carry exactly the quality that is needed, such as the ability to grow in salty soil. Once it has disappeared, no laboratory can simply invent it again.",
+        "There are many such collections, known as seed banks, and most countries have at least one. The store in the mountain serves as a safety copy for the others. Its value has already been demonstrated. When a collection in Syria could no longer be used because of the war, scientists asked for the duplicates that they had sent north, planted them elsewhere and rebuilt what had been lost.",
+        "Seed banks are not a complete solution. Seeds do not live forever, even in the cold; from time to time they must be planted and fresh ones collected. Moreover, a seed in a freezer does not change, while in a field, plants slowly adapt to new pests and a new climate. For this reason, many experts argue that old varieties should be kept not only in storerooms but also in the hands of farmers who continue to grow them."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-medium-9-q1",
+        "type": "reading",
+        "level": "medium",
+        "text": "What is the main purpose of the passage?",
+        "options": [
+          "To describe how farmers can increase the size of their harvests",
+          "To persuade countries to close their own collections of seeds",
+          "To compare the plants of northern countries with those of Syria",
+          "To explain why seeds are preserved and where the method falls short"
+        ],
+        "correct": 3,
+        "explanation": [
+          "היבולים הגדולים מוזכרים כמקור לסיכון.",
+          "הפוך: המאגרים מוצגים כמועילים.",
+          "סוריה מוזכרת כדוגמה לשחזור אוסף.",
+          "נכון: הקטע מציג את הצורך, את התועלת ולבסוף את המגבלות."
+        ]
+      },
+      {
+        "id": "rc-medium-9-q2",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the first paragraph, the frozen ground is important because it",
+        "options": [
+          "prevents thieves from reaching the storeroom",
+          "would protect the seeds if the power were cut off",
+          "makes it possible to grow crops on the island",
+          "hides the storeroom from other countries"
+        ],
+        "correct": 1,
+        "explanation": [
+          "גנבים אינם מוזכרים.",
+          "נכון: Even if the electricity failed, the frozen ground would keep the seeds cold.",
+          "הזרעים נשמרים שם, ואינם גדלים שם.",
+          "סותר: מדינות רבות שולחות לשם זרעים."
+        ]
+      },
+      {
+        "id": "rc-medium-9-q3",
+        "type": "reading",
+        "level": "medium",
+        "text": "Growing a single variety is described as risky because",
+        "options": [
+          "the entire crop could be lost for the same reason",
+          "it usually produces smaller harvests than others",
+          "its seeds cannot be kept in a cold place",
+          "it makes the soil salty after a few years"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: מחלה אחת או קיץ יבש אחד עלולים להשמיד הכול.",
+          "הפוך: בוחרים בזן בגלל היבול הגדול.",
+          "הקטע אינו אומר זאת.",
+          "המלח מוזכר כתנאי שזן ישן עשוי לעמוד בו."
+        ]
+      },
+      {
+        "id": "rc-medium-9-q4",
+        "type": "reading",
+        "level": "medium",
+        "text": "The example of the Syrian collection is given in order to show that",
+        "options": [
+          "seeds should not be kept in countries where the climate is hot",
+          "wars are often caused by a shortage of good agricultural land",
+          "a safety copy can make it possible to replace a lost collection",
+          "scientists were unwilling to return seeds that had been sent to them"
+        ],
+        "correct": 2,
+        "explanation": [
+          "האוסף אבד בגלל המלחמה, לא בגלל האקלים.",
+          "הקטע אינו עוסק בגורמי מלחמות.",
+          "נכון: העותקים מהצפון אפשרו לבנות מחדש את האוסף.",
+          "הפוך: הזרעים נמסרו חזרה."
+        ]
+      },
+      {
+        "id": "rc-medium-9-q5",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the last paragraph, plants grown in a field have an advantage over stored seeds because they",
+        "options": [
+          "live for a much longer time",
+          "are easier for experts to study",
+          "are never attacked by pests",
+          "can adjust to changing conditions"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הקטע אומר שזרעים אינם חיים לנצח, אך אינו משווה אורך חיים.",
+          "נוחות המחקר אינה מוזכרת.",
+          "סותר: הם מסתגלים למזיקים חדשים.",
+          "נכון: in a field, plants slowly adapt."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-medium-10",
+    "type": "reading",
+    "level": "medium",
+    "passage": {
+      "title": "Giving a Storm a Name",
+      "paragraphs": [
+        "Weather forecasters speak of hurricanes almost as if they were people. A storm called Maria \"weakens,\" \"turns north\" or \"refuses to leave.\" The habit may sound childish, but it was adopted for a serious reason: names are easier to remember, and to communicate, than numbers.",
+        "In the past, a storm was usually identified by its position, given in degrees of latitude and longitude. This method was exact but clumsy. The position of a hurricane changes from hour to hour, and several storms may be active in the same ocean at the same time. A radio message that was heard badly, or a single wrong digit, could lead a ship to prepare for the wrong storm. A short, familiar name reduces the danger of such confusion.",
+        "Today the names are taken from lists prepared in advance by an international organization. In the Atlantic, the first storm of the year receives a name that begins with A, the second a name that begins with B, and so on. At one time only women's names were used, a custom that was criticized and finally abandoned in the 1970s. Now the names of men and women alternate. Each list is used again after six years, with one exception. If a storm has been especially deadly, its name is removed and replaced by another, out of respect for the victims and in order to prevent misunderstanding when people speak of it later.",
+        "Naming has had an additional effect, which was not planned. A named storm attracts more attention in the news and in conversation, and people who are paying attention are more likely to prepare. For this reason, some countries in Europe have begun to name ordinary winter storms as well. The system works only as long as names are given with care, however. If every strong wind had a name, people would soon stop listening."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-medium-10-q1",
+        "type": "reading",
+        "level": "medium",
+        "text": "What is the passage mainly about?",
+        "options": [
+          "How forecasters are able to predict the path of a storm",
+          "Why storms are given names and how the names are chosen",
+          "Why hurricanes are more dangerous today than in the past",
+          "How ships avoided storms before radio was invented"
+        ],
+        "correct": 1,
+        "explanation": [
+          "החיזוי עצמו אינו מוסבר.",
+          "נכון: הקטע מסביר את הסיבה, את השיטה ואת ההשפעה.",
+          "אין השוואה של עוצמת הסכנה.",
+          "ספינות מוזכרות רק בהקשר של בלבול בהודעות."
+        ]
+      },
+      {
+        "id": "rc-medium-10-q2",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the second paragraph, what was wrong with the old method?",
+        "options": [
+          "It could easily cause mistakes in communication.",
+          "It did not give the exact position of a storm.",
+          "It could be used for only one storm in each ocean.",
+          "It was understood only by professional forecasters."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: ספרה שגויה אחת עלולה להטעות ספינה.",
+          "סותר: This method was exact but clumsy.",
+          "הבעיה היא בלבול בין סופות, לא מגבלה של השיטה.",
+          "הקטע אינו אומר זאת."
+        ]
+      },
+      {
+        "id": "rc-medium-10-q3",
+        "type": "reading",
+        "level": "medium",
+        "text": "The name of a storm is removed from the list when the storm",
+        "options": [
+          "occurred more than six years ago",
+          "was given a woman's name",
+          "caused many deaths",
+          "changed its direction many times"
+        ],
+        "correct": 2,
+        "explanation": [
+          "אחרי שש שנים הרשימה דווקא חוזרת לשימוש.",
+          "שמות נשים עדיין בשימוש, לסירוגין עם שמות גברים.",
+          "נכון: If a storm has been especially deadly, its name is removed.",
+          "שינוי כיוון אינו סיבה להסרה."
+        ]
+      },
+      {
+        "id": "rc-medium-10-q4",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the last paragraph, some European countries name winter storms because",
+        "options": [
+          "people pay more attention to a storm with a name",
+          "their winter storms are now as strong as hurricanes",
+          "they were asked to do so by an international organization",
+          "the names on the Atlantic lists have all been used"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: שם מושך תשומת לב, ומי שקשוב נוטה להתכונן.",
+          "הקטע מדבר על סופות חורף רגילות.",
+          "הקטע אינו אומר זאת.",
+          "הרשימות ממוחזרות, ואינן נגמרות."
+        ]
+      },
+      {
+        "id": "rc-medium-10-q5",
+        "type": "reading",
+        "level": "medium",
+        "text": "The author ends the passage with a warning that",
+        "options": [
+          "people should not talk about storms as if they were human",
+          "ordinary winds can be just as harmful as hurricanes",
+          "giving names too often would make them less effective",
+          "countries may disagree about which names should be used"
+        ],
+        "correct": 2,
+        "explanation": [
+          "המחבר מציג זאת כהרגל עם סיבה רצינית.",
+          "הקטע אינו טוען זאת.",
+          "נכון: If every strong wind had a name, people would soon stop listening.",
+          "מחלוקת בין מדינות אינה מוזכרת."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-hard-7",
+    "type": "reading",
+    "level": "hard",
+    "passage": {
+      "title": "A Defense of Boredom",
+      "paragraphs": [
+        "Boredom has few friends. Parents rush to relieve it, employers regard it as a symptom of laziness, and an entire industry exists to ensure that no traveler need endure ten minutes at a bus stop without entertainment. It is worth asking, however, whether a condition so universal is merely a defect, or whether it performs some function that we abolish at our peril.",
+        "Pain offers a useful comparison. Nobody enjoys it, yet a person incapable of feeling pain would be in constant danger, for he would not withdraw his hand from the fire. Boredom may be a signal of a similar kind. It informs us that what we are doing no longer deserves our attention, and it makes staying where we are slightly more disagreeable than looking for something better. A creature that could never be bored might go on contentedly pressing the same button forever.",
+        "If this is correct, the way in which we respond to the signal matters a great deal. There was a time when a bored child had little choice but to invent a game, take a clock to pieces or stare out of the window until some thought arrived. Now the discomfort can be silenced within a second by a device that asks nothing of us. The signal is switched off, but the need of which it was the messenger remains unmet. It is as though we had responded to hunger by numbing the stomach.",
+        "One should be careful not to romanticize. The boredom of a prisoner, or of a worker condemned to repeat a single movement all day, is not a gift but an injury, precisely because there is nothing that he is free to do about it. Boredom is valuable only where it can lead somewhere. For those fortunate enough to have the choice, though, an occasional empty hour may be less a waste of time than an investment in it."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-hard-7-q1",
+        "type": "reading",
+        "level": "hard",
+        "text": "Which of the following best expresses the main idea of the passage?",
+        "options": [
+          "Boredom is a defect that modern devices have nearly cured.",
+          "Boredom can be useful if we are free to act on it.",
+          "Boredom does more harm to children than it does to adults.",
+          "Boredom was a more serious problem in the past than it is now."
+        ],
+        "correct": 1,
+        "explanation": [
+          "המחבר טוען שהמכשירים רק משתיקים את האות.",
+          "נכון: השעמום הוא אות מועיל, כל עוד אפשר לעשות איתו משהו.",
+          "אין השוואה כזו.",
+          "הקטע אינו משווה את חומרת הבעיה."
+        ]
+      },
+      {
+        "id": "rc-hard-7-q2",
+        "type": "reading",
+        "level": "hard",
+        "text": "The author compares boredom to pain because both",
+        "options": [
+          "become weaker if we pay no attention to them",
+          "are felt more strongly by some people than by others",
+          "can be prevented by those who are careful enough",
+          "are unpleasant but serve to protect or guide us"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הקטע אינו אומר זאת.",
+          "הבדלים בין אנשים אינם מוזכרים.",
+          "מניעה אינה נקודת הדמיון.",
+          "נכון: שניהם אותות לא נעימים שגורמים לנו לפעול."
+        ]
+      },
+      {
+        "id": "rc-hard-7-q3",
+        "type": "reading",
+        "level": "hard",
+        "text": "The creature that goes on \"pressing the same button forever\" is an example of one that",
+        "options": [
+          "has found the activity that suits it best",
+          "is forced to do work that it finds tedious",
+          "lacks the motive to seek something better",
+          "has learned to live with constant danger"
+        ],
+        "correct": 2,
+        "explanation": [
+          "הדוגמה מציגה חיסרון, לא התאמה מושלמת.",
+          "סותר: היא עושה זאת contentedly, בשביעות רצון.",
+          "נכון: בלי שעמום אין מה שידחוף אותו לחפש דבר טוב יותר.",
+          "הסכנה קשורה לדוגמה של הכאב."
+        ]
+      },
+      {
+        "id": "rc-hard-7-q4",
+        "type": "reading",
+        "level": "hard",
+        "text": "In the third paragraph, the comparison with \"numbing the stomach\" suggests that devices",
+        "options": [
+          "remove the feeling without satisfying the need behind it",
+          "make people forget to eat at the proper times",
+          "are harmful to the health of those who use them",
+          "offer entertainment that soon becomes boring in turn"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: האות מושתק, אך הצורך נשאר.",
+          "הרעב הוא דימוי בלבד.",
+          "הקטע אינו עוסק בבריאות הגוף.",
+          "הטענה היא על צורך שלא נענה, לא על בידור שנמאס."
+        ]
+      },
+      {
+        "id": "rc-hard-7-q5",
+        "type": "reading",
+        "level": "hard",
+        "text": "Why does the author mention the prisoner and the worker?",
+        "options": [
+          "To show that boredom affects people of every class",
+          "To limit the claim made in the rest of the passage",
+          "To prove that boredom is always a kind of injury",
+          "To criticize the conditions in prisons and factories"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הדוגמה עוסקת בחוסר חופש, לא במעמד.",
+          "נכון: One should be careful not to romanticize. המחבר מסייג את טענתו.",
+          "הפוך: זה נכון רק כשאין חופש פעולה.",
+          "זו אינה מטרת הקטע, אלא דוגמה לסייג."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-hard-8",
+    "type": "reading",
+    "level": "hard",
+    "passage": {
+      "title": "Whose Past Is It?",
+      "paragraphs": [
+        "Many of the most celebrated objects in the museums of Europe and North America were made somewhere else. Some were bought, some were given, and some were carried off by armies or by officials who did not trouble to ask. As the countries in which they originated demand their return, a debate that was once confined to lawyers has become a public one, and it is seldom conducted with much patience.",
+        "Those who oppose restitution often appeal to the idea of the universal museum. Under one roof, they say, a visitor may compare an Egyptian statue with a Greek or a Chinese one and discover how civilizations have influenced each other. Such objects belong to humanity rather than to any one nation. The argument has some force, but it would be more persuasive if humanity were equally distributed among the visitors. A schoolgirl in the country where a statue was carved may never be able to afford the journey to see it.",
+        "The case for return is not always simple either. Modern states do not coincide with ancient kingdoms, and it may be far from evident to whom an object should be handed over: to a government, a region, a temple or the descendants of a particular family. It is also sometimes claimed that the objects would be less safe if they went home. This is a claim about particular places at particular times, however, and it sounds odd from institutions some of which have themselves suffered thefts and fires.",
+        "Perhaps the word \"ownership\" has made the quarrel harder to settle than it need be. An object can be lent for long periods, exhibited in turn by two museums, or legally restored to one country while remaining on display in another. Arrangements of this kind satisfy no one completely. They do, however, shift the discussion from the question of who possesses the past to the more fruitful one of who is able to learn from it."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-hard-8-q1",
+        "type": "reading",
+        "level": "hard",
+        "text": "The author's attitude toward the debate can best be described as",
+        "options": [
+          "indifferent, since neither side has any good arguments",
+          "firmly opposed to the return of any object",
+          "convinced that every object must be returned at once",
+          "balanced, with a preference for practical compromise"
+        ],
+        "correct": 3,
+        "explanation": [
+          "סותר: הוא מכיר בכוחם של טיעונים משני הצדדים.",
+          "הוא מבקר דווקא את טענות המתנגדים.",
+          "הוא מציג גם קשיים בהחזרה.",
+          "נכון: המחבר בוחן את שני הצדדים ומציע הסדרים משותפים."
+        ]
+      },
+      {
+        "id": "rc-hard-8-q2",
+        "type": "reading",
+        "level": "hard",
+        "text": "The author mentions the schoolgirl in order to",
+        "options": [
+          "show that children enjoy museums more than adults do",
+          "prove that ancient statues are safer in large museums",
+          "suggest that museums should not charge for admission",
+          "point out a weakness in the idea of the universal museum"
+        ],
+        "correct": 3,
+        "explanation": [
+          "ההשוואה לילדים אינה הנושא.",
+          "הבטיחות נדונה בפסקה אחרת.",
+          "הקושי הוא מחיר הנסיעה, לא דמי הכניסה.",
+          "נכון: לא כל האנושות יכולה להגיע למוזיאון."
+        ]
+      },
+      {
+        "id": "rc-hard-8-q3",
+        "type": "reading",
+        "level": "hard",
+        "text": "According to the third paragraph, one difficulty in returning an object is that",
+        "options": [
+          "ancient kingdoms often sold their own treasures",
+          "it may be unclear who should receive it",
+          "modern governments rarely ask for such objects",
+          "most objects are too fragile to be transported"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הקטע אינו אומר זאת.",
+          "נכון: it may be far from evident to whom an object should be handed over.",
+          "סותר: מדינות דורשות את החזרתם.",
+          "שבריריות אינה מוזכרת."
+        ]
+      },
+      {
+        "id": "rc-hard-8-q4",
+        "type": "reading",
+        "level": "hard",
+        "text": "How does the author respond to the claim that objects would be less safe if returned?",
+        "options": [
+          "By presenting figures about thefts in different countries",
+          "By agreeing that safety must always come before ownership",
+          "By noting that the museums themselves have not always been safe",
+          "By arguing that safety is of no importance in this matter"
+        ],
+        "correct": 2,
+        "explanation": [
+          "אין נתונים בקטע.",
+          "המחבר מפקפק בטענה.",
+          "נכון: גם במוסדות האלה היו גנבות ושרפות.",
+          "הוא מצמצם את הטענה, ולא מבטל את חשיבות הבטיחות."
+        ]
+      },
+      {
+        "id": "rc-hard-8-q5",
+        "type": "reading",
+        "level": "hard",
+        "text": "In the last paragraph, the author suggests that the idea of \"ownership\"",
+        "options": [
+          "has made it more difficult to reach agreement",
+          "is the only fair basis for settling the debate",
+          "was unknown in the cultures that made the objects",
+          "has been explained clearly by the lawyers involved"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: has made the quarrel harder to settle than it need be.",
+          "הפוך: הוא מציע לעבור לשאלה אחרת.",
+          "הקטע אינו טוען זאת.",
+          "עורכי הדין מוזכרים רק בפתיחה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-easy-10",
+    "type": "reading",
+    "level": "easy",
+    "passage": {
+      "title": "What Is in a Camel's Hump?",
+      "paragraphs": [
+        "Ask people what a camel keeps in its hump, and many will answer, \"Water.\" It is easy to understand why. Camels live in dry places and can walk for days without drinking, so they must keep water somewhere. But the answer is wrong. The hump is full of fat.",
+        "Fat is a store of energy. When there is little food in the desert, the camel uses the fat in its hump to stay alive. If it does not eat for a long time, the hump becomes smaller and softer and may even fall to one side. After the animal has eaten well for some weeks, the hump stands up again.",
+        "Why is the fat kept in one place and not all over the body, as it is in many other animals? Fat under the skin works like a warm coat. This is useful for a seal in cold water, but it would be terrible for a camel. With all the fat on its back, the rest of its body can lose heat easily.",
+        "How, then, does the camel live with so little water? It has several ways of losing less. Its body can become much warmer than ours before it begins to sweat. Its nose catches some of the water in the air that it breathes out. And when the camel finally finds water, it drinks very fast: more than one hundred liters in about fifteen minutes. Most animals would become ill if they drank so much at once, but the blood of the camel is able to deal with it.",
+        "So the camel does not carry a bottle on its back. It carries its lunch, and it is very careful with every drop."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-easy-10-q1",
+        "type": "reading",
+        "level": "easy",
+        "text": "What is the passage mainly about?",
+        "options": [
+          "How people travel through the desert on camels",
+          "How the body of the camel helps it live in the desert",
+          "Why camels are stronger than other large animals",
+          "Where camels can find water in dry places"
+        ],
+        "correct": 1,
+        "explanation": [
+          "נסיעה על גמלים אינה מוזכרת.",
+          "נכון: הקטע מסביר את הדבשת ואת הדרכים לחסוך במים.",
+          "כוח אינו נושא הקטע.",
+          "הקטע אינו מסביר היכן נמצאים המים."
+        ]
+      },
+      {
+        "id": "rc-easy-10-q2",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the second paragraph, a small, soft hump shows that the camel",
+        "options": [
+          "has not drunk enough",
+          "is still very young",
+          "is resting after a long walk",
+          "has not eaten enough"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הדבשת מכילה שומן, לא מים.",
+          "גיל אינו מוזכר.",
+          "מנוחה אינה מוזכרת.",
+          "נכון: If it does not eat for a long time, the hump becomes smaller and softer."
+        ]
+      },
+      {
+        "id": "rc-easy-10-q3",
+        "type": "reading",
+        "level": "easy",
+        "text": "In the third paragraph, the seal is mentioned as an animal that",
+        "options": [
+          "keeps its fat in one place, like the camel",
+          "needs fat under its skin to keep warm",
+          "loses heat easily when it is in the water",
+          "cannot live in places where there is little food"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הפוך: הכלב הים מובא כניגוד לגמל.",
+          "נכון: Fat under the skin works like a warm coat.",
+          "הפוך: השומן שומר על חומו.",
+          "הקטע אינו אומר זאת."
+        ]
+      },
+      {
+        "id": "rc-easy-10-q4",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the fourth paragraph, what is special about the way the camel drinks?",
+        "options": [
+          "It drinks a little water many times a day.",
+          "It becomes ill if it drinks too fast.",
+          "It can take in a great amount in a short time.",
+          "It gets most of its water through its nose."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הפוך: הוא שותה הרבה בבת אחת.",
+          "זה נכון לרוב בעלי החיים, לא לגמל.",
+          "נכון: יותר ממאה ליטר ברבע שעה.",
+          "האף רק חוסך מעט מים בנשיפה."
+        ]
+      },
+      {
+        "id": "rc-easy-10-q5",
+        "type": "reading",
+        "level": "easy",
+        "text": "In the last paragraph, \"its lunch\" refers to",
+        "options": [
+          "the fat in the hump",
+          "the water in the body",
+          "food that people give it",
+          "plants that grow in the desert"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: הדבשת היא מאגר האנרגיה, כלומר \"ארוחת הצהריים\".",
+          "הגמל אינו נושא \"בקבוק\", כלומר מים.",
+          "אנשים אינם מוזכרים.",
+          "הכוונה למה שהוא נושא על גבו."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-easy-11",
+    "type": "reading",
+    "level": "easy",
+    "passage": {
+      "title": "Why Do Heavy Ships Float?",
+      "paragraphs": [
+        "Drop a small iron nail into a glass of water, and it goes straight to the bottom. Yet a ship made of thousands of tons of iron and steel crosses the ocean without sinking. How is this possible?",
+        "The first person known to explain it was Archimedes, a Greek who lived more than two thousand years ago. He understood that when something is placed in water, it pushes some of the water away. At the same time, the water pushes back. The push of the water is equal to the weight of the water that was moved. If this push is as strong as the weight of the object, the object floats. If it is weaker, the object sinks.",
+        "The nail is small, so it moves only a little water. That water weighs much less than the nail, and the nail sinks. A ship is different because of its shape. It is not a solid piece of metal. It is more like a huge bowl, and most of the space inside it is full of air. Such a wide shape moves a great amount of water, and the push of all this water is enough to hold the ship up.",
+        "You can try this at home. Take a ball of soft clay and put it in water. It will sink. Now take the same clay and make a small bowl out of it. If you put the bowl carefully on the water, it will float. The weight of the clay has not changed at all, only its shape.",
+        "This also explains why a ship with a large hole in it is in danger. Water enters and takes the place of the air. The ship becomes heavier and heavier, until the sea can no longer carry it."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-easy-11-q1",
+        "type": "reading",
+        "level": "easy",
+        "text": "What is the main purpose of the passage?",
+        "options": [
+          "To tell the story of the life of Archimedes in Greece",
+          "To show that iron is the best material for building ships",
+          "To explain why ships do not sink although they are heavy",
+          "To give advice to people who are afraid of the sea"
+        ],
+        "correct": 2,
+        "explanation": [
+          "ארכימדס מוזכר רק בגלל ההסבר שלו.",
+          "אין השוואה בין חומרים.",
+          "נכון: הקטע עונה על השאלה שבכותרת.",
+          "אין בקטע עצות כאלה."
+        ]
+      },
+      {
+        "id": "rc-easy-11-q2",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the second paragraph, an object floats when",
+        "options": [
+          "it does not move any of the water around it",
+          "the water around it is deep enough",
+          "it is made of something other than metal",
+          "the push of the water is as strong as its weight"
+        ],
+        "correct": 3,
+        "explanation": [
+          "כל עצם במים מזיז מים.",
+          "עומק המים אינו מוזכר.",
+          "סותר: ספינות ממתכת צפות.",
+          "נכון: If this push is as strong as the weight of the object, the object floats."
+        ]
+      },
+      {
+        "id": "rc-easy-11-q3",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the third paragraph, a ship is like a bowl because",
+        "options": [
+          "it is made from one piece of metal",
+          "there is a lot of air inside it",
+          "it can be used for carrying water",
+          "it breaks easily if it is dropped"
+        ],
+        "correct": 1,
+        "explanation": [
+          "סותר: It is not a solid piece of metal.",
+          "נכון: most of the space inside it is full of air.",
+          "הדמיון הוא בצורה החלולה, לא בנשיאת מים.",
+          "שבירות אינה מוזכרת."
+        ]
+      },
+      {
+        "id": "rc-easy-11-q4",
+        "type": "reading",
+        "level": "easy",
+        "text": "The experiment with the clay shows that",
+        "options": [
+          "shape is important in floating",
+          "clay is lighter than water",
+          "small things always sink",
+          "a bowl is heavier than a ball"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: המשקל זהה, ורק הצורה השתנתה.",
+          "סותר: כדור החימר שוקע.",
+          "סותר: הקערה הקטנה צפה.",
+          "סותר: משקל החימר לא השתנה."
+        ]
+      },
+      {
+        "id": "rc-easy-11-q5",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the last paragraph, a ship with a hole may sink because",
+        "options": [
+          "it moves too slowly through the sea",
+          "the metal around the hole becomes softer",
+          "the air inside it becomes too heavy",
+          "water fills the space where the air was"
+        ],
+        "correct": 3,
+        "explanation": [
+          "מהירות אינה מוזכרת.",
+          "המתכת אינה משתנה.",
+          "המים הם שמכבידים, לא האוויר.",
+          "נכון: Water enters and takes the place of the air."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-easy-12",
+    "type": "reading",
+    "level": "easy",
+    "passage": {
+      "title": "Mail with Wings",
+      "paragraphs": [
+        "Long before the telephone, people had a surprisingly fast way of sending news. They used pigeons. A trained pigeon can fly eighty kilometers in an hour, and it does not need a road or a bridge. For many centuries, kings, traders and armies trusted these birds with their most important messages.",
+        "The method was based on one simple fact: a homing pigeon always wants to go home. If you take it to a strange place hundreds of kilometers away and let it go, it will usually find its way back. A person who wanted to receive messages therefore kept pigeons at his house and gave some of them to a friend who was leaving on a journey. When the friend had news, he tied a small piece of paper to the leg of a bird and opened the cage.",
+        "This means that pigeon mail worked in only one direction. The bird could not be told to fly to a new address, and it could not bring an answer back to the traveler. After all the birds had been used, someone had to carry them to him again by land.",
+        "How do pigeons find their way? Scientists have studied the question for a long time, and the answer seems to have several parts. The birds use the position of the sun, they can feel the magnetic field of the earth, and near home they remember roads, rivers and buildings. Smell may also help them.",
+        "When the telegraph and later the telephone arrived, most pigeons lost their job. Some people still keep them, however, not for sending messages but for racing. The birds are taken far away and let go together, and the first one home is the winner."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-easy-12-q1",
+        "type": "reading",
+        "level": "easy",
+        "text": "What is the passage mainly about?",
+        "options": [
+          "How people used pigeons to send messages",
+          "How to train a pigeon to win a race",
+          "Why pigeons are found in most large cities",
+          "How the telephone was invented and used"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: הקטע מתאר את דואר היונים, את מגבלותיו ואת סופו.",
+          "המרוצים מוזכרים רק בסוף, בלי הדרכה.",
+          "ערים אינן מוזכרות.",
+          "הטלפון מוזכר רק כמה שהחליף את היונים."
+        ]
+      },
+      {
+        "id": "rc-easy-12-q2",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the second paragraph, a traveler took pigeons with him so that",
+        "options": [
+          "they could show him the way home",
+          "they could bring him food on the road",
+          "they could fly back with his news",
+          "they could learn to live in a new place"
+        ],
+        "correct": 2,
+        "explanation": [
+          "היונים מוצאות את הדרך לעצמן.",
+          "מזון אינו מוזכר.",
+          "נכון: היונה חוזרת לביתה עם הפתק.",
+          "הפוך: הן תמיד רוצות לחזור הביתה."
+        ]
+      },
+      {
+        "id": "rc-easy-12-q3",
+        "type": "reading",
+        "level": "easy",
+        "text": "What was the problem with pigeon mail, according to the third paragraph?",
+        "options": [
+          "The birds were too slow to bring fresh news.",
+          "The birds could fly only to their own home.",
+          "The birds often lost the papers on the way.",
+          "The birds were too expensive for most people."
+        ],
+        "correct": 1,
+        "explanation": [
+          "סותר: זו הייתה דרך מהירה.",
+          "נכון: pigeon mail worked in only one direction.",
+          "הקטע אינו מזכיר אובדן פתקים.",
+          "מחיר אינו מוזכר."
+        ]
+      },
+      {
+        "id": "rc-easy-12-q4",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the fourth paragraph, scientists believe that pigeons find their way",
+        "options": [
+          "only by looking at the position of the sun",
+          "by following other birds that know the road",
+          "by using several different senses and signs",
+          "in a way that has never been studied"
+        ],
+        "correct": 2,
+        "explanation": [
+          "השמש היא רק אחד הגורמים.",
+          "הקטע אינו מזכיר זאת.",
+          "נכון: the answer seems to have several parts.",
+          "סותר: מדענים חקרו זאת זמן רב."
+        ]
+      },
+      {
+        "id": "rc-easy-12-q5",
+        "type": "reading",
+        "level": "easy",
+        "text": "In the last paragraph, \"most pigeons lost their job\" means that",
+        "options": [
+          "people no longer needed them for messages",
+          "they forgot how to find their way home",
+          "people stopped keeping pigeons completely",
+          "they were not fast enough to win races"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: הטלגרף והטלפון החליפו אותן.",
+          "סותר: במרוצים הן עדיין חוזרות הביתה.",
+          "סותר: Some people still keep them.",
+          "המשפט עוסק במסירת הודעות, לא במרוצים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-medium-11",
+    "type": "reading",
+    "level": "medium",
+    "passage": {
+      "title": "The Pleasure of Pain on a Plate",
+      "paragraphs": [
+        "A chili pepper is not hot in the way that soup is hot. It can be taken straight from the refrigerator and still seem to burn the tongue. The sensation is produced by a substance called capsaicin, which acts on the same nerve cells that normally warn us of dangerous heat. The mouth is not being harmed, but the brain receives the message \"fire\" and responds as it would to a real one: the face turns red, the eyes water and the body begins to sweat.",
+        "From the point of view of the plant, this makes sense. Mammals chew seeds and destroy them, so it is useful to keep mammals away. Birds, on the other hand, swallow the seeds whole and drop them far from the parent plant. Conveniently, birds do not feel the effect of capsaicin at all. The pepper has, in other words, a way of choosing its customers.",
+        "Human beings are the exception that nobody could have predicted. We are mammals, and we feel the burning perfectly well, yet hundreds of millions of us eat chili every day and miss it when it is absent. No one is born with this taste. Children in countries where spicy food is common dislike it at first and learn to enjoy it gradually, by watching their families and tasting small amounts.",
+        "Why should anyone learn to enjoy a warning? One explanation is that the pleasure depends on knowing that the danger is not real. The same person who enjoys a frightening film would not enjoy being chased by an actual murderer. A chili offers a similar bargain: the body raises the alarm, the mind knows better, and the contrast between the two is exciting. If this is right, spicy food belongs less with sweets and salted nuts than with roller coasters."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-medium-11-q1",
+        "type": "reading",
+        "level": "medium",
+        "text": "What is the main question that the passage tries to answer?",
+        "options": [
+          "How can the burning effect of chili be prevented?",
+          "Why do people enjoy a food that seems to burn them?",
+          "Which countries produce the hottest chili peppers?",
+          "Is it healthy for children to eat spicy food?"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הקטע אינו מציע דרכים למנוע את הצריבה.",
+          "נכון: אחרי הסבר המנגנון, הקטע שואל מדוע לומדים ליהנות מאזהרה.",
+          "מדינות מוזכרות רק באופן כללי.",
+          "בריאות אינה נדונה."
+        ]
+      },
+      {
+        "id": "rc-medium-11-q2",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the first paragraph, chili seems hot because capsaicin",
+        "options": [
+          "raises the temperature of the food",
+          "causes real damage to the tongue",
+          "makes the body stop sweating",
+          "activates nerves that usually signal heat"
+        ],
+        "correct": 3,
+        "explanation": [
+          "סותר: הוא צורב גם ישר מהמקרר.",
+          "סותר: The mouth is not being harmed.",
+          "הפוך: הגוף מתחיל להזיע.",
+          "נכון: הוא פועל על תאי העצב שמזהירים מפני חום."
+        ]
+      },
+      {
+        "id": "rc-medium-11-q3",
+        "type": "reading",
+        "level": "medium",
+        "text": "By saying that the pepper has \"a way of choosing its customers,\" the author means that it",
+        "options": [
+          "is sold only in places where people like it",
+          "tastes different to each person who tries it",
+          "is eaten by birds but avoided by most mammals",
+          "grows only where there are many animals"
+        ],
+        "correct": 2,
+        "explanation": [
+          "customers הוא דימוי לבעלי החיים שאוכלים אותו.",
+          "ההבדל הוא בין ציפורים ליונקים.",
+          "נכון: הציפורים מפיצות את הזרעים ואינן חשות בצריבה.",
+          "מקום הגידול אינו מוזכר."
+        ]
+      },
+      {
+        "id": "rc-medium-11-q4",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the third paragraph, a liking for chili is",
+        "options": [
+          "present from birth in some countries",
+          "acquired slowly through experience",
+          "stronger in children than in adults",
+          "disappearing in many parts of the world"
+        ],
+        "correct": 1,
+        "explanation": [
+          "סותר: No one is born with this taste.",
+          "נכון: learn to enjoy it gradually.",
+          "ילדים דווקא אינם אוהבים זאת בהתחלה.",
+          "סותר: מאות מיליונים אוכלים אותו כל יום."
+        ]
+      },
+      {
+        "id": "rc-medium-11-q5",
+        "type": "reading",
+        "level": "medium",
+        "text": "The author compares eating chili to watching a frightening film because in both cases",
+        "options": [
+          "the experience is best shared with others",
+          "people regret what they have done afterward",
+          "the excitement becomes weaker every time",
+          "the danger is felt but known to be unreal"
+        ],
+        "correct": 3,
+        "explanation": [
+          "חברת אנשים אינה נקודת הדמיון.",
+          "חרטה אינה מוזכרת.",
+          "הקטע אינו אומר זאת.",
+          "נכון: הגוף מזעיק, והשכל יודע שאין סכנה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-medium-12",
+    "type": "reading",
+    "level": "medium",
+    "passage": {
+      "title": "Straightening the River",
+      "paragraphs": [
+        "A river left to itself is seldom straight. It winds from side to side, creeps across its valley and, from time to time, spills over its banks. To the engineers of the nineteenth century, this looked like disorder. All over Europe and North America they cut through the bends, deepened the channels and built high walls of earth along the banks. The new rivers were shorter and faster. Boats could travel along them more easily, and the wet land on either side could be turned into fields and towns.",
+        "The benefits were real, but so were the costs, although these took longer to appear. A bend slows the water down, and a meadow that floods in spring acts as a sponge, holding the water and releasing it little by little. When the bends and the meadows were gone, rain that fell in the hills rushed downstream all at once. Places near the source of the river became safer, while cities farther down were threatened by floods higher than any they remembered. Fish that had laid their eggs in quiet, shallow water had nowhere to go.",
+        "In recent decades, some countries have begun to reverse the process. Walls are moved back from the bank, old bends are reopened and certain fields are deliberately left to flood. The aim is not to return to the past. Millions of people now live in the valleys, and nobody proposes to send them away. It is rather to give the river a little room in places where it can do no harm, so that it will not take that room by force where it can.",
+        "Such projects are not always popular. Farmers whose land is chosen for flooding naturally ask why they should pay for the safety of distant cities, and the question has to be answered with money as well as with words. Still, the change in thinking is remarkable. For two centuries the river was a problem to be corrected. It is now, at least here and there, treated as a partner whose habits must be understood."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-medium-12-q1",
+        "type": "reading",
+        "level": "medium",
+        "text": "What is the main idea of the passage?",
+        "options": [
+          "Changing rivers brought benefits but also problems that are now being addressed.",
+          "Rivers should be returned everywhere to the state they were in long ago.",
+          "The engineers of the nineteenth century did not understand how to build walls.",
+          "Cities should no longer be built in valleys through which a river passes."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: הקטע עובר מהיתרונות לנזקים, ואז לתיקון.",
+          "סותר: The aim is not to return to the past.",
+          "הבנייה הצליחה. הבעיה הייתה בתוצאות ארוכות הטווח.",
+          "הקטע אינו מציע זאת."
+        ]
+      },
+      {
+        "id": "rc-medium-12-q2",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the first paragraph, engineers straightened rivers in order to",
+        "options": [
+          "protect the fish that lived in shallow water",
+          "make them more useful for transport and farming",
+          "make them look more natural and attractive",
+          "bring more water to the hills near the source"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הפוך: הדגים נפגעו.",
+          "נכון: הסירות נעו בקלות, והאדמה הפכה לשדות.",
+          "הפוך: נהר טבעי הוא מתפתל.",
+          "הקטע אינו מזכיר זאת."
+        ]
+      },
+      {
+        "id": "rc-medium-12-q3",
+        "type": "reading",
+        "level": "medium",
+        "text": "In the second paragraph, the meadow is compared to a sponge because it",
+        "options": [
+          "is soft and pleasant to walk on",
+          "cleans the water that passes through it",
+          "stores water and lets it out slowly",
+          "becomes smaller when it is dry"
+        ],
+        "correct": 2,
+        "explanation": [
+          "נעימות ההליכה אינה מוזכרת.",
+          "ניקוי המים אינו מוזכר.",
+          "נכון: holding the water and releasing it little by little.",
+          "גודל האחו אינו משתנה."
+        ]
+      },
+      {
+        "id": "rc-medium-12-q4",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the second paragraph, straightening a river increased the danger for",
+        "options": [
+          "villages in the hills near the source",
+          "boats traveling through the channels",
+          "farmers who grew crops in the meadows",
+          "cities located farther downstream"
+        ],
+        "correct": 3,
+        "explanation": [
+          "סותר: אזורים אלה נעשו בטוחים יותר.",
+          "הסירות דווקא נהנו מהשינוי.",
+          "הסכנה בפסקה היא לערים שבמורד.",
+          "נכון: cities farther down were threatened by floods."
+        ]
+      },
+      {
+        "id": "rc-medium-12-q5",
+        "type": "reading",
+        "level": "medium",
+        "text": "The \"question\" mentioned in the last paragraph is about",
+        "options": [
+          "who should bear the cost of protecting others",
+          "how much water a field can hold in the spring",
+          "whether floods are becoming more frequent",
+          "where the farmers should live in the future"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: החקלאים שואלים מדוע ישלמו על ביטחון הערים.",
+          "זו שאלה הנדסית שאינה מוזכרת.",
+          "תדירות ההצפות אינה נדונה.",
+          "הקטע אינו עוסק בהעברת החקלאים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-hard-9",
+    "type": "reading",
+    "level": "hard",
+    "passage": {
+      "title": "How Many Grains Make a Heap?",
+      "paragraphs": [
+        "Take a heap of sand and remove a single grain. What remains is surely still a heap; one grain cannot make the difference. Remove another, and the same reasoning applies. Yet if we go on accepting it at every step, we shall eventually be obliged to call a solitary grain, or even an empty floor, a heap of sand. This ancient puzzle, known as the paradox of the heap, appears at first to be little more than a party trick. In fact it exposes something important about the words with which we think.",
+        "The source of the trouble is that \"heap,\" like \"tall,\" \"bald\" or \"rich,\" is vague. There are clear cases to which such a word applies and clear cases to which it does not, but between them lies a border region in which competent speakers hesitate, and no amount of further information would settle their doubts. Counting the grains would not help. We could, of course, decree that a heap must contain at least a thousand, but we should then be inventing a new concept and not discovering the limits of the old one.",
+        "It is tempting to regard vagueness as a defect of which language ought to be cured. For everyday purposes the opposite is true. A person who asks a friend to come \"around noon\" has said something more useful, and more honest, than one who demands her presence at 12:03. Words with soft edges allow us to communicate without pretending to a precision that we neither have nor need.",
+        "Difficulties arise when such words are made to carry consequences. The law must decide at what age a child becomes an adult, although nothing momentous happens on the night of an eighteenth birthday. The line is arbitrary in the sense that it might reasonably have been drawn a little earlier or later. It does not follow that drawing it is unreasonable. To object to every boundary on the ground that a neighboring one would have served as well is to fall for the paradox of the heap, and to end with no boundaries at all."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-hard-9-q1",
+        "type": "reading",
+        "level": "hard",
+        "text": "What is the author's main point about vague words?",
+        "options": [
+          "They make clear thinking impossible and should be replaced wherever they occur.",
+          "They are generally useful, though we must sometimes impose exact limits on them.",
+          "They become precise as soon as speakers obtain enough relevant information.",
+          "They are used mainly by people who wish to avoid telling the whole truth."
+        ],
+        "correct": 1,
+        "explanation": [
+          "סותר: For everyday purposes the opposite is true.",
+          "נכון: העמימות מועילה ביומיום, אך המשפט נדרש לקו מדויק.",
+          "סותר: no amount of further information would settle their doubts.",
+          "סותר: around noon מוצג כאמירה כנה יותר."
+        ]
+      },
+      {
+        "id": "rc-hard-9-q2",
+        "type": "reading",
+        "level": "hard",
+        "text": "According to the second paragraph, deciding that a heap must contain at least a thousand grains would",
+        "options": [
+          "reveal the exact meaning that the word always had",
+          "help speakers to agree about most of the clear cases",
+          "replace the ordinary meaning of the word with a new one",
+          "be impossible, since grains of sand cannot be counted"
+        ],
+        "correct": 2,
+        "explanation": [
+          "הפוך: not discovering the limits of the old one.",
+          "על המקרים הברורים ממילא יש הסכמה.",
+          "נכון: we should then be inventing a new concept.",
+          "הבעיה אינה בספירה."
+        ]
+      },
+      {
+        "id": "rc-hard-9-q3",
+        "type": "reading",
+        "level": "hard",
+        "text": "The example of the friend invited \"around noon\" shows that",
+        "options": [
+          "an imprecise expression may be the most suitable one",
+          "friends should be more careful to arrive on time",
+          "people often misunderstand simple expressions",
+          "exact times are easier to remember than vague ones"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: האמירה העמומה מועילה וכנה יותר.",
+          "הדוגמה עוסקת בשפה, לא בנימוסים.",
+          "הביטוי מתואר כמועיל, לא כמבלבל.",
+          "זכירה אינה מוזכרת."
+        ]
+      },
+      {
+        "id": "rc-hard-9-q4",
+        "type": "reading",
+        "level": "hard",
+        "text": "In the last paragraph, the word \"momentous\" is closest in meaning to",
+        "options": [
+          "sudden",
+          "expected",
+          "brief",
+          "significant"
+        ],
+        "correct": 3,
+        "explanation": [
+          "sudden = פתאומי. מלכודת: momentous אינו נגזר כאן מ\"רגע\".",
+          "expected = צפוי. יום הולדת הוא דווקא צפוי.",
+          "brief = קצר. מלכודת: קרוב ל-moment, אך לא במשמעות.",
+          "נכון: momentous = רב-משמעות. שום דבר מכריע אינו קורה באותו לילה."
+        ]
+      },
+      {
+        "id": "rc-hard-9-q5",
+        "type": "reading",
+        "level": "hard",
+        "text": "The author would most likely say that the legal age of adulthood is",
+        "options": [
+          "arbitrary and therefore in need of being abolished",
+          "based on an important change that occurs at eighteen",
+          "too high, since many children mature much earlier",
+          "somewhat arbitrary but nevertheless justified"
+        ],
+        "correct": 3,
+        "explanation": [
+          "זו בדיוק הטעות שהמחבר מזהיר מפניה.",
+          "סותר: nothing momentous happens.",
+          "המחבר אינו טוען שיש לשנות את הגיל.",
+          "נכון: הקו שרירותי, אך אין פירוש הדבר שלא סביר לקבוע אותו."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-hard-10",
+    "type": "reading",
+    "level": "hard",
+    "passage": {
+      "title": "The Comfort of a Forecast",
+      "paragraphs": [
+        "Every year, journalists invite experts to predict what the coming twelve months will bring, and every year the predictions are read with interest and promptly forgotten. Hardly anyone returns to them in December to see how many were fulfilled. This lack of curiosity is itself curious. If we consulted forecasts in order to learn about the future, we should want to know which forecasters could be relied upon.",
+        "Those who have taken the trouble to compare political and economic predictions with subsequent events report rather humbling results. Experts do better than chance in some fields, but often by less than they or their audiences suppose, and those who express themselves with the greatest certainty are not necessarily the most accurate. There is a plausible reason for this. The commentator who explains everything by means of one great idea is confident, quotable and a pleasure to listen to. The one who says \"on the other hand\" is more likely to be right and less likely to be invited back.",
+        "Not all prediction is of this kind. Meteorologists, whom everyone enjoys mocking, are in fact among the best forecasters we have. They make predictions daily, state them as probabilities and discover the next morning whether they were mistaken. Rapid and unambiguous feedback has taught them what a seventy percent chance really means. A person who predicts the fate of an empire receives no such education. By the time the outcome is known, he has retired, or has persuaded himself that this was what he had meant all along.",
+        "Why, then, do we continue to ask? Perhaps because a forecast offers something other than information. It presents the future as a story with a plot, and a story, even a gloomy one, is easier to live with than a blank page. There is no harm in this, provided that we recognize the comfort for what it is and do not mistake it for knowledge when decisions have to be made."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-hard-10-q1",
+        "type": "reading",
+        "level": "hard",
+        "text": "The main purpose of the passage is to",
+        "options": [
+          "teach readers how to make better predictions of their own",
+          "argue that the work of meteorologists has little value",
+          "examine why we value predictions that are often unreliable",
+          "describe the methods by which experts study the future"
+        ],
+        "correct": 2,
+        "explanation": [
+          "אין בקטע הדרכה מעשית.",
+          "הפוך: הם מוצגים כחזאים מהטובים ביותר.",
+          "נכון: הקטע מראה את חולשת התחזיות ושואל מדוע אנו ממשיכים לבקש אותן.",
+          "שיטות העבודה אינן מתוארות."
+        ]
+      },
+      {
+        "id": "rc-hard-10-q2",
+        "type": "reading",
+        "level": "hard",
+        "text": "What does the author find \"curious\" in the first paragraph?",
+        "options": [
+          "That people do not check whether predictions came true",
+          "That journalists invite the same experts every year",
+          "That experts agree to make predictions in public",
+          "That predictions are read with so much interest"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: Hardly anyone returns to them in December.",
+          "הקטע אינו אומר שמדובר באותם מומחים.",
+          "ההסכמה של המומחים אינה מפתיעה את המחבר.",
+          "העניין צפוי. מה שמוזר הוא חוסר הבדיקה."
+        ]
+      },
+      {
+        "id": "rc-hard-10-q3",
+        "type": "reading",
+        "level": "hard",
+        "text": "According to the second paragraph, commentators who are very confident",
+        "options": [
+          "are less popular than those who mention doubts",
+          "attract audiences but are not always the most accurate",
+          "usually base their opinions on more information",
+          "admit their mistakes more readily than others"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הפוך: המהסס הוא שאינו מוזמן שוב.",
+          "נכון: הם נעימים להאזנה, אך הביטחון אינו מבטיח דיוק.",
+          "הם מסתמכים על רעיון גדול אחד.",
+          "הקטע אינו אומר זאת."
+        ]
+      },
+      {
+        "id": "rc-hard-10-q4",
+        "type": "reading",
+        "level": "hard",
+        "text": "Meteorologists are good forecasters mainly because they",
+        "options": [
+          "avoid making predictions when they are uncertain",
+          "soon learn whether each prediction was correct",
+          "deal with matters that are simpler than politics",
+          "are mocked by the public when they are mistaken"
+        ],
+        "correct": 1,
+        "explanation": [
+          "הם מביעים אי-ודאות כהסתברות, ולא נמנעים.",
+          "נכון: Rapid and unambiguous feedback has taught them.",
+          "המחבר מייחס זאת למשוב, לא לפשטות.",
+          "הלעג מוזכר, אך אינו הסיבה."
+        ]
+      },
+      {
+        "id": "rc-hard-10-q5",
+        "type": "reading",
+        "level": "hard",
+        "text": "In the last paragraph, the \"blank page\" represents",
+        "options": [
+          "a newspaper that refuses to print predictions",
+          "a story whose ending disappoints its readers",
+          "a decision that turned out to be mistaken",
+          "a future about which nothing has been said"
+        ],
+        "correct": 3,
+        "explanation": [
+          "זהו דימוי, לא עיתון ממשי.",
+          "הדף הריק מנוגד לסיפור.",
+          "ההחלטות מוזכרות רק באזהרה שבסוף.",
+          "נכון: העתיד בלי סיפור, כלומר אי-ודאות."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-hard-11",
+    "type": "reading",
+    "level": "hard",
+    "passage": {
+      "title": "What the Camera Leaves Out",
+      "paragraphs": [
+        "It is often said that the camera does not lie. The proverb is comforting, for it suggests that amid all the opinions and exaggerations of human beings there exists one witness without prejudice. Light falls on a surface, a mark is left, and no one's wishes come between the two. A painting shows us what an artist believed or imagined; a photograph, we feel, shows us what was there.",
+        "As an account of the mechanism this is accurate enough. As an account of photographs it is seriously incomplete. Before the light falls on anything, someone has decided where to stand, which way to face and when to press the button. A street in which a hundred people are strolling and two are fighting may yield a picture of peace or a picture of violence, depending on a slight movement of the photographer's wrist. Neither picture has been altered. Neither is false. Yet a newspaper that prints one of them has made a statement about the street.",
+        "The frame excludes time as well as space. A politician photographed while blinking appears to be asleep or drunk; a crowd photographed ten minutes before the speech appears to have stayed at home. The instant is genuine, but the viewer inevitably supplies a before and an after, and these are nowhere in the picture. Captions encourage the process. The same image of a weeping woman can illustrate grief or relief.",
+        "None of this justifies the cynical conclusion that photographs prove nothing. They have exposed crimes that officials had denied, and a doubtful witness is still a witness. What is required is the attitude that a sensible court adopts toward testimony. We should ask not only whether what we are shown is true, but who is showing it, what lay outside the frame and why this moment was chosen from all the others. The camera may not lie, but it can be asked very selective questions."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-hard-11-q1",
+        "type": "reading",
+        "level": "hard",
+        "text": "Which of the following best expresses the main idea of the passage?",
+        "options": [
+          "Photographs should not be accepted as evidence, since they are easily altered.",
+          "Paintings are more honest than photographs because they show opinions openly.",
+          "An unaltered photograph may mislead because of what it does not show.",
+          "Newspapers choose violent photographs in order to increase their sales."
+        ],
+        "correct": 2,
+        "explanation": [
+          "סותר: תמונות חשפו פשעים, והקטע עוסק בתמונות שלא שונו.",
+          "הקטע אינו טוען שציור כן יותר.",
+          "נכון: הבחירה בזווית וברגע קובעת את הרושם, גם בלי זיוף.",
+          "מכירות אינן מוזכרות."
+        ]
+      },
+      {
+        "id": "rc-hard-11-q2",
+        "type": "reading",
+        "level": "hard",
+        "text": "The author describes the street with a hundred strollers and two fighters in order to show that",
+        "options": [
+          "two true pictures can give opposite impressions",
+          "violence is more common than people like to admit",
+          "photographers should not take pictures in public",
+          "a picture of a peaceful street is likely to be false"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: Neither is false, ובכל זאת כל אחת מספרת סיפור אחר.",
+          "הדוגמה עוסקת בבחירת הפריים.",
+          "הקטע אינו מציע איסור.",
+          "סותר: גם היא אמיתית."
+        ]
+      },
+      {
+        "id": "rc-hard-11-q3",
+        "type": "reading",
+        "level": "hard",
+        "text": "According to the third paragraph, viewers of a photograph tend to",
+        "options": [
+          "pay more attention to the caption than to the image",
+          "notice at once if the photograph has been altered",
+          "forget the image as soon as they turn the page",
+          "imagine what happened before and after it was taken"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הכיתוב מעודד את התהליך, אך לא נטען שהוא מקבל יותר תשומת לב.",
+          "זיהוי שינויים אינו מוזכר.",
+          "שכחה אינה מוזכרת.",
+          "נכון: the viewer inevitably supplies a before and an after."
+        ]
+      },
+      {
+        "id": "rc-hard-11-q4",
+        "type": "reading",
+        "level": "hard",
+        "text": "In the last paragraph, \"a doubtful witness is still a witness\" means that photographs",
+        "options": [
+          "are less reliable than people who testify in court",
+          "have value as evidence in spite of their limitations",
+          "should be shown only to those who are experts",
+          "are usually taken by people who saw a crime"
+        ],
+        "correct": 1,
+        "explanation": [
+          "אין השוואה כזו.",
+          "נכון: הן אינן מושלמות, אך אינן חסרות ערך.",
+          "הקטע פונה לכל צופה.",
+          "הפשעים מוזכרים כדוגמה לתועלת."
+        ]
+      },
+      {
+        "id": "rc-hard-11-q5",
+        "type": "reading",
+        "level": "hard",
+        "text": "What does the author recommend to people who look at photographs?",
+        "options": [
+          "To consider the choices made by those who took and published them",
+          "To trust only those photographs that have no caption at all",
+          "To compare each photograph with a painting of the same scene",
+          "To assume that every photograph has been taken in order to deceive"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: who is showing it, what lay outside the frame and why this moment was chosen.",
+          "הכיתוב מוזכר כגורם משפיע, אך אין המלצה כזו.",
+          "הציור מוזכר רק בפתיחה.",
+          "זו המסקנה הצינית שהמחבר דוחה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-easy-13",
+    "type": "reading",
+    "level": "easy",
+    "passage": {
+      "title": "The Smallest Bakers",
+      "paragraphs": [
+        "Mix flour with water and put it in the oven, and you will get something flat and hard. Add a spoon of yeast, wait an hour, and you will get soft bread that is twice as high. What does yeast do that makes such a difference?",
+        "Yeast is alive. It is made of cells so small that a spoon contains many billions of them. Like us, these cells need food, and what they like best is sugar. There is very little sugar in flour, but when flour becomes wet, some of its starch slowly turns into sugar. The yeast eats the sugar and gives off a gas, the same gas that we breathe out.",
+        "The gas would simply go into the air if nothing stopped it. This is why bakers work the dough with their hands for several minutes. The work makes the dough strong and elastic, a little like rubber. Now the gas cannot escape. It stays inside in thousands of tiny bubbles, and the dough grows like a balloon.",
+        "Yeast likes warm places. In a cold kitchen it works slowly, and in the refrigerator it almost stops. Some bakers use this on purpose: they leave the dough in the cold for a whole night because slow bread has a better taste. Too much heat, however, is a danger. In the oven, the yeast works very quickly for a few minutes and then dies. By that time its job is done. The dough around the bubbles has become firm, and the holes remain.",
+        "The next time you eat a slice of bread, look at the holes. Each of them was once a small bubble, made by one of the oldest helpers that human beings have ever had."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-easy-13-q1",
+        "type": "reading",
+        "level": "easy",
+        "text": "What is the passage mainly about?",
+        "options": [
+          "How to choose the best flour",
+          "Why bread is healthier than cake",
+          "How yeast makes bread rise",
+          "Who baked the first bread in history"
+        ],
+        "correct": 2,
+        "explanation": [
+          "סוגי קמח אינם מוזכרים.",
+          "אין השוואה בריאותית.",
+          "נכון: הקטע מסביר מה עושים השמרים ואיך נוצרות הבועות.",
+          "ההיסטוריה מוזכרת רק במילים האחרונות."
+        ]
+      },
+      {
+        "id": "rc-easy-13-q2",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the second paragraph, the gas in the dough is produced when",
+        "options": [
+          "the yeast eats sugar",
+          "the flour becomes dry",
+          "the baker breathes on it",
+          "the starch is burned"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: The yeast eats the sugar and gives off a gas.",
+          "הפוך: הקמח צריך להירטב.",
+          "הנשימה שלנו מוזכרת רק כדי לומר שזה אותו גז.",
+          "העמילן הופך לסוכר, ואינו נשרף."
+        ]
+      },
+      {
+        "id": "rc-easy-13-q3",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the third paragraph, bakers work the dough with their hands in order to",
+        "options": [
+          "make the yeast warmer",
+          "keep the gas inside it",
+          "mix more sugar into it",
+          "remove the tiny bubbles"
+        ],
+        "correct": 1,
+        "explanation": [
+          "החום נדון בפסקה אחרת, ולא בהקשר הזה.",
+          "נכון: הבצק נעשה חזק, והגז אינו יכול לצאת.",
+          "הוספת סוכר אינה מוזכרת.",
+          "הפוך: הבועות צריכות להישאר."
+        ]
+      },
+      {
+        "id": "rc-easy-13-q4",
+        "type": "reading",
+        "level": "easy",
+        "text": "Why do some bakers leave the dough in the cold for a night?",
+        "options": [
+          "Because the yeast works faster in the cold",
+          "Because the dough may die in a warm place",
+          "Because the oven is not ready until morning",
+          "Because the bread tastes better that way"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הפוך: בקור השמרים מאטים.",
+          "השמרים מתים רק בחום רב כמו בתנור.",
+          "התנור אינו הסיבה.",
+          "נכון: slow bread has a better taste."
+        ]
+      },
+      {
+        "id": "rc-easy-13-q5",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the fourth paragraph, what happens to the yeast in the oven?",
+        "options": [
+          "It stops working at once because of the heat.",
+          "It goes on growing until the bread is eaten.",
+          "It turns into the hard outer part of the bread.",
+          "It works fast for a short time and then dies."
+        ],
+        "correct": 3,
+        "explanation": [
+          "קודם הוא עובד מהר כמה דקות.",
+          "סותר: הוא מת בתנור.",
+          "הקטע אינו אומר זאת.",
+          "נכון: works very quickly for a few minutes and then dies."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-easy-14",
+    "type": "reading",
+    "level": "easy",
+    "passage": {
+      "title": "You Are What You Eat: The Flamingo",
+      "paragraphs": [
+        "A flamingo is easy to recognize. It has long, thin legs, a neck like the letter S and, above all, bright pink feathers. But a young flamingo does not look like this at all. When it comes out of the egg, it is gray, and it stays gray or white for its first two or three years. Its parents do not give it the pink color. Its food does.",
+        "Flamingos live near shallow, salty lakes. There they eat very small plants and shrimps that contain a natural orange-red material. The same material gives carrots their color. When the bird digests its food, the color passes into its blood and then into its skin and feathers. The more of this food the flamingo eats, the pinker it becomes.",
+        "Years ago, zoos had a problem. They fed their flamingos well, but after some time the birds lost their color and became almost white. They were healthy, but visitors were disappointed. When the zoos understood the reason, they began to add the missing material to the food, and the pink came back.",
+        "The color is not only beautiful to us. It is also important to the birds. A flamingo with strong color is usually one that has found a lot of good food, so other flamingos prefer it as a partner. Parents that are feeding a baby often become paler, because a part of the color goes into the red \"milk\" that they make for it in their throats. Later, when the young bird can find its own food, the parents slowly become pink again.",
+        "So the color of a flamingo is a kind of diary. It tells us what the bird has eaten, and sometimes also what it has given away."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-easy-14-q1",
+        "type": "reading",
+        "level": "easy",
+        "text": "What is the passage mainly about?",
+        "options": [
+          "Where the color of flamingos comes from and what it means",
+          "How flamingos build their nests near shallow salty lakes",
+          "Why flamingos have become rare in many parts of the world",
+          "How zoos teach their visitors about birds from other countries"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: הצבע מגיע מהמזון, ויש לו משמעות גם לציפורים.",
+          "קינים אינם מוזכרים.",
+          "נדירות אינה מוזכרת.",
+          "גני החיות מוזכרים רק בגלל אובדן הצבע."
+        ]
+      },
+      {
+        "id": "rc-easy-14-q2",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the first paragraph, a very young flamingo is",
+        "options": [
+          "pink like its parents",
+          "not pink",
+          "pink only in summer",
+          "orange like a carrot"
+        ],
+        "correct": 1,
+        "explanation": [
+          "סותר: היא אפורה כשהיא בוקעת.",
+          "נכון: היא אפורה או לבנה בשנים הראשונות.",
+          "עונות אינן מוזכרות.",
+          "הגזר מוזכר בגלל החומר הטבעי, לא כצבע הגוזל."
+        ]
+      },
+      {
+        "id": "rc-easy-14-q3",
+        "type": "reading",
+        "level": "easy",
+        "text": "Why did the flamingos in zoos become almost white?",
+        "options": [
+          "They were ill and did not want to eat.",
+          "They were kept away from the light of the sun.",
+          "Their food did not contain the right material.",
+          "They were too old to make new feathers."
+        ],
+        "correct": 2,
+        "explanation": [
+          "סותר: They were healthy.",
+          "אור השמש אינו מוזכר.",
+          "נכון: גני החיות הוסיפו את החומר החסר והצבע חזר.",
+          "גיל אינו מוזכר כסיבה."
+        ]
+      },
+      {
+        "id": "rc-easy-14-q4",
+        "type": "reading",
+        "level": "easy",
+        "text": "According to the fourth paragraph, why do flamingos prefer a partner with strong color?",
+        "options": [
+          "It is easier to see from far away.",
+          "It is probably good at finding food.",
+          "It is younger than the other birds.",
+          "It has already raised many babies."
+        ],
+        "correct": 1,
+        "explanation": [
+          "ראות אינה מוזכרת.",
+          "נכון: צבע חזק מעיד על מזון טוב ורב.",
+          "הגוזלים דווקא אינם ורודים.",
+          "הורים דווקא מחווירים."
+        ]
+      },
+      {
+        "id": "rc-easy-14-q5",
+        "type": "reading",
+        "level": "easy",
+        "text": "In the last sentence, \"what it has given away\" refers to",
+        "options": [
+          "the color that parents pass to their young",
+          "the food that zoos give to flamingos",
+          "the feathers that fall from old birds",
+          "the eggs that people take from the nest"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: חלק מהצבע עובר ל\"חלב\" שמאכילים בו את הגוזל.",
+          "כאן הציפור היא שנותנת, לא גן החיות.",
+          "נשירת נוצות אינה מוזכרת.",
+          "לקיחת ביצים אינה מוזכרת."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-medium-13",
+    "type": "reading",
+    "level": "medium",
+    "passage": {
+      "title": "The Problem with Silence",
+      "paragraphs": [
+        "For more than a century, people who lived beside busy roads dreamed of a quiet car. When electric cars finally became common, the dream seemed to have come true. At low speeds, an electric motor makes almost no sound. Then a new complaint was heard, and it came from an unexpected direction: the cars were too quiet.",
+        "The first to protest were organizations of blind people. A person who cannot see traffic depends on hearing it. The sound of an engine reveals not only that a car is near, but where it is, how fast it is moving and whether it is slowing down. Without this information, crossing a street or a parking lot becomes a gamble. Nor are the blind the only ones at risk. Children, cyclists and anyone who is looking at a telephone also rely on their ears more than they are aware.",
+        "At higher speeds the problem disappears, since most of the noise of a moving car is made by its tires and by the wind. Regulations in many countries therefore require electric cars to produce an artificial sound only when they are moving slowly or backing up. This left the designers with a question that no engineer had ever needed to ask: what should a car sound like?",
+        "The answer turned out to be more complicated than expected. The sound must be noticeable without being irritating. It has to rise and fall with the speed of the car, so that listeners can judge its movement. It should not resemble a bird, a telephone or music, because people might enjoy it and yet fail to step aside. Some companies imitated a traditional engine; others hired composers. What had been an accidental result of burning fuel is now the product of careful choice, and the quiet street of our dreams will have to wait a little longer."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-medium-13-q1",
+        "type": "reading",
+        "level": "medium",
+        "text": "What is the passage mainly about?",
+        "options": [
+          "Why electric cars are becoming more popular",
+          "How engineers made the engines of cars quieter",
+          "How noise from roads harms people who live nearby",
+          "Why electric cars were given an artificial sound"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הפופולריות היא נקודת הפתיחה, לא הנושא.",
+          "הבעיה היא דווקא שהמנוע שקט מדי.",
+          "הרעש מוזכר רק בפתיחה.",
+          "נכון: הקטע מציג את הסכנה שבשקט ואת הפתרון."
+        ]
+      },
+      {
+        "id": "rc-medium-13-q2",
+        "type": "reading",
+        "level": "medium",
+        "text": "Why was the complaint about electric cars \"unexpected\"?",
+        "options": [
+          "The cars were noisier than the designers had promised.",
+          "Blind people had not been allowed to test the cars.",
+          "People had always wanted cars to be quieter.",
+          "The complaint came before the cars had been sold."
+        ],
+        "correct": 2,
+        "explanation": [
+          "סותר: הם היו שקטים מאוד.",
+          "הקטע אינו אומר זאת.",
+          "נכון: חלמו על מכונית שקטה, ואז התלוננו על השקט.",
+          "הקטע אומר שהן כבר היו נפוצות."
+        ]
+      },
+      {
+        "id": "rc-medium-13-q3",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the second paragraph, the sound of an engine helps blind people to",
+        "options": [
+          "recognize the kind of car that is passing",
+          "judge where a car is and how it is moving",
+          "find the nearest place to cross the street",
+          "warn children and cyclists about the danger"
+        ],
+        "correct": 1,
+        "explanation": [
+          "סוג הרכב אינו מוזכר.",
+          "נכון: הצליל מגלה מיקום, מהירות והאטה.",
+          "הצליל מעיד על הרכב, לא על מקום החצייה.",
+          "הם מוזכרים כמי שגם נמצאים בסיכון."
+        ]
+      },
+      {
+        "id": "rc-medium-13-q4",
+        "type": "reading",
+        "level": "medium",
+        "text": "Why is artificial sound required only at low speeds?",
+        "options": [
+          "At high speeds, the sound would disturb the driver.",
+          "Electric cars are not permitted to drive very fast.",
+          "At high speeds, the tires and the wind make enough noise.",
+          "There are few people walking where cars drive fast."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הפרעה לנהג אינה מוזכרת.",
+          "הקטע אינו אומר זאת.",
+          "נכון: most of the noise of a moving car is made by its tires and by the wind.",
+          "זה אולי הגיוני, אך הקטע אינו נותן סיבה זו."
+        ]
+      },
+      {
+        "id": "rc-medium-13-q5",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the last paragraph, the sound should not resemble music because",
+        "options": [
+          "composers would demand to be paid for their work",
+          "it would be too quiet to be heard in the street",
+          "drivers would find it more irritating than an engine",
+          "pedestrians might not understand that it is a warning"
+        ],
+        "correct": 3,
+        "explanation": [
+          "תשלום אינו מוזכר.",
+          "עוצמה אינה הסיבה שמובאת.",
+          "הבעיה שמוצגת היא דווקא שהצליל נעים.",
+          "נכון: people might enjoy it and yet fail to step aside."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-medium-14",
+    "type": "reading",
+    "level": "medium",
+    "passage": {
+      "title": "A Suspicious Instrument",
+      "paragraphs": [
+        "Few objects seem as innocent as a fork. We place one in the hand of a child without a second thought. Yet for hundreds of years most Europeans managed without it, and when it did appear at their tables, it was received with laughter and even with anger.",
+        "Large forks had long been used in the kitchen for holding meat while it was cut. The small personal fork, however, reached Italy from the eastern Mediterranean only in the Middle Ages, and it spread very slowly. Everyone else ate with a knife, a spoon and, above all, the fingers, which were washed before and after the meal. To many people the new instrument appeared to be an insult to nature. God had given human beings fingers, some preachers argued, so why should they touch their food with metal ones?",
+        "Italians had a practical reason to change their minds: pasta is slippery and hot. Farther north there was no such motive. An English traveler who returned from Italy in the early seventeenth century with the habit of using a fork was mocked by his friends. The fork was considered affected, and, for a man, somewhat ridiculous. It took another hundred years or so before it became a normal part of an English table.",
+        "What finally made the fork respectable was not that it was useful but that it was fashionable. Wealthy families began to order sets of silver forks, and knowing how to handle them became a sign of good education. The table was transformed as well. Once the fork could hold the food, the knife no longer needed a sharp point with which to pick it up, and the rounded table knife that we know today became common. A tool that had been rejected as unnecessary ended by making its rivals change their shape."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-medium-14-q1",
+        "type": "reading",
+        "level": "medium",
+        "text": "What is the main idea of the passage?",
+        "options": [
+          "The fork was accepted in Europe only after a long period of resistance.",
+          "The fork was invented in Italy because people there needed it to eat pasta.",
+          "The fork replaced the knife and the spoon at most European tables.",
+          "The fork was used in the kitchen long before there were any knives."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: מהלעג והכעס ועד שהפך לסימן של חינוך טוב.",
+          "סותר: הוא הגיע לאיטליה ממזרח הים התיכון.",
+          "סותר: הסכין נשארה ורק שינתה צורה.",
+          "הקטע אינו אומר זאת."
+        ]
+      },
+      {
+        "id": "rc-medium-14-q2",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the second paragraph, some preachers objected to the fork because",
+        "options": [
+          "it was made of silver and cost too much",
+          "it was dangerous in the hands of children",
+          "people no longer washed their hands before meals",
+          "they thought that fingers were meant for eating"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הכסף מוזכר מאוחר יותר, כסימן לאופנה.",
+          "הילדים מוזכרים רק בפתיחה, כהוכחה לתמימות.",
+          "הקטע אינו מקשר בין הדברים.",
+          "נכון: God had given human beings fingers."
+        ]
+      },
+      {
+        "id": "rc-medium-14-q3",
+        "type": "reading",
+        "level": "medium",
+        "text": "Why did Italians adopt the fork earlier than people farther north?",
+        "options": [
+          "Their preachers were in favor of new inventions.",
+          "It was convenient for a food that they often ate.",
+          "They wished to appear better educated than others.",
+          "They were less willing to wash their hands."
+        ],
+        "correct": 1,
+        "explanation": [
+          "המטיפים שמוזכרים דווקא התנגדו.",
+          "נכון: pasta is slippery and hot.",
+          "זו הסיבה המאוחרת לקבלת המזלג, לא באיטליה.",
+          "הקטע אינו אומר זאת."
+        ]
+      },
+      {
+        "id": "rc-medium-14-q4",
+        "type": "reading",
+        "level": "medium",
+        "text": "In the third paragraph, the word \"affected\" means",
+        "options": [
+          "damaged by frequent use",
+          "full of strong feeling",
+          "unnatural and pretentious",
+          "modern and practical"
+        ],
+        "correct": 2,
+        "explanation": [
+          "מלכודת: affected יכול לציין השפעה או פגיעה, אך לא כאן.",
+          "מלכודת: קרוב ל-affection, אך אינו מתאים למזלג.",
+          "נכון: affected = מעושה, מתיימר. לכן לעגו למי שהשתמש במזלג.",
+          "הפוך: ראו בו דבר מגוחך."
+        ]
+      },
+      {
+        "id": "rc-medium-14-q5",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the last paragraph, how did the fork influence the table knife?",
+        "options": [
+          "The knife lost its sharp point.",
+          "The knife became longer and heavier.",
+          "The knife was no longer made of silver.",
+          "The knife was used only in the kitchen."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: כבר לא היה צורך לנעוץ בה אוכל.",
+          "הקטע אינו מזכיר אורך או משקל.",
+          "הכסף מוזכר לגבי מזלגות.",
+          "סותר: נזכרת סכין שולחן."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-medium-15",
+    "type": "reading",
+    "level": "medium",
+    "passage": {
+      "title": "Push, Pull and Blame",
+      "paragraphs": [
+        "You approach a glass door in a public building, pull the handle confidently and nothing happens. You pull harder. Only then do you see the small word \"Push.\" Most people who have this experience smile in embarrassment and conclude that they were not paying attention. According to specialists in design, however, the fault usually lies with the door.",
+        "A well-designed object tells us how it should be used without a word of explanation. A flat metal plate can only be pushed; a handle that fits the hand invites us to pull. When the shape says one thing and the sign says another, the shape wins, because we respond to it without thinking. A door that needs a written instruction is, from this point of view, a door that has failed. The sign is an apology rather than a solution.",
+        "The same principle applies to matters far more serious than doors. When an accident occurs in a hospital or an aircraft, the investigators often find that somebody pressed the wrong button, and the case is closed with the words \"human error.\" But if two buttons with opposite effects are the same size and color and lie side by side, sooner or later someone will confuse them. Dismissing that person changes nothing, for the next one will face the same two buttons.",
+        "It would be wrong to infer that users are never to blame. People do drive too fast and ignore clear warnings. The point is that blame, even when it is deserved, is a poor method of prevention. Human beings have always been forgetful, hurried and easily distracted, and no amount of scolding is likely to change them. Buttons, on the other hand, can be moved. A wise designer therefore begins not with the user as he ought to be, but with the user as he is."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-medium-15-q1",
+        "type": "reading",
+        "level": "medium",
+        "text": "What is the main idea of the passage?",
+        "options": [
+          "People should pay more attention to signs in public places.",
+          "Good design should take ordinary human mistakes into account.",
+          "Hospitals are more dangerous places than they appear to be.",
+          "Users are never responsible for the accidents that they cause."
+        ],
+        "correct": 1,
+        "explanation": [
+          "המחבר טוען שהבעיה היא בעיצוב, לא בקשב.",
+          "נכון: a wise designer begins with the user as he is.",
+          "בית החולים הוא רק דוגמה.",
+          "סותר: It would be wrong to infer that users are never to blame."
+        ]
+      },
+      {
+        "id": "rc-medium-15-q2",
+        "type": "reading",
+        "level": "medium",
+        "text": "By saying that the sign is \"an apology rather than a solution,\" the author means that it",
+        "options": [
+          "is written in very polite language",
+          "makes people feel embarrassed about pulling",
+          "shows that the design of the door is poor",
+          "should be larger and easier to notice"
+        ],
+        "correct": 2,
+        "explanation": [
+          "הביטוי הוא דימוי, לא תיאור של ניסוח השלט.",
+          "המבוכה נובעת מהטעות, לא מהשלט.",
+          "נכון: דלת שזקוקה להוראה כתובה היא דלת שנכשלה.",
+          "המחבר מציע לשנות את הצורה, לא את השלט."
+        ]
+      },
+      {
+        "id": "rc-medium-15-q3",
+        "type": "reading",
+        "level": "medium",
+        "text": "According to the third paragraph, dismissing a person who pressed the wrong button",
+        "options": [
+          "encourages other workers to be more careful",
+          "is necessary if someone has been injured",
+          "helps investigators to understand the accident",
+          "does not prevent the mistake from happening again"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הפוך: המחבר אומר שזה אינו משנה דבר.",
+          "המחבר אינו אומר זאת.",
+          "הפוך: כך סוגרים את התיק בלי להבין.",
+          "נכון: the next one will face the same two buttons."
+        ]
+      },
+      {
+        "id": "rc-medium-15-q4",
+        "type": "reading",
+        "level": "medium",
+        "text": "In the third paragraph, the words \"human error\" are in quotation marks because the author",
+        "options": [
+          "believes that the expression hides the real cause",
+          "is repeating what a particular investigator told him",
+          "thinks that the accident was caused on purpose",
+          "wants to explain a term that few readers know"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: הסיבה האמיתית היא כפתורים דומים זה לצד זה.",
+          "אין ציטוט של חוקר מסוים.",
+          "כוונה אינה מוזכרת.",
+          "המונח מוכר, ואינו מוסבר."
+        ]
+      },
+      {
+        "id": "rc-medium-15-q5",
+        "type": "reading",
+        "level": "medium",
+        "text": "Why, according to the last paragraph, is it better to change buttons than to blame people?",
+        "options": [
+          "People who are blamed often leave their work.",
+          "It is usually impossible to know who is guilty.",
+          "Human nature is much harder to change.",
+          "New buttons cost less than training workers."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הקטע אינו אומר זאת.",
+          "המחבר מודה שלפעמים האשמה מוצדקת.",
+          "נכון: בני אדם תמיד היו שכחנים וממהרים.",
+          "עלות אינה מוזכרת."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-hard-12",
+    "type": "reading",
+    "level": "hard",
+    "passage": {
+      "title": "The Economics of a Gift",
+      "paragraphs": [
+        "An economist might be forgiven for regarding the exchange of presents as a peculiarly inefficient custom. The giver spends money on an object whose value to the receiver he can only guess, and he frequently guesses wrong. Had he handed over the same sum in cash, the receiver could have bought precisely what she wanted. By this calculation, every unwanted scarf represents a small but measurable waste, and the season of holidays an enormous one.",
+        "The argument is ingenious, and nearly everyone who hears it feels that it has missed something. If a man who had been invited to dinner were to leave money on the table instead of bringing flowers, his hosts would not congratulate him on his efficiency. They would be offended. Evidently a gift is not merely a clumsy way of transferring wealth. What, then, is it?",
+        "Anthropologists have suggested an answer. In many societies, they observe, gifts create obligations: to accept, and in due course to give something in return. A purchase, by contrast, is complete the moment it is paid for, and the two parties need never meet again. That is its great convenience. The gift deliberately leaves an account open. To repay it at once, or with something of exactly equal value, would be to announce that one wished to be free of the relationship. The uncertainty that troubles the economist is thus not a flaw in the system. It is the system.",
+        "This also explains why the poor choice of a present can hurt, and why a good one, however cheap, can move us. What the receiver examines is not the object alone but the attention of which it is evidence. The giver has had to ask who she is and what would please her. Cash spares him the trouble, and that is exactly what is wrong with it. It would be foolish to deny that money is sometimes the kindest gift, especially to those who are short of it. But then, too, it is the understanding of another person's situation that makes it a gift, and not the sum."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-hard-12-q1",
+        "type": "reading",
+        "level": "hard",
+        "text": "Which of the following best expresses the main idea of the passage?",
+        "options": [
+          "Gifts are a wasteful custom that ought to be replaced by gifts of money.",
+          "Gifts were important in traditional societies but have lost their meaning.",
+          "Gifts should be repaid quickly so that no one feels under an obligation.",
+          "Gifts matter because of the relationships they express, not their efficiency."
+        ],
+        "correct": 3,
+        "explanation": [
+          "זו עמדת הכלכלן, שהמחבר חולק עליה.",
+          "הקטע מראה שהן עדיין משמעותיות.",
+          "הפוך: החזרה מיידית מאותתת על רצון להתנתק.",
+          "נכון: המתנה יוצרת קשר ומעידה על תשומת לב."
+        ]
+      },
+      {
+        "id": "rc-hard-12-q2",
+        "type": "reading",
+        "level": "hard",
+        "text": "The \"unwanted scarf\" in the first paragraph is an example of",
+        "options": [
+          "the loss that occurs when a giver guesses wrong",
+          "a present that is too expensive for the giver",
+          "the kind of gift that economists like to receive",
+          "an object that is valued for sentimental reasons"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: represents a small but measurable waste.",
+          "המחיר אינו הבעיה, אלא חוסר ההתאמה.",
+          "הקטע אינו עוסק בהעדפות של כלכלנים.",
+          "הצעיף אינו רצוי."
+        ]
+      },
+      {
+        "id": "rc-hard-12-q3",
+        "type": "reading",
+        "level": "hard",
+        "text": "The author describes the dinner guest who leaves money in order to",
+        "options": [
+          "give an example of the way in which customs are changing",
+          "show that the economic argument overlooks something important",
+          "prove that people are seldom honest about what they want",
+          "suggest that flowers are a poor choice for such an occasion"
+        ],
+        "correct": 1,
+        "explanation": [
+          "אין תיאור של שינוי במנהגים.",
+          "נכון: המארחים היו נעלבים, ולכן מתנה אינה רק העברת כסף.",
+          "כנות אינה מוזכרת.",
+          "הפוך: הפרחים הם הבחירה המקובלת."
+        ]
+      },
+      {
+        "id": "rc-hard-12-q4",
+        "type": "reading",
+        "level": "hard",
+        "text": "According to the third paragraph, repaying a gift immediately with something of equal value would suggest",
+        "options": [
+          "a desire to end the connection between the two people",
+          "an unusual degree of gratitude toward the giver",
+          "a misunderstanding of the value of the first gift",
+          "a wish to begin exchanging gifts more frequently"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: that one wished to be free of the relationship.",
+          "הפוך: זה נתפס כהתרחקות.",
+          "הערך שווה בדיוק, ואין אי-הבנה.",
+          "הפוך: זה סוגר את החשבון."
+        ]
+      },
+      {
+        "id": "rc-hard-12-q5",
+        "type": "reading",
+        "level": "hard",
+        "text": "The author admits that money can be a true gift when it",
+        "options": [
+          "is a larger sum than the receiver expected",
+          "reflects an awareness of the receiver's needs",
+          "is given in secret and without any explanation",
+          "allows the giver to save time and trouble"
+        ],
+        "correct": 1,
+        "explanation": [
+          "סותר: and not the sum.",
+          "נכון: ההבנה של מצב האחר היא שהופכת אותו למתנה.",
+          "סודיות אינה מוזכרת.",
+          "הפוך: חיסכון בטרחה הוא מה שפגום בכסף."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-hard-13",
+    "type": "reading",
+    "level": "hard",
+    "passage": {
+      "title": "Luck and Blame",
+      "paragraphs": [
+        "Two drivers, equally tired and equally careless, look down at their radios for a moment while passing a school. The first arrives home without incident and never thinks of it again. In front of the second a child runs into the road. The second driver will be prosecuted, and will probably reproach himself for the rest of his life. Yet the only difference between the two men is something over which neither had the least control.",
+        "The case is uncomfortable because it sets two of our convictions against each other. We believe that people should be judged for what they do and intend, and not for accidents that befall them. We would think it absurd to blame someone for the weather. At the same time, hardly anyone is prepared to say that the two drivers deserve exactly the same treatment. We cannot bring ourselves to regard the first as a killer who happened to kill nobody, or the second as an ordinary careless man.",
+        "Some philosophers propose that we abandon one of the convictions. If luck is irrelevant, then the drivers are equally guilty, and our habit of punishing them differently is a mere prejudice, or a practical convenience arising from the fact that we rarely learn of the harm that did not occur. This has the merit of consistency. It also has a disturbing implication, for on reflection nearly all of us have, at some time or other, been the first driver.",
+        "Perhaps that is the most useful thing the example can teach. It may be impossible to construct a theory that satisfies both of our intuitions, and the law will no doubt go on treating results as important. But the person who has never caused serious harm would be unwise to attribute this wholly to his own virtue. An awareness of how much we owe to good fortune need not make us excuse the guilty. It might, however, make us somewhat slower to assume that they belong to a different species from ourselves."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-hard-13-q1",
+        "type": "reading",
+        "level": "hard",
+        "text": "What is the main purpose of the passage?",
+        "options": [
+          "To demand heavier punishments for drivers who are careless near schools",
+          "To prove that no one can ever be held responsible for an accident",
+          "To explore a conflict in the way we judge people whose luck differs",
+          "To describe how the law has changed in its treatment of drivers"
+        ],
+        "correct": 2,
+        "explanation": [
+          "הקטע אינו עוסק בהחמרת עונשים.",
+          "סותר: need not make us excuse the guilty.",
+          "נכון: אותה רשלנות, תוצאות שונות, ושתי תחושות מוסריות מתנגשות.",
+          "שינויים בחוק אינם מוזכרים."
+        ]
+      },
+      {
+        "id": "rc-hard-13-q2",
+        "type": "reading",
+        "level": "hard",
+        "text": "The two drivers in the first paragraph differ only in",
+        "options": [
+          "how careful they were while driving",
+          "how tired they felt on that day",
+          "whether they meant to cause harm",
+          "what happened to appear in front of them"
+        ],
+        "correct": 3,
+        "explanation": [
+          "סותר: equally careless.",
+          "סותר: equally tired.",
+          "איש מהם לא התכוון להזיק.",
+          "נכון: ההבדל הוא דבר שלאיש מהם לא הייתה עליו שליטה."
+        ]
+      },
+      {
+        "id": "rc-hard-13-q3",
+        "type": "reading",
+        "level": "hard",
+        "text": "The weather is mentioned in the second paragraph as an example of something",
+        "options": [
+          "that often causes accidents on the road",
+          "that careful drivers should always consider",
+          "about which people seldom agree",
+          "for which it makes no sense to blame a person"
+        ],
+        "correct": 3,
+        "explanation": [
+          "הוא מובא כדוגמה לחוסר שליטה, לא כגורם לתאונות.",
+          "אין כאן עצה לנהגים.",
+          "הסכמה אינה הנושא.",
+          "נכון: אדם אינו שולט במזג האוויר."
+        ]
+      },
+      {
+        "id": "rc-hard-13-q4",
+        "type": "reading",
+        "level": "hard",
+        "text": "According to the third paragraph, the \"disturbing implication\" is that",
+        "options": [
+          "punishment has no effect on people who are careless",
+          "most of us are as guilty as people who have caused harm",
+          "philosophers cannot agree about a single definition of guilt",
+          "the law punishes many people who have done nothing wrong"
+        ],
+        "correct": 1,
+        "explanation": [
+          "יעילות הענישה אינה נדונה.",
+          "נכון: כמעט כולנו היינו פעם \"הנהג הראשון\".",
+          "המסקנה המטרידה נוגעת לנו, לא לפילוסופים.",
+          "הקטע אינו טוען זאת."
+        ]
+      },
+      {
+        "id": "rc-hard-13-q5",
+        "type": "reading",
+        "level": "hard",
+        "text": "In the last paragraph, the author recommends",
+        "options": [
+          "a degree of humility when we judge others",
+          "treating both of the drivers in the same way",
+          "forgiving anyone whose actions were not intended",
+          "ignoring intuitions that cannot be explained"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: להיות איטיים יותר להניח שהאשמים שונים מאיתנו.",
+          "המחבר מקבל שהחוק ימשיך להבחין לפי התוצאה.",
+          "סותר: need not make us excuse the guilty.",
+          "הוא מציע ללמוד מהן, ולא להתעלם."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rc-hard-14",
+    "type": "reading",
+    "level": "hard",
+    "passage": {
+      "title": "When a Language Falls Silent",
+      "paragraphs": [
+        "Of the roughly seven thousand languages spoken today, a large proportion are used only by the old. When the last of these speakers dies, what exactly is lost? The question sounds sentimental, but it permits several quite different answers, and not all of them are equally convincing.",
+        "One answer appeals to knowledge. A language spoken for centuries in one forest or on one coast may have names for hundreds of plants that no botanist has described, together with observations about their uses. Once the words have gone, the knowledge is apt to go with them. This is a strong argument, but strictly speaking it concerns the information and not the language. If everything of the kind were carefully translated and recorded, it would lose its force.",
+        "A second answer holds that each language compels its speakers to see the world in a unique way. In its extreme form the claim is hard to defend; people are not prisoners of their grammar, and what can be said in one language can generally be explained, if awkwardly, in another. There is nevertheless something in it. Certain languages oblige a speaker to indicate how he came by a piece of information, whether he saw it, inferred it or heard it from someone else. We can add such details in English when we choose. They cannot leave them out. To study such a system is to discover which habits of our own speech are necessities and which are merely customs.",
+        "The third answer is the simplest, and it is the one that speakers themselves most often give. The language is theirs. It is the medium in which their grandparents joked, quarreled and prayed. Outsiders may regret its passing as one regrets the closing of a museum, but few people abandon the language of their childhood out of indifference. More often they have been taught to be ashamed of it, or have concluded that their children will not find work with it. A concern for languages that ignores the circumstances of those who speak them is therefore a concern for the wrong thing."
+      ]
+    },
+    "questions": [
+      {
+        "id": "rc-hard-14-q1",
+        "type": "reading",
+        "level": "hard",
+        "text": "Which of the following best describes the organization of the passage?",
+        "options": [
+          "An event is described, and its causes are listed in order of time.",
+          "A theory is presented and then supported by a series of experiments.",
+          "A question is raised, and several possible answers are examined.",
+          "Two languages are compared, and one of them is shown to be richer."
+        ],
+        "correct": 2,
+        "explanation": [
+          "אין תיאור של אירוע אחד לפי סדר הזמנים.",
+          "ניסויים אינם מוזכרים.",
+          "נכון: מה אובד כששפה מתה? המחבר בוחן שלוש תשובות.",
+          "אין השוואה של עושר בין שפות."
+        ]
+      },
+      {
+        "id": "rc-hard-14-q2",
+        "type": "reading",
+        "level": "hard",
+        "text": "What is the author's reservation about the argument from knowledge?",
+        "options": [
+          "It exaggerates the number of plants that have not been described.",
+          "It has been rejected by most of the botanists who examined it.",
+          "It would no longer apply if the information were translated.",
+          "It applies to languages of the forest but not to those of the coast."
+        ],
+        "correct": 2,
+        "explanation": [
+          "המחבר אינו חולק על המספרים.",
+          "הקטע אינו מזכיר דחייה של בוטנאים.",
+          "נכון: If everything were translated and recorded, it would lose its force.",
+          "שניהם מובאים כדוגמאות."
+        ]
+      },
+      {
+        "id": "rc-hard-14-q3",
+        "type": "reading",
+        "level": "hard",
+        "text": "The languages that oblige a speaker to indicate the source of information are mentioned to show that",
+        "options": [
+          "speakers of English are often careless about the truth",
+          "some ideas can never be expressed in another language",
+          "languages with a complicated grammar disappear first",
+          "other languages can teach us about the habits of our own"
+        ],
+        "correct": 3,
+        "explanation": [
+          "המחבר אומר שגם באנגלית אפשר להוסיף זאת.",
+          "סותר: אפשר בדרך כלל להסביר, גם אם במגושם.",
+          "הקטע אינו אומר זאת.",
+          "נכון: לומדים מה הכרחי ומה רק מנהג."
+        ]
+      },
+      {
+        "id": "rc-hard-14-q4",
+        "type": "reading",
+        "level": "hard",
+        "text": "According to the last paragraph, people usually stop using the language of their childhood because of",
+        "options": [
+          "a lack of interest in their past",
+          "social and economic pressure",
+          "the difficulty of learning its grammar",
+          "the influence of museums and scholars"
+        ],
+        "correct": 1,
+        "explanation": [
+          "סותר: few people abandon it out of indifference.",
+          "נכון: מלמדים אותם להתבייש בה, או שאין בה עבודה.",
+          "מדובר בשפת ילדותם, שהם כבר יודעים.",
+          "המוזיאון הוא רק דימוי."
+        ]
+      },
+      {
+        "id": "rc-hard-14-q5",
+        "type": "reading",
+        "level": "hard",
+        "text": "The author would probably agree that efforts to save a language should",
+        "options": [
+          "begin with the needs of the people who speak it",
+          "be directed mainly at recording the names of plants",
+          "be left entirely to museums and other institutions",
+          "concentrate on languages with an unusual grammar"
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: דאגה לשפה שמתעלמת מדובריה היא דאגה לדבר הלא נכון.",
+          "זו רק אחת התשובות, והמחבר מסייג אותה.",
+          "הדימוי למוזיאון מוצג כמבט של זרים.",
+          "הקטע אינו מציע עדיפות כזו."
+        ]
+      }
+    ]
   }
 ]

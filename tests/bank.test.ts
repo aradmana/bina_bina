@@ -9,10 +9,10 @@ const countSets = (type: string, level: string) =>
 describe('question bank', () => {
   it('has the planned number of sets', () => {
     const count = (type: string) => ['easy', 'medium', 'hard'].map((level) => countSets(type, level));
-    expect(count('sentence-completion')).toEqual([5, 7, 5]);
-    expect(count('restatement')).toEqual([5, 6, 5]);
-    expect(count('reading')).toEqual([3, 3, 3]);
-    expect(questions).toHaveLength(161);
+    expect(count('sentence-completion')).toEqual([18, 26, 20]);
+    expect(count('restatement')).toEqual([12, 16, 13]);
+    expect(count('reading')).toEqual([14, 15, 14]);
+    expect(questions).toHaveLength(594);
   });
 
   it('spreads correct answers over all four positions', () => {

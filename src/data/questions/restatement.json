@@ -1022,5 +1022,1605 @@
         ]
       }
     ]
+  },
+  {
+    "id": "rs-easy-6",
+    "type": "restatement",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "rs-easy-6-q1",
+        "type": "restatement",
+        "level": "easy",
+        "text": "There is no more milk in the refrigerator.",
+        "options": [
+          "There is only a little milk in the refrigerator.",
+          "All the milk that was in the refrigerator is gone.",
+          "There is more milk in the refrigerator than before.",
+          "There was never any milk in the refrigerator."
+        ],
+        "correct": 1,
+        "explanation": [
+          "סותר: לא נשאר חלב כלל.",
+          "נכון: no more = לא נשאר.",
+          "מלכודת: no more = לא נשאר, ולא more = יותר.",
+          "no more רומז שהיה חלב קודם."
+        ]
+      },
+      {
+        "id": "rs-easy-6-q2",
+        "type": "restatement",
+        "level": "easy",
+        "text": "I would rather read the book than see the film.",
+        "options": [
+          "I prefer reading the book to seeing the film.",
+          "I prefer seeing the film to reading the book.",
+          "I read the book before I saw the film.",
+          "I want to read the book and also see the film."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: would rather X than Y = מעדיף X על Y.",
+          "הופך את ההעדפה.",
+          "המקור מתאר העדפה, ולא סדר בזמן.",
+          "המקור בוחר באחד מהשניים, ולא בשניהם."
+        ]
+      },
+      {
+        "id": "rs-easy-6-q3",
+        "type": "restatement",
+        "level": "easy",
+        "text": "Sara cannot reach the shelf because she is not tall enough.",
+        "options": [
+          "Sara is tall enough to reach the shelf.",
+          "Sara is too tall to stand under the shelf.",
+          "Sara is too short to reach the shelf.",
+          "Sara cannot see the shelf, as she is too short."
+        ],
+        "correct": 2,
+        "explanation": [
+          "סותר: היא אינה מגיעה למדף.",
+          "הופך: היא נמוכה מדי, לא גבוהה מדי.",
+          "נכון: not tall enough = too short.",
+          "reach = להגיע, ולא see = לראות."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-easy-7",
+    "type": "restatement",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "rs-easy-7-q1",
+        "type": "restatement",
+        "level": "easy",
+        "text": "It is not necessary to pay before the meal.",
+        "options": [
+          "You must not pay before you eat.",
+          "You do not have to pay for the meal.",
+          "You have to pay as soon as you sit down.",
+          "You do not have to pay before you eat."
+        ],
+        "correct": 3,
+        "explanation": [
+          "מלכודת: must not = אסור, ולא \"לא חייבים\".",
+          "אין צורך לשלם מראש, אך עדיין צריך לשלם.",
+          "סותר: אין חובה לשלם לפני הארוחה.",
+          "נכון: not necessary = לא חייבים."
+        ]
+      },
+      {
+        "id": "rs-easy-7-q2",
+        "type": "restatement",
+        "level": "easy",
+        "text": "Nobody in my class is older than Amir.",
+        "options": [
+          "All the students in my class are older than Amir.",
+          "Amir is the youngest student in my class.",
+          "No student in my class is the same age as Amir.",
+          "No student in my class was born before Amir."
+        ],
+        "correct": 3,
+        "explanation": [
+          "הפוך: אף אחד אינו מבוגר ממנו.",
+          "הפוך: הוא בין המבוגרים ביותר.",
+          "המקור אינו שולל תלמיד בן אותו גיל.",
+          "נכון: אם איש אינו מבוגר ממנו, איש לא נולד לפניו."
+        ]
+      },
+      {
+        "id": "rs-easy-7-q3",
+        "type": "restatement",
+        "level": "easy",
+        "text": "The train had already left by the time we got to the station.",
+        "options": [
+          "We reached the station just before the train left.",
+          "We reached the station after the train had gone.",
+          "The train left the station as soon as we got on it.",
+          "The train reached the station after we had gone."
+        ],
+        "correct": 1,
+        "explanation": [
+          "הופך את הסדר.",
+          "נכון: הרכבת יצאה קודם, ואנחנו הגענו אחר כך.",
+          "סותר: לא הספקנו לעלות.",
+          "הופך בין הרכבת לבינינו."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-medium-7",
+    "type": "restatement",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "rs-medium-7-q1",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The cheaper hotel turned out to be the more comfortable of the two.",
+        "options": [
+          "Of the two hotels, the one that cost more proved to be more comfortable.",
+          "The two hotels were equally comfortable, but one of them cost less.",
+          "Of the two hotels, the one that cost less proved to be more comfortable.",
+          "The hotel was cheap because it was less comfortable than the other one."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הופך: דווקא הזול היה הנוח.",
+          "סותר: אחד מהם היה נוח יותר.",
+          "נכון: cheaper = cost less, turned out = proved.",
+          "מוסיף סיבה, וגם הופך את הנוחות."
+        ]
+      },
+      {
+        "id": "rs-medium-7-q2",
+        "type": "restatement",
+        "level": "medium",
+        "text": "Had the driver not braked in time, he would have hit the dog.",
+        "options": [
+          "The driver did not hit the dog, because he braked in time.",
+          "The driver hit the dog, because he did not brake in time.",
+          "The driver braked in time, but he hit the dog nevertheless.",
+          "The driver would have braked if he had noticed the dog."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: תנאי שלא התקיים. בפועל הוא בלם ולא פגע.",
+          "הופך את המציאות: הוא דווקא בלם.",
+          "סותר: הפגיעה נמנעה.",
+          "סותר: הוא בלם."
+        ]
+      },
+      {
+        "id": "rs-medium-7-q3",
+        "type": "restatement",
+        "level": "medium",
+        "text": "Not all of the museum's rooms are open to the public.",
+        "options": [
+          "All of the museum's rooms are closed to the public.",
+          "The museum is not always open to the public.",
+          "Some of the museum's rooms are closed to the public.",
+          "None of the museum's rooms are closed to the public."
+        ],
+        "correct": 2,
+        "explanation": [
+          "מלכודת: not all אינו none.",
+          "המקור עוסק בחדרים, ולא בזמנים.",
+          "נכון: not all = חלקם לא.",
+          "הפוך: יש חדרים סגורים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-medium-8",
+    "type": "restatement",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "rs-medium-8-q1",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The teacher had no choice but to repeat the lesson.",
+        "options": [
+          "The teacher chose not to repeat the lesson.",
+          "The teacher could choose which lesson to repeat.",
+          "The teacher saw no reason to repeat the lesson.",
+          "The teacher was forced to repeat the lesson."
+        ],
+        "correct": 3,
+        "explanation": [
+          "סותר: השיעור חזר, ובלי בחירה.",
+          "סותר: לא הייתה בחירה.",
+          "הפוך: היה הכרח לחזור.",
+          "נכון: no choice but to = נאלץ."
+        ]
+      },
+      {
+        "id": "rs-medium-8-q2",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The bakery sells twice as much bread on Fridays as on any other day.",
+        "options": [
+          "On days other than Friday, the bakery sells half as much bread as it does on Fridays.",
+          "On Fridays, the bakery sells half as much bread as it does on other days.",
+          "On Fridays, the bakery sells as much bread as on all the other days together.",
+          "The bakery sells bread twice on Fridays and only once on other days."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: אם ביום שישי נמכר פי שניים, בכל יום אחר נמכר חצי.",
+          "הופך את היחס.",
+          "פי שניים מיום אחד, ולא מכל הימים יחד.",
+          "twice as much = פי שניים בכמות, ולא מספר הפעמים."
+        ]
+      },
+      {
+        "id": "rs-medium-8-q3",
+        "type": "restatement",
+        "level": "medium",
+        "text": "What surprised the researchers was not that the birds returned but how quickly they did so.",
+        "options": [
+          "The researchers had not expected the birds to return at all.",
+          "The researchers had expected the birds to return, but not so soon.",
+          "The researchers had expected the birds to return sooner than they did.",
+          "The birds returned so quickly that the researchers did not notice them."
+        ],
+        "correct": 1,
+        "explanation": [
+          "סותר: עצם החזרה לא הפתיעה.",
+          "נכון: החזרה לא הפתיעה, אבל המהירות כן.",
+          "הופך: הציפורים הקדימו, לא איחרו.",
+          "המקור אינו אומר שלא הבחינו בהן."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-hard-6",
+    "type": "restatement",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "rs-hard-6-q1",
+        "type": "restatement",
+        "level": "hard",
+        "text": "It was only when the well ran dry that the villagers came to appreciate the water.",
+        "options": [
+          "The well ran dry because the villagers did not appreciate the water.",
+          "The villagers did not value the water until the well had no more of it.",
+          "The villagers valued the water only as long as the well was full.",
+          "The villagers valued the water even after the well had run dry."
+        ],
+        "correct": 1,
+        "explanation": [
+          "הופך קשר של זמן לקשר של סיבה.",
+          "נכון: only when = לא לפני. ההערכה באה עם המחסור.",
+          "הופך: כשהבאר הייתה מלאה, הם לא העריכו.",
+          "even after רומז שהעריכו גם קודם, בניגוד למקור."
+        ]
+      },
+      {
+        "id": "rs-hard-6-q2",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The witness's account, if true, would clear the accused of all blame.",
+        "options": [
+          "Should the witness prove to be telling the truth, the accused would be shown to be innocent.",
+          "Since the witness was telling the truth, the accused was shown to be innocent.",
+          "If the accused is innocent, the witness must have been telling the truth.",
+          "Even if the witness proves to be telling the truth, the accused may still be held to blame."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: should = אם. התנאי נשאר פתוח, והתוצאה היא זיכוי מאשמה.",
+          "הופך תנאי לעובדה.",
+          "היפוך לוגי של התנאי.",
+          "סותר: עדות נכונה מנקה מכל אשמה."
+        ]
+      },
+      {
+        "id": "rs-hard-6-q3",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The critics were less impressed by the novel than the public was.",
+        "options": [
+          "The novel made a stronger impression on the critics than on the public.",
+          "Neither the critics nor the public were impressed by the novel.",
+          "The critics were unimpressed because the novel was popular with the public.",
+          "The novel made a stronger impression on the public than on the critics."
+        ],
+        "correct": 3,
+        "explanation": [
+          "הופך את ההשוואה.",
+          "המקור משווה, ואינו שולל התרשמות.",
+          "מוסיף סיבה שאינה במקור.",
+          "נכון: אותה השוואה מהצד השני."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-hard-7",
+    "type": "restatement",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "rs-hard-7-q1",
+        "type": "restatement",
+        "level": "hard",
+        "text": "So far as anyone knows, the manuscript exists in a single copy.",
+        "options": [
+          "It is certain that no second copy was ever made.",
+          "Everyone knows where the only copy is kept.",
+          "There is no known second copy of the manuscript.",
+          "No one knows whether the manuscript still exists."
+        ],
+        "correct": 2,
+        "explanation": [
+          "מקצין: \"ככל הידוע\" אינו ודאות.",
+          "המקור אינו עוסק במקום השמירה.",
+          "נכון: ככל הידוע יש רק עותק אחד.",
+          "סותר: קיים עותק אחד."
+        ]
+      },
+      {
+        "id": "rs-hard-7-q2",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The engineers could ill afford to ignore the warning.",
+        "options": [
+          "It would have been unwise of the engineers to ignore the warning.",
+          "The engineers ignored the warning because they were short of money.",
+          "The engineers were too ill to pay attention to the warning.",
+          "It did the engineers little harm to ignore the warning."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: could ill afford to = לא יכלו להרשות לעצמם.",
+          "מלכודת: afford אינו עוסק כאן בכסף, ולא נאמר שהתעלמו.",
+          "מלכודת: ill כאן פירושו \"בקושי\", ולא \"חולה\".",
+          "הפוך: ההתעלמות הייתה מסוכנת."
+        ]
+      },
+      {
+        "id": "rs-hard-7-q3",
+        "type": "restatement",
+        "level": "hard",
+        "text": "Far be it from me to criticize the plan, but its cost seems excessive.",
+        "options": [
+          "I see no reason to find fault with the plan, as its cost is reasonable.",
+          "I have often found fault with the plan, mainly because it costs too much.",
+          "Though reluctant to find fault with the plan, I think that it costs too much.",
+          "I am far from convinced that the plan costs as much as people say."
+        ],
+        "correct": 2,
+        "explanation": [
+          "סותר: המחיר נראה מופרז.",
+          "הדובר מסתייג מביקורת, ולא חוזר עליה.",
+          "נכון: far be it from me = איני רוצה, חלילה. ואז באה ביקורת על המחיר.",
+          "מלכודת: far אינו מטיל כאן ספק במחיר."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-easy-8",
+    "type": "restatement",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "rs-easy-8-q1",
+        "type": "restatement",
+        "level": "easy",
+        "text": "My coffee is not as hot as yours.",
+        "options": [
+          "My coffee is hotter than yours.",
+          "Your coffee is hotter than mine.",
+          "Your coffee and mine are equally hot.",
+          "Your coffee is not hot, but mine is."
+        ],
+        "correct": 1,
+        "explanation": [
+          "הופך את ההשוואה.",
+          "נכון: not as hot as = פחות חם מ.",
+          "סותר: יש הבדל ביניהם.",
+          "הופך, וגם שולל ששלך חם."
+        ]
+      },
+      {
+        "id": "rs-easy-8-q2",
+        "type": "restatement",
+        "level": "easy",
+        "text": "We went for a walk in spite of the rain.",
+        "options": [
+          "It was raining, so we did not go for a walk.",
+          "It started to rain when we came back from our walk.",
+          "It was raining, but we went for a walk.",
+          "We went for a walk because we like the rain."
+        ],
+        "correct": 2,
+        "explanation": [
+          "סותר: הם יצאו.",
+          "הגשם ירד בזמן הטיול, לא אחריו.",
+          "נכון: in spite of = למרות.",
+          "מוסיף סיבה, והמקור מציג את הגשם כמכשול."
+        ]
+      },
+      {
+        "id": "rs-easy-8-q3",
+        "type": "restatement",
+        "level": "easy",
+        "text": "Only Lior remembered to bring a towel.",
+        "options": [
+          "Everyone except Lior remembered to bring a towel.",
+          "Lior remembered to bring a towel and nothing else.",
+          "Lior was the only one who needed a towel.",
+          "Everyone except Lior forgot to bring a towel."
+        ],
+        "correct": 3,
+        "explanation": [
+          "הפוך: רק ליאור זכר.",
+          "מלכודת: only מתייחס לליאור, ולא למגבת.",
+          "המקור עוסק בזיכרון, לא בצורך.",
+          "נכון: only Lior = כל השאר שכחו."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-easy-9",
+    "type": "restatement",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "rs-easy-9-q1",
+        "type": "restatement",
+        "level": "easy",
+        "text": "If you do not hurry, you will be late.",
+        "options": [
+          "Hurry, or you will be late.",
+          "If you hurry, you will be late.",
+          "You are late because you did not hurry.",
+          "Do not hurry; you will not be late."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: or = אחרת.",
+          "הופך את התנאי.",
+          "הופך אזהרה לעובדה שקרתה.",
+          "סותר: צריך למהר."
+        ]
+      },
+      {
+        "id": "rs-easy-9-q2",
+        "type": "restatement",
+        "level": "easy",
+        "text": "This shirt costs the same as two hats.",
+        "options": [
+          "For the price of one hat, you can buy two shirts.",
+          "For the price of this shirt, you can buy two hats.",
+          "One hat costs as much as this shirt does.",
+          "If you buy this shirt, you get two hats for free."
+        ],
+        "correct": 1,
+        "explanation": [
+          "הופך את היחס.",
+          "נכון: מחיר החולצה שווה למחיר שני כובעים.",
+          "סותר: צריך שני כובעים כדי להשתוות.",
+          "המקור משווה מחירים, ואינו מתאר מבצע."
+        ]
+      },
+      {
+        "id": "rs-easy-9-q3",
+        "type": "restatement",
+        "level": "easy",
+        "text": "The last person to leave should lock the door.",
+        "options": [
+          "Whoever leaves last should lock the door.",
+          "Everyone who leaves should lock the door.",
+          "The door should be locked before the last person leaves.",
+          "The last person to arrive should lock the door."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: whoever leaves last = מי שיוצא אחרון.",
+          "רק האחרון צריך לנעול.",
+          "האחרון נועל כשהוא יוצא, ולא לפני כן.",
+          "leave = לצאת, ולא arrive = להגיע."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-medium-9",
+    "type": "restatement",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "rs-medium-9-q1",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The village has changed little since my grandmother was a child.",
+        "options": [
+          "The little village has changed greatly since my grandmother was a child.",
+          "The village began to change when my grandmother was still a child.",
+          "The village is much the same today as it was in my grandmother's childhood.",
+          "The village has changed less than my grandmother has since her childhood."
+        ],
+        "correct": 2,
+        "explanation": [
+          "מלכודת: little מתאר את מידת השינוי, לא את גודל הכפר.",
+          "המקור אינו מתאר תחילת שינוי.",
+          "נכון: changed little = כמעט לא השתנה.",
+          "המקור אינו משווה את הכפר לסבתא."
+        ]
+      },
+      {
+        "id": "rs-medium-9-q2",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The more she practiced, the less nervous she felt on stage.",
+        "options": [
+          "She practiced less because she felt nervous on stage.",
+          "However much she practiced, she felt just as nervous on stage.",
+          "The more nervous she felt on stage, the more she practiced.",
+          "Her nervousness on stage decreased as she practiced more."
+        ],
+        "correct": 3,
+        "explanation": [
+          "הופך סיבה ותוצאה.",
+          "סותר: התרגול כן עזר.",
+          "מציג את הלחץ כגורם לתרגול, ולא להפך.",
+          "נכון: יותר תרגול, פחות לחץ."
+        ]
+      },
+      {
+        "id": "rs-medium-9-q3",
+        "type": "restatement",
+        "level": "medium",
+        "text": "Thanks to the quick response of the neighbors, no one was injured in the fire.",
+        "options": [
+          "Although the neighbors responded quickly, the fire caused some injuries.",
+          "Had the neighbors responded quickly, no one would have been injured.",
+          "Those who escaped the fire thanked the neighbors for their quick response.",
+          "Because the neighbors responded quickly, the fire caused no injuries."
+        ],
+        "correct": 3,
+        "explanation": [
+          "סותר: איש לא נפגע.",
+          "רומז שלא הגיבו מהר ושהיו נפגעים.",
+          "מלכודת: thanks to פירושו בזכות, ולא הבעת תודה.",
+          "נכון: thanks to = בזכות."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-medium-10",
+    "type": "restatement",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "rs-medium-10-q1",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The judge postponed her decision until she had heard all of the witnesses.",
+        "options": [
+          "The judge decided before all of the witnesses had been heard.",
+          "The judge decided not to hear all of the witnesses.",
+          "The judge did not decide before hearing every witness.",
+          "All of the witnesses waited to hear the judge's decision."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הופך את הסדר.",
+          "סותר: היא שמעה את כולם.",
+          "נכון: ההחלטה באה אחרי כל העדים.",
+          "המקור אינו אומר שהעדים חיכו."
+        ]
+      },
+      {
+        "id": "rs-medium-10-q2",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The novel is said to be based on the author's own life.",
+        "options": [
+          "It is certain that the novel is based on the author's own life.",
+          "Some say that the author drew on her own life in the novel.",
+          "The author has said that novels should be based on real life.",
+          "The author denies that the novel is based on her own life."
+        ],
+        "correct": 1,
+        "explanation": [
+          "מקצין: המקור מביא שמועה.",
+          "נכון: is said to be = אומרים ש. זו טענה, לא ודאות.",
+          "מלכודת: is said אינו אמירה של הסופרת.",
+          "המקור אינו מזכיר הכחשה."
+        ]
+      },
+      {
+        "id": "rs-medium-10-q3",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The repairs cost less than a third of what we had expected.",
+        "options": [
+          "We had expected the repairs to cost more than three times as much as they did.",
+          "We had expected the repairs to cost about a third less than they did in the end.",
+          "The repairs cost three times as much as we had expected.",
+          "We expected to pay for less than a third of the repairs."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: פחות משליש מהצפוי, כלומר הצפוי גדול יותר מפי שלושה.",
+          "הופך: העלות הייתה נמוכה מהצפוי.",
+          "הפוך: שילמנו פחות.",
+          "משנה: השליש מתייחס למחיר, לא לחלק מהתיקונים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-hard-8",
+    "type": "restatement",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "rs-hard-8-q1",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The proposal is not without merit, but it is hardly the solution we were promised.",
+        "options": [
+          "The proposal has no value, though it is the solution we were promised.",
+          "The proposal has great value, as it is just what we were led to expect.",
+          "The proposal will be hard to carry out, even though it has some value.",
+          "The proposal has some value, yet it falls short of what we were led to expect."
+        ],
+        "correct": 3,
+        "explanation": [
+          "מתעלם מהשלילה הכפולה, וגם הופך את החלק השני.",
+          "סותר: היא אינה מה שהובטח.",
+          "מלכודת: hardly אינו hard = קשה.",
+          "נכון: not without merit = יש בה ערך, hardly = ממש לא."
+        ]
+      },
+      {
+        "id": "rs-hard-8-q2",
+        "type": "restatement",
+        "level": "hard",
+        "text": "Little did the young composer suspect that his rejected opera would outlive him.",
+        "options": [
+          "The young composer suspected that his opera would be accepted only after his death.",
+          "The young composer had no idea that the opera once turned down would survive him.",
+          "The young composer was somewhat suspicious of those who had turned down his opera.",
+          "The young composer knew that few of his operas would be remembered."
+        ],
+        "correct": 1,
+        "explanation": [
+          "הפוך: הוא לא שיער זאת.",
+          "נכון: little did he suspect = לא העלה בדעתו.",
+          "מלכודת: suspect כאן פירושו לשער, ולא לחשוד באנשים.",
+          "המקור עוסק באופרה אחת, ובחוסר ידיעה."
+        ]
+      },
+      {
+        "id": "rs-hard-8-q3",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The two historians agree on the facts but not on what they signify.",
+        "options": [
+          "The historians dispute the facts, but not what they would mean if true.",
+          "The historians agree that the facts are of little significance.",
+          "The historians dispute the meaning of the facts, not the facts themselves.",
+          "The historians agree neither on the facts nor on their meaning."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הופך בין העובדות למשמעותן.",
+          "סותר: אין הסכמה על המשמעות.",
+          "נכון: מוסכם מה קרה, לא מוסכם מה משמעותו.",
+          "סותר: על העובדות יש הסכמה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-hard-9",
+    "type": "restatement",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "rs-hard-9-q1",
+        "type": "restatement",
+        "level": "hard",
+        "text": "But for the translator's notes, the poem would be incomprehensible to modern readers.",
+        "options": [
+          "It is the translator's notes that enable modern readers to understand the poem.",
+          "Modern readers understand the poem but not the translator's notes.",
+          "The translator's notes make the poem harder for modern readers to understand.",
+          "Even with the translator's notes, modern readers cannot understand the poem."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: but for = אלמלא. ההערות הן שמאפשרות את ההבנה.",
+          "מלכודת: but for אינו \"אבל\".",
+          "הפוך: ההערות עוזרות.",
+          "סותר: בזכות ההערות הם מבינים."
+        ]
+      },
+      {
+        "id": "rs-hard-9-q2",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The explorer's diary raises as many questions as it answers.",
+        "options": [
+          "The diary answers every one of the questions that it raises.",
+          "The diary raises questions that no one has been able to answer.",
+          "The diary answers many more questions than it raises.",
+          "Although the diary settles some matters, it opens just as many others."
+        ],
+        "correct": 3,
+        "explanation": [
+          "מלכודת: השוויון הוא בכמות, לא שאלו אותן שאלות.",
+          "מתעלם מכך שהיומן גם משיב על שאלות.",
+          "סותר את השוויון.",
+          "נכון: מספר השאלות שנפתחות שווה למספר שנפתרות."
+        ]
+      },
+      {
+        "id": "rs-hard-9-q3",
+        "type": "restatement",
+        "level": "hard",
+        "text": "One can hardly blame the farmers for objecting to a tax that only they must pay.",
+        "options": [
+          "It is wrong of the farmers to oppose a tax that everyone must pay.",
+          "The farmers are not to blame for the tax that they alone must pay.",
+          "It is understandable that the farmers oppose a tax imposed on no one else.",
+          "The farmers find it hard to pay a tax to which no one else objects."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הפוך, וגם משנה מי משלם.",
+          "ההאשמה במקור היא על ההתנגדות, לא על המס.",
+          "נכון: can hardly blame = קשה להאשים, כלומר מובן.",
+          "מלכודת: hardly אינו hard, והמקור אינו עוסק בקושי לשלם."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-easy-10",
+    "type": "restatement",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "rs-easy-10-q1",
+        "type": "restatement",
+        "level": "easy",
+        "text": "The shop opens an hour later on Sundays.",
+        "options": [
+          "On Sundays, the shop opens an hour earlier than on other days.",
+          "On Sundays, the shop is open for only one hour in the morning.",
+          "On other days, the shop opens an hour earlier than on Sundays.",
+          "On Sundays, the shop closes an hour later than on other days."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הופך את ההפרש.",
+          "שעה היא ההפרש, לא משך הפתיחה.",
+          "נכון: אותו הפרש מנקודת המבט של שאר הימים.",
+          "המקור עוסק בפתיחה, לא בסגירה."
+        ]
+      },
+      {
+        "id": "rs-easy-10-q2",
+        "type": "restatement",
+        "level": "easy",
+        "text": "No other river in the country is as long as this one.",
+        "options": [
+          "This is the longest river in the country.",
+          "This is one of the shortest rivers in the country.",
+          "This is the only river that the country has.",
+          "Another river in the country is as long as this one."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: אין נהר ארוך כמוהו.",
+          "הפוך.",
+          "מלכודת: יש נהרות אחרים, אך הם קצרים יותר.",
+          "סותר את no other."
+        ]
+      },
+      {
+        "id": "rs-easy-10-q3",
+        "type": "restatement",
+        "level": "easy",
+        "text": "Ben forgot to lock his bicycle, and it was stolen.",
+        "options": [
+          "Someone took the bicycle although Ben had locked it.",
+          "Someone took the bicycle that Ben had left unlocked.",
+          "Someone stole the lock that was on Ben's bicycle.",
+          "Ben could not find the place where he had left his bicycle."
+        ],
+        "correct": 1,
+        "explanation": [
+          "סותר: בן שכח לנעול.",
+          "נכון: האופניים לא ננעלו ונגנבו.",
+          "נגנבו האופניים, ולא המנעול.",
+          "הוא שכח לנעול, ולא שכח את המקום."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-medium-11",
+    "type": "restatement",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "rs-medium-11-q1",
+        "type": "restatement",
+        "level": "medium",
+        "text": "Nothing the doctor said could persuade him to give up smoking.",
+        "options": [
+          "The doctor said nothing to him about the need to give up smoking.",
+          "He gave up smoking although the doctor had not told him to do so.",
+          "The doctor could not decide whether he should give up smoking.",
+          "He went on smoking in spite of everything the doctor told him."
+        ],
+        "correct": 3,
+        "explanation": [
+          "מלכודת: nothing the doctor said אינו \"לא אמר דבר\".",
+          "סותר: הוא לא הפסיק.",
+          "המקור אינו מתאר התלבטות של הרופא.",
+          "נכון: הרופא ניסה, אך הוא לא השתכנע."
+        ]
+      },
+      {
+        "id": "rs-medium-11-q2",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The director agreed to the change on condition that it would not raise costs.",
+        "options": [
+          "The director accepted the change because it was going to reduce expenses greatly.",
+          "The director was willing to accept the change even if it increased expenses.",
+          "The director was willing to accept the change only if it did not increase expenses.",
+          "The director rejected the change because it would have increased expenses."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הופך תנאי לסיבה, ומוסיף הפחתה.",
+          "even if סותר את התנאי.",
+          "נכון: on condition that = רק אם.",
+          "סותר: הייתה הסכמה."
+        ]
+      },
+      {
+        "id": "rs-medium-11-q3",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The two languages have more in common than is generally supposed.",
+        "options": [
+          "Most people overestimate the similarity between the two languages.",
+          "Most people underestimate the similarity between the two languages.",
+          "Most people suppose that the two languages are almost the same.",
+          "The two languages are more similar now than they used to be."
+        ],
+        "correct": 1,
+        "explanation": [
+          "הפוך.",
+          "נכון: הדמיון גדול ממה שחושבים.",
+          "הפוך: חושבים שהדמיון קטן.",
+          "ההשוואה היא לדעה הרווחת, לא לעבר."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-medium-12",
+    "type": "restatement",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "rs-medium-12-q1",
+        "type": "restatement",
+        "level": "medium",
+        "text": "She was so absorbed in her book that she did not hear the telephone ring.",
+        "options": [
+          "Her concentration on the book kept her from hearing the telephone.",
+          "She heard the telephone but was too absorbed in her book to answer it.",
+          "The telephone rang so loudly that she could not concentrate on her book.",
+          "She read her book while she was waiting for the telephone to ring."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: השקיעה בספר היא הסיבה שלא שמעה.",
+          "סותר: היא לא שמעה.",
+          "הופך סיבה ותוצאה.",
+          "המקור אינו אומר שהמתינה."
+        ]
+      },
+      {
+        "id": "rs-medium-12-q2",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The factory can hardly meet the demand for its new product.",
+        "options": [
+          "The factory finds that there is hardly any demand for its new product.",
+          "The factory has no difficulty in making as much of its new product as customers want.",
+          "The factory demands that its workers make the new product more quickly.",
+          "The factory is barely able to make as much of its new product as customers want."
+        ],
+        "correct": 3,
+        "explanation": [
+          "מלכודת: hardly מתאר את היכולת, לא את הביקוש.",
+          "הפוך: יש קושי.",
+          "מלכודת: demand כאן הוא ביקוש, לא דרישה מעובדים.",
+          "נכון: hardly = בקושי."
+        ]
+      },
+      {
+        "id": "rs-medium-12-q3",
+        "type": "restatement",
+        "level": "medium",
+        "text": "It was the captain, not the storm, that the passengers blamed for the delay.",
+        "options": [
+          "The passengers held the captain, rather than the storm, responsible for the delay.",
+          "The passengers held the storm, rather than the captain, responsible for the delay.",
+          "The passengers held both the captain and the storm responsible for the delay.",
+          "The captain blamed the passengers, and not the storm, for the delay."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: blamed = held responsible.",
+          "הופך בין השניים.",
+          "סותר: את הסערה לא האשימו.",
+          "הופך מי מאשים את מי."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-hard-10",
+    "type": "restatement",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "rs-hard-10-q1",
+        "type": "restatement",
+        "level": "hard",
+        "text": "That the bridge survived the earthquake is due less to its design than to sheer good fortune.",
+        "options": [
+          "The way it was built, more than luck, explains why the bridge withstood the earthquake.",
+          "Luck and good design were equally important in saving the bridge from the earthquake.",
+          "Had it been better designed, the bridge would have been able to withstand the earthquake.",
+          "Luck, more than the way it was built, explains why the bridge withstood the earthquake."
+        ],
+        "correct": 3,
+        "explanation": [
+          "הופך את ההשוואה.",
+          "סותר: המזל היה חשוב יותר.",
+          "סותר: הגשר שרד.",
+          "נכון: less to X than to Y = בעיקר Y."
+        ]
+      },
+      {
+        "id": "rs-hard-10-q2",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The company would sooner close the factory than raise wages.",
+        "options": [
+          "The company intends to close the factory soon after it has raised the workers' wages.",
+          "Given the choice, the company would shut the factory rather than pay its workers more.",
+          "The company would raise the wages of its workers if that kept the factory from closing.",
+          "The company had to close the factory because the wages of its workers were too high."
+        ],
+        "correct": 1,
+        "explanation": [
+          "מלכודת: sooner מציין העדפה, לא זמן.",
+          "נכון: would sooner X than Y = מעדיפה X על Y.",
+          "הפוך: היא מעדיפה סגירה.",
+          "המקור מתאר העדפה, לא אירוע שקרה."
+        ]
+      },
+      {
+        "id": "rs-hard-10-q3",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The evidence, such as it is, points to a natural cause.",
+        "options": [
+          "The evidence is so strong that the cause can only have been a natural one.",
+          "There is not the slightest evidence that the cause was a natural one.",
+          "What little evidence there is suggests that the cause was a natural one.",
+          "It is only natural that evidence of the cause should be hard to find."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הפוך: הביטוי רומז שהראיות חלשות.",
+          "סותר: יש ראיות, גם אם מעטות.",
+          "נכון: such as it is = מעט או חלש ככל שיהיה.",
+          "מלכודת: natural מתאר את הגורם, לא את הקושי."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-easy-11",
+    "type": "restatement",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "rs-easy-11-q1",
+        "type": "restatement",
+        "level": "easy",
+        "text": "Both of my sisters are taller than I am.",
+        "options": [
+          "I am taller than each of my two sisters.",
+          "I am shorter than each of my two sisters.",
+          "Only one of my two sisters is taller than I am.",
+          "My two sisters and I are all equally tall."
+        ],
+        "correct": 1,
+        "explanation": [
+          "הפוך.",
+          "נכון: אם שתיהן גבוהות ממני, אני נמוך מכל אחת מהן.",
+          "both = שתיהן, ולא אחת.",
+          "סותר: יש הבדל בגובה."
+        ]
+      },
+      {
+        "id": "rs-easy-11-q2",
+        "type": "restatement",
+        "level": "easy",
+        "text": "The film was shorter than I had expected.",
+        "options": [
+          "I had thought that the film would be shorter.",
+          "I had expected to see a different film.",
+          "I had thought that the film would be longer.",
+          "I left the film before it had ended."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הפוך.",
+          "הציפייה הייתה לגבי האורך, לא לגבי הסרט.",
+          "נכון: ציפיתי לסרט ארוך יותר.",
+          "המקור אינו אומר שיצאתי."
+        ]
+      },
+      {
+        "id": "rs-easy-11-q3",
+        "type": "restatement",
+        "level": "easy",
+        "text": "Yossi has not visited his uncle for three years.",
+        "options": [
+          "The first time Yossi visited his uncle was three years ago.",
+          "Yossi stayed at the home of his uncle for three years.",
+          "Yossi will visit his uncle again in three years.",
+          "The last time Yossi visited his uncle was three years ago."
+        ],
+        "correct": 3,
+        "explanation": [
+          "last ולא first: היו ביקורים קודם.",
+          "שלוש השנים הן זמן בלי ביקור.",
+          "המקור עוסק בעבר, לא בעתיד.",
+          "נכון: מאז הביקור האחרון עברו שלוש שנים."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-medium-13",
+    "type": "restatement",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "rs-medium-13-q1",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The museum owes its fame to a single painting.",
+        "options": [
+          "It is one painting that has made the museum famous.",
+          "The museum still owes money for its most famous painting.",
+          "The museum has only one painting, and it is not famous.",
+          "It is the museum that has made one of its paintings famous."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: owes to = חב ל, בזכות.",
+          "מלכודת: owe כאן אינו חוב כספי.",
+          "לא נאמר שיש רק ציור אחד.",
+          "הופך סיבה ותוצאה."
+        ]
+      },
+      {
+        "id": "rs-medium-13-q2",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The witness refused to say whether she had recognized the man.",
+        "options": [
+          "The witness stated that the man had not looked familiar to her.",
+          "The witness was not certain if the man had looked familiar to her.",
+          "The witness would not state if the man had looked familiar to her or not.",
+          "The witness admitted that she had refused to look at the man."
+        ],
+        "correct": 2,
+        "explanation": [
+          "היא לא אמרה דבר לכאן או לכאן.",
+          "הבעיה היא סירוב, לא חוסר ודאות.",
+          "נכון: היא סירבה לענות, ואיננו יודעים אם זיהתה.",
+          "הסירוב היה לומר, לא להסתכל."
+        ]
+      },
+      {
+        "id": "rs-medium-13-q3",
+        "type": "restatement",
+        "level": "medium",
+        "text": "By the end of the century, the small fishing villages had all but disappeared.",
+        "options": [
+          "By the end of the century, every small fishing village except one had disappeared.",
+          "By the end of the century, not one small fishing village had disappeared.",
+          "By the end of the century, everything but the small fishing villages had disappeared.",
+          "By the end of the century, hardly any small fishing villages were left."
+        ],
+        "correct": 3,
+        "explanation": [
+          "מלכודת: all but אינו \"כולם חוץ מאחד\".",
+          "הפוך.",
+          "מלכודת: הכפרים הם שנעלמו, ולא כל השאר.",
+          "נכון: all but = כמעט לגמרי."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-medium-14",
+    "type": "restatement",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "rs-medium-14-q1",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The guide advised us against crossing the river after dark.",
+        "options": [
+          "The guide recommended that we not cross the river after dark.",
+          "The guide recommended that we wait until dark to cross the river.",
+          "The guide crossed the river after dark, against our advice.",
+          "The guide told us that crossing the river after dark was against the law."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: advise against = להמליץ לא לעשות.",
+          "הפוך.",
+          "הופך מי יעץ למי.",
+          "מלכודת: against כאן אינו \"נגד החוק\"."
+        ]
+      },
+      {
+        "id": "rs-medium-14-q2",
+        "type": "restatement",
+        "level": "medium",
+        "text": "She speaks five languages, none of which she learned at school.",
+        "options": [
+          "She learned five languages at school, none of which she can speak.",
+          "Not one of the five languages that she speaks was learned at school.",
+          "She speaks five languages, only one of which she learned at school.",
+          "She cannot speak any of the five languages taught at her school."
+        ],
+        "correct": 1,
+        "explanation": [
+          "הופך: היא מדברת אותן, ולא למדה בבית הספר.",
+          "נכון: none of which = אף אחת מהן.",
+          "none = אף אחת, ולא אחת.",
+          "לא נאמר אילו שפות לימדו בבית הספר."
+        ]
+      },
+      {
+        "id": "rs-medium-14-q3",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The proposal was approved by a narrow majority.",
+        "options": [
+          "Only slightly more people voted for the proposal than against it.",
+          "Far more people voted for the proposal than against it.",
+          "Slightly fewer people voted for the proposal than against it.",
+          "Most of those who voted thought that the proposal was too narrow."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: narrow majority = רוב דחוק.",
+          "סותר: הרוב היה קטן.",
+          "סותר: ההצעה אושרה.",
+          "מלכודת: narrow מתאר את הרוב, לא את ההצעה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-hard-11",
+    "type": "restatement",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "rs-hard-11-q1",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The more charitable view is that the minister was misinformed.",
+        "options": [
+          "The usual interpretation is that the minister gave incorrect information to the public.",
+          "The minister was given incorrect information about the work of several charities.",
+          "The kinder interpretation is that the minister had been given incorrect information.",
+          "The minister was kind enough to correct those who had been given false information."
+        ],
+        "correct": 2,
+        "explanation": [
+          "משנה: השר קיבל מידע שגוי, ולא מסר אותו.",
+          "מלכודת: charitable אינו עוסק כאן בארגוני צדקה.",
+          "נכון: charitable = מקל, מיטיב. יש גם פירוש פחות נדיב.",
+          "הנדיבות היא של הפירוש, לא של השר."
+        ]
+      },
+      {
+        "id": "rs-hard-11-q2",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The treaty will remain in force unless both governments decide otherwise.",
+        "options": [
+          "Either of the two governments can bring the treaty to an end by itself.",
+          "Only a joint decision of the two governments can bring the treaty to an end.",
+          "The treaty will come to an end unless both governments decide to renew it.",
+          "Both governments have already decided that the treaty should not come to an end."
+        ],
+        "correct": 1,
+        "explanation": [
+          "סותר את both.",
+          "נכון: נדרשת החלטה של שתיהן.",
+          "הפוך: ברירת המחדל היא שההסכם נמשך.",
+          "הופך אפשרות עתידית לעובדה."
+        ]
+      },
+      {
+        "id": "rs-hard-11-q3",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The discovery that it was the work of a pupil, not of the master, has done nothing to diminish the painting's appeal.",
+        "options": [
+          "The painting is less attractive to people than before, since it is now known to be by a pupil.",
+          "The painting is so attractive that people refuse to believe that it was made by a pupil.",
+          "The painting became attractive to people only when it was found to be by a pupil.",
+          "The painting is as attractive to people as before, even though it is now known to be by a pupil."
+        ],
+        "correct": 3,
+        "explanation": [
+          "הפוך: המשיכה לא פחתה.",
+          "המקור אינו מתאר סירוב להאמין.",
+          "סותר: היא משכה גם קודם.",
+          "נכון: done nothing to diminish = לא פגע כלל."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-hard-12",
+    "type": "restatement",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "rs-hard-12-q1",
+        "type": "restatement",
+        "level": "hard",
+        "text": "Not once in his long career did the judge have a verdict overturned.",
+        "options": [
+          "In his long career, only one of the judge's verdicts was not allowed to stand.",
+          "Throughout his long career, the judge never overturned the verdict of another judge.",
+          "Throughout his long career, every one of the judge's verdicts was allowed to stand.",
+          "The judge had a long career because he always refused to change his verdicts."
+        ],
+        "correct": 2,
+        "explanation": [
+          "מלכודת: not once = אף לא פעם אחת.",
+          "פסקי הדין שלו לא בוטלו. לא נאמר מה הוא ביטל.",
+          "נכון: אף פסק דין לא בוטל.",
+          "מוסיף סיבה וסירוב שאינם במקור."
+        ]
+      },
+      {
+        "id": "rs-hard-12-q2",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The book is best read as satire; taken literally, it makes little sense.",
+        "options": [
+          "The book is easier to understand if one does not take its words at face value.",
+          "The book is easier to understand if one takes everything in it at face value.",
+          "The book makes so little sense that it cannot have been intended as satire.",
+          "The book is among the best satires, although few readers can make sense of it."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: כסאטירה הוא מובן, ובקריאה מילולית לא.",
+          "הפוך.",
+          "סותר: הוא אמור להיקרא כסאטירה.",
+          "מלכודת: best read as אינו \"מהטובים ביותר\"."
+        ]
+      },
+      {
+        "id": "rs-hard-12-q3",
+        "type": "restatement",
+        "level": "hard",
+        "text": "Such was the demand for tickets that a second performance had to be arranged.",
+        "options": [
+          "There was little demand for tickets until a second performance was arranged.",
+          "A second performance was arranged, but there was not enough demand for tickets.",
+          "Those who had bought tickets demanded that a second performance be arranged.",
+          "A second performance was necessary because so many people wanted tickets."
+        ],
+        "correct": 3,
+        "explanation": [
+          "הופך את הסדר ואת הכמות.",
+          "סותר: הביקוש היה גבוה.",
+          "מלכודת: demand כאן הוא ביקוש, לא דרישה.",
+          "נכון: such was... that = הביקוש היה כה רב, עד ש."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-easy-12",
+    "type": "restatement",
+    "level": "easy",
+    "questions": [
+      {
+        "id": "rs-easy-12-q1",
+        "type": "restatement",
+        "level": "easy",
+        "text": "Dinner will be ready in ten minutes.",
+        "options": [
+          "We will need ten minutes to eat our dinner.",
+          "Dinner was ready ten minutes ago.",
+          "In ten minutes, we will be able to eat dinner.",
+          "We must finish dinner in less than ten minutes."
+        ],
+        "correct": 2,
+        "explanation": [
+          "עשר הדקות הן עד שהאוכל מוכן, לא משך האכילה.",
+          "המקור עוסק בעתיד, לא בעבר.",
+          "נכון: בעוד עשר דקות האוכל יהיה מוכן.",
+          "המקור אינו קובע מתי לסיים."
+        ]
+      },
+      {
+        "id": "rs-easy-12-q2",
+        "type": "restatement",
+        "level": "easy",
+        "text": "I was about to leave the house when Rina called.",
+        "options": [
+          "Rina called a short time after I had left the house.",
+          "Rina called just as I was going to leave the house.",
+          "I left the house because Rina had called me.",
+          "I called Rina when I was about to leave the house."
+        ],
+        "correct": 1,
+        "explanation": [
+          "הדובר עוד לא יצא.",
+          "נכון: was about to = עמדתי לעשות.",
+          "המקור מתאר עיתוי, לא סיבה.",
+          "הופך מי התקשר."
+        ]
+      },
+      {
+        "id": "rs-easy-12-q3",
+        "type": "restatement",
+        "level": "easy",
+        "text": "The children had eaten all of the cake before the guests arrived.",
+        "options": [
+          "When the guests arrived, the children began to eat the cake.",
+          "The guests ate the cake before the children arrived.",
+          "The children waited for the guests before eating the cake.",
+          "When the guests arrived, there was no cake left."
+        ],
+        "correct": 3,
+        "explanation": [
+          "הופך את הסדר.",
+          "הופך בין הילדים לאורחים.",
+          "סותר: הם לא חיכו.",
+          "נכון: הילדים כבר אכלו את הכול."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-medium-15",
+    "type": "restatement",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "rs-medium-15-q1",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The theater is within walking distance of the station.",
+        "options": [
+          "It is easy to get from the station to the theater on foot.",
+          "The only way to get from the station to the theater is on foot.",
+          "The theater is too far from the station for people to walk there.",
+          "It is necessary to walk through the station to get to the theater."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: within walking distance = קרוב מספיק להליכה.",
+          "מקצין: אפשר ללכת, אך אין חובה.",
+          "הפוך.",
+          "מלכודת: המקור עוסק במרחק, לא במסלול."
+        ]
+      },
+      {
+        "id": "rs-medium-15-q2",
+        "type": "restatement",
+        "level": "medium",
+        "text": "He claims to have met the president, but I have my doubts.",
+        "options": [
+          "He is not certain that it was the president he met.",
+          "I am certain that he has never met the president.",
+          "I am not convinced that he has really met the president.",
+          "I doubt that he claims to have met the president."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הספק הוא של הדובר, לא שלו.",
+          "מקצין: ספק אינו ודאות.",
+          "נכון: הדובר מפקפק בטענה.",
+          "הטענה עצמה נאמרה. הספק הוא אם היא נכונה."
+        ]
+      },
+      {
+        "id": "rs-medium-15-q3",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The students were made to rewrite their essays.",
+        "options": [
+          "The students had to write their essays again.",
+          "The students were allowed to write their essays again.",
+          "The students decided to write their essays again.",
+          "The students had their essays rewritten by others."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: were made to = הכריחו אותם.",
+          "חובה, ולא רשות.",
+          "מלכודת: were made to אינו made up their minds.",
+          "הם כתבו מחדש בעצמם."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-medium-16",
+    "type": "restatement",
+    "level": "medium",
+    "questions": [
+      {
+        "id": "rs-medium-16-q1",
+        "type": "restatement",
+        "level": "medium",
+        "text": "The region exports more fruit than it consumes.",
+        "options": [
+          "The region sells abroad all of the fruit that it grows.",
+          "The region buys more fruit from abroad than it sells.",
+          "The region eats more fruit than any other region does.",
+          "The region eats less fruit than it sells abroad."
+        ],
+        "correct": 3,
+        "explanation": [
+          "מקצין: חלק מהפרי נאכל באזור.",
+          "מלכודת: המקור אינו עוסק בייבוא.",
+          "המקור אינו משווה לאזורים אחרים.",
+          "נכון: אותה השוואה מהצד השני."
+        ]
+      },
+      {
+        "id": "rs-medium-16-q2",
+        "type": "restatement",
+        "level": "medium",
+        "text": "As a rule, the gallery does not allow photography, but it made an exception for us.",
+        "options": [
+          "We took photographs in the gallery, although we had been told that this was forbidden.",
+          "We were permitted to take photographs in the gallery, although this is usually forbidden.",
+          "We were not permitted to take photographs in the gallery, although this is usually allowed.",
+          "The gallery changed its rule, and since then everyone has been able to take photographs."
+        ],
+        "correct": 1,
+        "explanation": [
+          "סותר: הייתה לנו רשות.",
+          "נכון: as a rule = בדרך כלל. קיבלנו היתר מיוחד.",
+          "הפוך משני הצדדים.",
+          "היוצא מן הכלל היה רק עבורנו."
+        ]
+      },
+      {
+        "id": "rs-medium-16-q3",
+        "type": "restatement",
+        "level": "medium",
+        "text": "Her success is all the more remarkable given that she had no formal training.",
+        "options": [
+          "Her success would have been even more impressive if she had been formally trained.",
+          "She owes her remarkable success to the formal training that she was given.",
+          "The fact that she was never formally trained makes her success even more impressive.",
+          "She was remarkably successful until she began her formal training."
+        ],
+        "correct": 2,
+        "explanation": [
+          "הפוך: דווקא היעדר ההכשרה מגביר את ההתפעלות.",
+          "מלכודת: given that אינו \"שניתן לה\".",
+          "נכון: given that = בהתחשב בכך ש.",
+          "סותר: לא הייתה הכשרה."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rs-hard-13",
+    "type": "restatement",
+    "level": "hard",
+    "questions": [
+      {
+        "id": "rs-hard-13-q1",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The minister's silence on the matter speaks volumes.",
+        "options": [
+          "The minister has written a great deal about the matter but refuses to discuss it.",
+          "That the minister says nothing about the matter is in itself revealing.",
+          "The silence of the minister tells us nothing about his view of the matter.",
+          "The minister says so much about the matter that no one listens to him."
+        ],
+        "correct": 1,
+        "explanation": [
+          "מלכודת: volumes אינו כאן כרכים של ספרים.",
+          "נכון: speaks volumes = אומר הרבה. השתיקה עצמה מלמדת.",
+          "הפוך.",
+          "סותר: הוא שותק."
+        ]
+      },
+      {
+        "id": "rs-hard-13-q2",
+        "type": "restatement",
+        "level": "hard",
+        "text": "It remains to be seen whether the reform will bear fruit.",
+        "options": [
+          "The reform has succeeded, though few people have seen it.",
+          "The reform will remain in force even if it does not succeed.",
+          "Those who grow fruit have not yet benefited from the reform.",
+          "It is too early to say if the reform will succeed."
+        ],
+        "correct": 3,
+        "explanation": [
+          "סותר: התוצאה עוד אינה ידועה.",
+          "מלכודת: remains אינו מתייחס לתוקף הרפורמה.",
+          "מלכודת: bear fruit הוא ביטוי, ולא עוסק בחקלאות.",
+          "נכון: remains to be seen = עוד לא ידוע. bear fruit = לשאת פרי, להצליח."
+        ]
+      },
+      {
+        "id": "rs-hard-13-q3",
+        "type": "restatement",
+        "level": "hard",
+        "text": "The author is at pains to distance himself from his narrator.",
+        "options": [
+          "The author makes every effort to show that he and his narrator are not alike.",
+          "The author finds it painful that his readers have so little sympathy for his narrator.",
+          "The author has difficulty in separating his own opinions from those of his narrator.",
+          "The author makes no attempt to hide how much he and his narrator have in common."
+        ],
+        "correct": 0,
+        "explanation": [
+          "נכון: at pains to = טורח מאוד ל.",
+          "מלכודת: at pains אינו כאב.",
+          "הוא מתאמץ להראות את ההפרדה, ולא מתקשה בה.",
+          "הפוך."
+        ]
+      }
+    ]
   }
 ]
