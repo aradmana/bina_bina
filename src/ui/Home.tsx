@@ -12,6 +12,7 @@ import type { Exam } from './useExam';
 import { navigate } from './useRoute';
 
 const QUESTIONS = EXAM_SECTIONS.reduce((sum, s) => sum + s.questionCount, 0);
+const BANK_SIZE = BANK.reduce((sum, set) => sum + set.questions.length, 0);
 const MINUTES = EXAM_SECTIONS.reduce((sum, s) => sum + s.minutes, 0);
 
 const CONTACT_PAGE = 'https://github.com/aradmana/bina_bina/issues/new';
@@ -25,18 +26,21 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
     <div className="home">
       <header className="band">
         <div className="band-inner">
-          <div className="band-tools">
-            <ExamInfoButton />
-            <SettingsButton {...settingsProps} />
+          <div className="topbar">
+            <span className="brand">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <rect width="32" height="32" rx="8" />
+                <path d="M7 22h6v-6h6v-6h6" />
+              </svg>
+              <span dir="ltr">Bina & Tzuri</span>
+            </span>
+            <div className="band-tools">
+              <ExamInfoButton />
+              <SettingsButton {...settingsProps} />
+            </div>
           </div>
-          <h1>
-            <span className="app-name" dir="ltr">Bina & Tzuri</span>
-            <span className="purpose">הכנה למבחן אמירנט באנגלית</span>
-          </h1>
-          <p>סימולציות ותרגול עם הסברים בעברית. בחינם ובלי הרשמה.</p>
-          <svg className="steps" viewBox="5 8 22 16" aria-hidden="true">
-            <path d="M7 22h6v-6h6v-6h6" />
-          </svg>
+          <h1>סימולציות ותרגול למבחן אמירנט</h1>
+          <p>{BANK_SIZE} שאלות באנגלית, עם הסבר בעברית לכל תשובה. בחינם ובלי הרשמה.</p>
         </div>
       </header>
 
@@ -125,8 +129,8 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
           <h2>חשוב לדעת</h2>
           <ul>
             <li>
-              <strong>פרויקט אישי.</strong> האתר נבנה לצורכי לימוד ותרגול. הוא חינמי, בלי פרסומות וללא
-              מטרות רווח.
+              <strong>פרויקט אישי.</strong> האתר נבנה לצורכי לימוד ותרגול אישיים. הוא חינמי, בלי פרסומות
+              וללא מטרות רווח.
             </li>
             <li>
               <strong>הציון.</strong> הציון בסימולציה הוא הערכה בלבד, ואינו מנבא את הציון במבחן.

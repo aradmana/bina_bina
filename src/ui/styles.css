@@ -91,15 +91,16 @@ button:disabled { cursor: default; opacity: 0.45; }
   padding: calc(0.75rem + var(--safe-top)) calc(1rem + var(--safe-right)) 5.5rem calc(1rem + var(--safe-left));
 }
 .band-inner { max-width: 860px; margin: 0 auto; }
-.band-inner { position: relative; }
-.band-tools { display: flex; justify-content: flex-end; gap: 0.5rem; }
+/* The logo and buttons do not grow with larger text, so they fit in one row at 360px */
+.topbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; font-size: min(1rem, 16px); }
+.brand { display: flex; align-items: center; gap: 0.4em; font-size: 1.1em; font-weight: 700; white-space: nowrap; }
+.brand svg { width: 2em; height: 2em; fill: var(--surface); }
+.brand path { fill: none; stroke: var(--on-band); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.band-tools { display: flex; gap: 6px; }
+.band-tools .button { padding-inline: 10px; }
 .band-tools > button { background: transparent; border-color: color-mix(in srgb, var(--on-band) 30%, transparent); }
-.band h1 { margin: 0.25rem 0 0.6rem; }
-.band h1 span { display: block; }
-.app-name { width: fit-content; font-size: clamp(2.2rem, 13vw, min(4.25rem, 72px)); font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; }
-.purpose { margin-top: 0.4rem; font-size: clamp(1.3rem, 5.5vw, 1.9rem); font-weight: 600; }
+.band h1 { margin: 1.5rem 0 0.6rem; font-size: clamp(1.9rem, 9vw, 3.4rem); font-weight: 700; line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance; }
 .band p { margin: 0; text-wrap: balance; }
-.steps { display: none; fill: none; stroke: color-mix(in srgb, var(--on-band) 10%, transparent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .home-body {
   position: relative;
   max-width: calc(860px + 2rem);
@@ -272,11 +273,10 @@ dialog .notice a { color: inherit; font-weight: 600; }
 .push { margin-left: auto; }
 
 @media (min-width: 800px) {
-  .band { padding-top: 2.25rem; padding-bottom: 7.5rem; }
+  .band { padding-top: 1.25rem; padding-bottom: 7.5rem; }
+  .band h1 { margin-top: 2.25rem; }
+  .band p { font-size: 1.15rem; }
   .home-body { margin-top: -5.5rem; }
-  .band-tools { position: absolute; top: 0; left: 0; }
-  .steps { display: block; position: absolute; left: 13.5rem; bottom: 0; width: 10rem; }
-  :root[data-text-size='2'] .steps { display: none; }
   .modes { gap: 1.25rem; }
   .mode { padding: 1.6rem; }
   .mode h2 { font-size: 1.6rem; }
