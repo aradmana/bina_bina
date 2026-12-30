@@ -1,15 +1,17 @@
 /* Phone first; the single breakpoint (800px) adds the desktop layout. */
 :root {
   color-scheme: light;
-  --bg: #f6f5f0;
+  --bg: #f8faf7;
   --surface: #ffffff;
-  --text: #1f2a2c;
-  --muted: #5a686a;
-  --line: #d5d9d4;
-  --accent: #1f6f68;
-  --on-accent: #ffffff;
-  --accent-soft: #dfeeea;
-  --band: #1f6f68;
+  --text: #2b3d39;
+  --muted: #5c6e69;
+  --line: #dde7e1;
+  --accent: #3c776b;
+  --accent-soft: #e6f2ed;
+  --button: #bfdfd3;
+  --on-button: #24524a;
+  --band: #cfe6dc;
+  --on-band: #24524a;
   --good: #22703a;
   --good-soft: #e3f3e6;
   --bad: #a83a32;
@@ -30,9 +32,11 @@
   --muted: #a0aeac;
   --line: #374344;
   --accent: #7cc7bc;
-  --on-accent: #10201e;
   --accent-soft: #24403d;
-  --band: #1b4a46;
+  --button: #8fc5b8;
+  --on-button: #14302b;
+  --band: #24403b;
+  --on-band: #dcebe6;
   --good: #86d199;
   --good-soft: #1f3626;
   --bad: #f09a90;
@@ -75,27 +79,27 @@ button:disabled { cursor: default; opacity: 0.45; }
   border-color: var(--accent);
   font-weight: 600;
 }
-.button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
+.button.primary { background: var(--button); border-color: var(--button); color: var(--on-button); font-weight: 600; }
 .button.danger { background: var(--bad); border-color: var(--bad); color: var(--bg); font-weight: 600; }
 .choices { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
 
 /* Home: a colored band with the title, and two cards that overlap its lower edge */
 .band {
-  background: var(--band);
-  color: #ffffff;
+  /* Fades into the page, so the band has no hard edge */
+  background: linear-gradient(var(--band) 35%, var(--bg));
+  color: var(--on-band);
   padding: calc(0.75rem + var(--safe-top)) calc(1rem + var(--safe-right)) 5.5rem calc(1rem + var(--safe-left));
 }
 .band-inner { max-width: 860px; margin: 0 auto; }
 .band-inner { position: relative; }
 .band-tools { display: flex; justify-content: flex-end; gap: 0.5rem; }
-.band-tools > button { background: transparent; border-color: rgb(255 255 255 / 0.45); }
-.band-tools > :focus-visible { outline-color: #ffffff; }
+.band-tools > button { background: transparent; border-color: color-mix(in srgb, var(--on-band) 30%, transparent); }
 .band h1 { margin: 0.25rem 0 0.6rem; }
 .band h1 span { display: block; }
 .app-name { width: fit-content; font-size: clamp(2.2rem, 13vw, min(4.25rem, 72px)); font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; }
 .purpose { margin-top: 0.4rem; font-size: clamp(1.3rem, 5.5vw, 1.9rem); font-weight: 600; }
 .band p { margin: 0; text-wrap: balance; }
-.steps { display: none; fill: none; stroke: rgb(255 255 255 / 0.16); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.steps { display: none; fill: none; stroke: color-mix(in srgb, var(--on-band) 10%, transparent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .home-body {
   position: relative;
   max-width: calc(860px + 2rem);
@@ -112,7 +116,7 @@ button:disabled { cursor: default; opacity: 0.45; }
   border: 1px solid var(--line);
   border-radius: 18px;
   background: var(--surface);
-  box-shadow: 0 8px 24px rgb(10 40 38 / 0.14);
+  box-shadow: 0 6px 20px rgb(40 80 70 / 0.08);
 }
 .mode h2 { font-size: 1.25rem; font-weight: 700; }
 .mode p { flex: 1; margin-bottom: 1rem; font-size: 0.9375rem; line-height: 1.5; color: var(--muted); }
@@ -120,10 +124,10 @@ button:disabled { cursor: default; opacity: 0.45; }
 .mode .button::after { content: ''; position: absolute; inset: 0; border-radius: 18px; }
 .mode-visual { display: flex; align-items: center; justify-content: flex-end; height: 2.75rem; margin-bottom: 0.75rem; color: var(--accent); }
 .sections { justify-content: flex-start; gap: 0.25rem; }
-.sections svg { flex: none; width: 1.75rem; height: 1.75rem; margin-inline-end: 0.2rem; fill: var(--accent); }
-.sections path { fill: none; stroke: var(--on-accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.sections svg { flex: none; width: 1.75rem; height: 1.75rem; margin-inline-end: 0.2rem; fill: var(--button); }
+.sections path { fill: none; stroke: var(--on-button); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .sections span { flex: 1; max-width: 2rem; height: 0.4rem; border-radius: 1rem; background: var(--line); }
-.sections .filled-bar { background: var(--accent); }
+.sections .filled-bar { background: color-mix(in srgb, var(--accent) 60%, var(--button)); }
 .letters { gap: 0.25rem; }
 .letters span {
   display: grid;
@@ -136,7 +140,7 @@ button:disabled { cursor: default; opacity: 0.45; }
   font-size: 0.8125rem;
   font-weight: 700;
 }
-.letters .picked { border-color: var(--accent); background: var(--accent); color: var(--on-accent); }
+.letters .picked { border-color: var(--button); background: var(--button); color: var(--on-button); }
 @media (hover: hover) {
   .mode:has(.button:enabled:hover) { border-color: var(--accent); }
 }
