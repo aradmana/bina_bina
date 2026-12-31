@@ -37,7 +37,8 @@ const ENDINGS: [RegExp, string][] = [
 export function findListedWord(text: string, isListed: (word: string) => boolean): string | null {
   // In a phrase such as "looked for" only the first word changes its form.
   const [word, ...rest] = text.toLowerCase().split(' ');
-  const forms = [word, IRREGULAR[word] ?? word];
+  // Irregular forms first: in a text, "found" is usually "find" and not "to found".
+  const forms = [IRREGULAR[word] ?? word, word];
   for (const [ending, replacement] of ENDINGS) forms.push(word.replace(ending, replacement));
   return forms.map((form) => [form, ...rest].join(' ')).find(isListed) ?? null;
 }

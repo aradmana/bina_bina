@@ -1,7 +1,7 @@
 nevertheless|אף על פי כן
 elderly|קשיש
 influence|להשפיע; השפעה
-priest|כומר
+priest|כומר, כוהן
 further|נוסף; רחוק יותר
 original|מקורי
 aim|מטרה; לכוון
@@ -66,7 +66,7 @@ praise|לשבח; שבח
 wonder|לתהות; פלא
 wise|חכם
 approach|להתקרב; גישה
-strict|קפדן
+strict|קפדן, מחמיר
 camp|מחנה
 employ|להעסיק
 polite|מנומס
@@ -88,7 +88,7 @@ decision|החלטה
 violence|אלימות
 boil|להרתיח, לרתוח
 fair|הוגן; יריד
-wound|פצע
+wound|פצע; לפצוע
 journey|מסע
 permit|להתיר; היתר
 personal|אישי
@@ -153,7 +153,7 @@ support|לתמוך; תמיכה
 double|כפול; להכפיל
 reach|להגיע ל, להושיט יד
 royal|מלכותי
-slave|עבד
+slave|עבד (אדם משועבד)
 total|סך הכול; מוחלט
 improvement|שיפור
 wonderful|נפלא
@@ -175,11 +175,11 @@ effective|יעיל, אפקטיבי
 wealthy|עשיר
 otherwise|אחרת
 bother|להטריד
-grave|קבר; חמור
+grave|קבר; רציני, חמור
 advertise|לפרסם
 satisfy|לספק, לרצות
 act|לפעול; מעשה
-willing|מוכן, נכון ל
+willing|מוכן, מסכים ל
 avoid|להימנע מ
 comfortable|נוח
 raw|גולמי, לא מבושל
@@ -288,7 +288,7 @@ bill|חשבון; הצעת חוק
 steam|אדים
 benefit|תועלת; להועיל
 race|מרוץ; גזע
-nervous|עצבני, לחוץ
+nervous|לחוץ, מתוח
 aid|סיוע; לסייע
 surgery|ניתוח
 luck|מזל
@@ -519,7 +519,7 @@ extremely|מאוד, ביותר
 huge|ענקי
 marriage|נישואים
 owner|בעלים
-receipt|קבלה
+receipt|קבלה (על תשלום)
 elect|לבחור (בבחירות)
 engineer|מהנדס
 branch|ענף; סניף
@@ -557,7 +557,7 @@ stick|מקל; להידבק
 poison|רעל
 risk|סיכון; לסכן
 religious|דתי
-vote|להצביע; קול
+vote|להצביע; קול (בבחירות)
 chain|שרשרת
 command|פקודה; לפקד
 harvest|קציר; לקצור
@@ -577,7 +577,7 @@ addition|תוספת; חיבור
 promise|להבטיח; הבטחה
 fashion|אופנה
 inform|להודיע, ליידע
-severe|חמור
+severe|חמור, קשה
 admit|להודות ב; להכניס
 brush|מברשת; להבריש
 castle|טירה
@@ -628,7 +628,7 @@ alarm|אזעקה, שעון מעורר
 scale|קנה מידה; משקל
 society|חברה (אנושית)
 unfortunately|לרוע המזל
-rather|למדי; במקום
+rather|למדי; מוטב, עדיף
 role|תפקיד
 within|בתוך, תוך
 religion|דת
@@ -703,7 +703,7 @@ pocket|כיס
 comment|הערה; להעיר
 neither|אף אחד מהשניים
 hobby|תחביב
-according|בהתאם
+according|לפי, בהתאם
 clear|ברור; לפנות
 in order to|כדי ל
 gentle|עדין
@@ -803,7 +803,7 @@ connection|קשר, חיבור
 balance|איזון; לאזן
 exact|מדויק
 across from|מול
-account|חשבון
+account|חשבון; דיווח
 desire|תשוקה; לחשוק
 examine|לבחון, לבדוק
 attend|להשתתף ב, לנכוח
@@ -966,7 +966,7 @@ central|מרכזי
 whole|שלם
 crowd|קהל, המון
 urban|עירוני
-drop off|להוריד (מישהו); לרדת
+drop off|להוריד (נוסע); לרדת
 chat|לפטפט
 freedom|חופש
 basic|בסיסי
@@ -1004,7 +1004,7 @@ tool|כלי
 pride|גאווה
 enjoyable|מהנה
 feature|תכונה, מאפיין
-lit|מואר, הדליק
+lit|הדליק; מואר
 therefore|לכן
 convince|לשכנע
 guide|להדריך; מדריך

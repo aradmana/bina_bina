@@ -158,6 +158,10 @@ button:disabled { cursor: default; opacity: 0.45; }
   transform: rotate(3deg);
 }
 .word-cards span + span { margin-inline-start: -0.4rem; background: var(--button); color: var(--on-button); transform: rotate(-4deg); }
+.install { margin-bottom: 1rem; text-align: center; }
+.install dialog { text-align: start; }
+dialog ol { padding-inline-start: 1.25rem; }
+dialog ol li { margin-bottom: 0.4rem; }
 .offline-status { margin: 0 0 1rem; text-align: center; }
 @media (hover: hover) {
   .mode:has(.button:enabled:hover) { border-color: var(--accent); }

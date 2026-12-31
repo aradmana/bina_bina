@@ -74,7 +74,7 @@ aspiration|שאיפה
 insincere|לא כן
 eligible|זכאי
 pollute|לזהם
-expire|לפוג
+expire|לפוג, לפקוע
 exploitation|ניצול
 comprehend|להבין
 belated|מאוחר
@@ -103,7 +103,7 @@ collaborate|לשתף פעולה
 incapable|לא מסוגל
 deter|להרתיע
 degrade|להשפיל; לפרק
-patron|פטרון
+patron|פטרון; לקוח קבוע
 breakthrough|פריצת דרך
 mortality|תמותה
 disruptive|מפריע, משבש
@@ -169,7 +169,7 @@ livestock|חיות משק
 orderly|מסודר
 competence|כשירות
 boast|להתרברב
-juvenile|נעורים, קטין
+juvenile|של בני נוער; קטין
 contradictory|סותר
 ferocious|פראי, אכזרי
 reliability|אמינות
@@ -318,7 +318,7 @@ epic|אפי, אפוס
 collision|התנגשות
 synthetic|סינתטי
 outbreak|התפרצות
-deceased|מנוח
+deceased|נפטר, מנוח
 naive|נאיבי
 tenant|דייר, שוכר
 irresponsible|חסר אחריות
@@ -412,7 +412,7 @@ confine|להגביל, לכלוא
 facilitate|להקל, לאפשר
 craftsman|אומן, בעל מלאכה
 bribery|שוחד
-bulk|רוב, נפח
+bulk|עיקר, רוב; נפח גדול
 handy|שימושי
 perish|להיספות
 gaze|להביט; מבט
@@ -703,7 +703,7 @@ irritate|להרגיז
 intensify|להתעצם, להגביר
 feasible|בר ביצוע
 confiscate|להחרים
-fulfilling|מספק
+fulfilling|נותן סיפוק
 coincide|לחול בו-זמנית
 celebrity|ידוען
 uncertainty|אי-ודאות
@@ -729,7 +729,7 @@ lenient|סלחני, מקל
 immune|חסין
 commence|להתחיל
 insane|לא שפוי
-withdrawal|נסיגה
+withdrawal|נסיגה; משיכת כסף
 aggravate|להחמיר
 disposable|חד-פעמי
 endowed|ניחן ב
@@ -761,7 +761,7 @@ vow|נדר; להישבע
 exert|להפעיל (כוח)
 unforeseen|בלתי צפוי
 humanity|אנושות; אנושיות
-residual|שארי
+residual|שנותר, שיורי
 attribute|לייחס; תכונה
 heed|לשים לב ל
 assertion|טענה
@@ -836,7 +836,7 @@ enrich|להעשיר
 optimal|מיטבי
 vigorous|נמרץ
 diversify|לגוון
-resilient|חסין, מתאושש
+resilient|בעל חוסן, מתאושש מהר
 decisive|מכריע, החלטי
 infrequent|לא תכוף
 with respect to|ביחס ל
@@ -852,7 +852,7 @@ rivalry|יריבות
 appreciation|הערכה
 dynamic|דינמי
 homogeneous|הומוגני
-integral|בלתי נפרד
+integral|חלק בלתי נפרד, מהותי
 doomed|נידון לכישלון
 famed|מפורסם
 prone to|נוטה ל, מועד ל
@@ -882,7 +882,7 @@ flaw|פגם
 bleak|קודר
 ethics|אתיקה
 cumulative|מצטבר
-abolition|ביטול
+abolition|ביטול (חוק, מוסד)
 vigor|מרץ
 coherent|קוהרנטי, לכיד
 ascertain|לברר, לוודא
@@ -967,7 +967,7 @@ concise|תמציתי
 fertilizer|דשן
 arrogant|יהיר
 justification|הצדקה
-diminish|לפחות, להקטין
+diminish|להפחית, להצטמצם
 geographical|גאוגרפי
 supplementary|משלים
 discharge|לשחרר, לפרוק
@@ -975,7 +975,7 @@ productivity|פריון
 obsessed|אובססיבי
 sponsor|חסות; לתת חסות
 landmark|ציון דרך
-solitude|בדידות
+solitude|התבודדות, להיות לבד
 ponder|להרהר
 unreliable|לא אמין
 affection|חיבה
@@ -1011,7 +1011,7 @@ wither|לנבול
 improbable|לא סביר
 animosity|עוינות
 literacy|אוריינות
-tribute|מחווה
+tribute|מחווה, הוקרה
 strain|מתח, עומס; זן
 restraint|איפוק
 compact|קומפקטי
@@ -1027,7 +1027,7 @@ pervasive|נפוץ בכול
 subtlety|עדינות, דקות
 outdated|מיושן
 validity|תוקף
-pose|להציב, להוות
+pose|להציב, להוות (בעיה, איום)
 necessitate|להצריך
 formulate|לנסח
 secular|חילוני

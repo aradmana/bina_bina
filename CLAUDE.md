@@ -94,6 +94,9 @@ push to `main`, so pushing publishes: ask the owner before pushing.
   Everything works offline because the build is one JS file; keep it that way or cache new files too.
   Test with `npm run build` in a normal browser: the dev server has no service worker.
   It must never reload an open page, because a simulation may be running.
+- `InstallButton.tsx` adds the site to the home screen: a real install prompt where the browser has
+  one (Chrome, Edge, Samsung Internet), written steps on iPhone, where Apple allows no such button.
+  On iPhone the home screen app has its own storage, separate from Safari.
 - Never rename or delete question sets: a saved attempt refers to them by id, and an active attempt
   with a missing set is discarded.
 - Nothing private in the repository: no secrets, no local paths, no personal details, no PROMPT.md.

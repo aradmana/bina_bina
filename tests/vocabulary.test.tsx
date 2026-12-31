@@ -32,7 +32,7 @@ describe('word list', () => {
   });
   it.each([
     ['Studies', 'study'], ['making', 'make'], ['stopped', 'stop'], ['easily', 'easy'],
-    ['wrote', 'write'], ['looked for', 'look for'], ['xyzzy', null],
+    ['wrote', 'write'], ['found', 'find'], ['looked for', 'look for'], ['xyzzy', null],
   ])('finds %s as %s', (text, expected) => {
     expect(findListedWord(text, isListed)).toBe(expected);
   });

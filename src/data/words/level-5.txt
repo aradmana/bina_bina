@@ -69,7 +69,7 @@ verge|סף
 configuration|תצורה
 paragon|מופת
 delirious|הוזה
-expedient|מועיל, כדאי
+expedient|מועיל לשעה, נוח
 agitate|להסעיר, לתסוס
 phlegmatic|פלגמטי, אדיש
 fortuitous|מקרי
@@ -89,7 +89,7 @@ baffling|מבלבל
 amalgamate|למזג
 laudatory|מהלל
 scant|מועט
-defer|לדחות; לקבל דעתו של
+defer|לדחות (למועד אחר); לקבל את דעתו של
 florid|מליצי
 benefactor|נדבן
 thwart|לסכל
@@ -284,7 +284,7 @@ lurk|לארוב
 repentance|חרטה
 decry|לגנות
 disposition|מזג, נטייה
-quagmire|ביצה, הסתבכות
+quagmire|בוץ טובעני; הסתבכות
 audacious|נועז
 unabashed|ללא בושה
 reverberate|להדהד
@@ -386,7 +386,7 @@ convivial|עליז וחברותי
 anachronism|אנכרוניזם
 exponent|תומך; מעריך (מתמטי)
 pretext|תירוץ, אמתלה
-infatuated|מאוהב
+infatuated|מאוהב עד כלות
 laconic|לקוני, קצר
 compulsive|כפייתי
 daunt|להרתיע
@@ -394,7 +394,7 @@ fruitful|פורה
 hoax|תרמית
 dire|חמור, נורא
 tainted|מוכתם, מזוהם
-mishap|תקלה
+mishap|תקלה, תאונה קלה
 omnipotent|כול יכול
 placate|לפייס
 transitory|חולף
@@ -477,7 +477,7 @@ evasive|מתחמק
 conciliatory|פייסני
 onerous|מכביד
 onslaught|מתקפה
-deem|להחשיב ל
+deem|להחשיב כ, לראות כ
 shoddy|ירוד, מרושל
 decadence|ניוון, שקיעה
 interrogate|לחקור, לתחקר
@@ -592,7 +592,7 @@ cordial|לבבי
 derision|לעג
 precipitous|תלול, חד; נמהר
 impermeable|אטום
-render|לעשות ל; להעניק
+render|להפוך ל; להעניק (שירות)
 immutable|בלתי משתנה
 conduit|צינור, ערוץ
 terse|קצר ותמציתי
@@ -622,7 +622,7 @@ capitulate|להיכנע
 preempt|להקדים ולמנוע
 quell|לדכא, להרגיע
 temperate|ממוזג, מתון
-abdicate|לוותר על כס, להתפטר
+abdicate|לוותר על כתר, להתפטר
 influx|זרם נכנס, נהירה
 demoralize|לדכא מורל
 respite|הפוגה
@@ -751,7 +751,7 @@ complacent|שאנן
 instrumental|מכריע, מסייע
 apex|פסגה
 impetus|תנופה, דחף
-renegade|עריק
+renegade|בוגד, פורש ממחנהו
 prodigious|עצום, כביר
 grievance|תלונה, קיפוח
 juxtaposition|הצבה זה לצד זה
@@ -835,7 +835,7 @@ discrete|נפרד, מובחן
 avarice|תאוות בצע
 context|הקשר
 dogmatic|דוגמטי
-vicarious|דרך חוויה של אחר
+vicarious|שנחווה דרך אדם אחר
 rebuttal|הפרכה
 denigrate|להשמיץ
 connotation|משמעות נלווית
@@ -1023,7 +1023,7 @@ irate|זועם
 paraphrase|לנסח במילים אחרות
 frenzy|טירוף
 traverse|לחצות
-vigilance|עירנות
+vigilance|ערנות
 deference|כבוד, יראת כבוד
 explicate|להסביר לעומק
 dexterity|מיומנות ידיים

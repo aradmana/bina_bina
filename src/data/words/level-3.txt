@@ -27,7 +27,7 @@ precede|לקדום ל
 adopt|לאמץ
 liable|עלול; אחראי משפטית
 donate|לתרום
-overall|כולל
+overall|כולל, בסך הכול
 vision|ראייה; חזון
 essay|חיבור
 commit|לבצע; להתחייב
@@ -73,7 +73,7 @@ status|מעמד, מצב
 region|אזור
 image|תמונה; דימוי
 nonetheless|בכל זאת
-administration|מנהל, הנהלה
+administration|הנהלה, ניהול; ממשל
 craft|מלאכת יד
 distress|מצוקה
 contribution|תרומה
@@ -174,7 +174,7 @@ civil|אזרחי
 load|מטען; להעמיס
 accustomed|רגיל ל
 favorable|חיובי, נוח
-charm|קסם אישי
+charm|קסם אישי; להקסים
 modify|לשנות, להתאים
 maintenance|תחזוקה
 absolutely|לחלוטין
@@ -186,7 +186,7 @@ inspection|בדיקה
 descendant|צאצא
 oxygen|חמצן
 constant|קבוע, מתמיד
-persist|להתמיד
+persist|להתמיד; להימשך
 purify|לטהר
 capture|ללכוד
 encounter|להיתקל ב; מפגש
@@ -217,7 +217,7 @@ surrender|להיכנע
 expose|לחשוף
 rejection|דחייה
 opponent|יריב
-prompt|מיידי; לעודד
+prompt|מיידי; לעורר, להניע
 technique|טכניקה
 advance|להתקדם; התקדמות
 sympathize|להזדהות עם, לחוש אהדה
@@ -289,7 +289,7 @@ insist|להתעקש
 frustrate|לתסכל
 sincere|כן
 attach|לצרף, לחבר
-discourage|לרפות ידיים
+discourage|לייאש, לרפות את ידיו
 slavery|עבדות
 fame|תהילה
 biased|מוטה
@@ -353,7 +353,7 @@ despair|ייאוש
 defect|פגם
 organization|ארגון
 sacred|קדוש
-likely|סביר
+likely|סביר, צפוי
 reflection|השתקפות; הרהור
 stray|לסטות, לתעות; משוטט
 term|מונח; תקופה
@@ -368,7 +368,7 @@ component|רכיב
 prospect|סיכוי, אפשרות
 warranty|אחריות (למוצר)
 approximate|משוער
-exclude|להוציא מן הכלל
+exclude|לא לכלול, להוציא מן הכלל
 complicated|מסובך
 namely|כלומר
 self-confidence|ביטחון עצמי
@@ -563,7 +563,7 @@ unlikely|לא סביר
 random|אקראי
 govern|למשול
 contradict|לסתור
-found|לייסד
+found|לייסד, להקים
 assistance|סיוע
 nutrition|תזונה
 dedicate|להקדיש
@@ -595,10 +595,10 @@ eventual|סופי, שיבוא בסוף
 engage|לעסוק ב; להעסיק
 scenery|נוף
 psychological|פסיכולוגי
-intimate|אינטימי
+intimate|קרוב, אינטימי
 resource|משאב
 halt|לעצור
-reluctant|מהסס, לא נלהב
+reluctant|מהסס, שאינו רוצה
 resemble|להידמות ל
 multiple|מרובה
 generate|לייצר, לחולל
@@ -643,7 +643,7 @@ prescribe|לרשום (תרופה)
 relate|לקשר, להתייחס
 rapid|מהיר
 norm|נורמה
-due|אמור; לפירעון
+due|צפוי, אמור; שיש לשלמו
 oath|שבועה
 adjust|להתאים, לכוונן
 unnecessarily|שלא לצורך
@@ -818,7 +818,7 @@ unpredictable|בלתי צפוי
 imitate|לחקות
 dense|צפוף
 philosophy|פילוסופיה
-occasional|מדי פעם
+occasional|שקורה מדי פעם
 network|רשת
 prominent|בולט
 abstract|מופשט; תקציר
@@ -951,7 +951,7 @@ thrive|לשגשג
 transmit|לשדר, להעביר
 entertainment|בידור
 reform|רפורמה
-assure|להבטיח
+assure|להבטיח, להרגיע
 modest|צנוע
 holy|קדוש
 inclined|נוטה ל
@@ -997,7 +997,7 @@ convenient|נוח
 retain|לשמור, להחזיק ב
 myth|מיתוס
 tribe|שבט
-entitle|לזכות, להעניק זכות
+entitle|להקנות זכות; לתת כותרת
 intelligence|אינטליגנציה; מודיעין
 conservative|שמרני
 prior|קודם

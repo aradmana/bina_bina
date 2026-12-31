@@ -10,7 +10,7 @@ husband|בעל
 wife|אישה, רעיה
 uncle|דוד
 aunt|דודה
-cousin|בן דוד
+cousin|בן דוד, בת דודה
 grandfather|סבא
 grandmother|סבתא
 friend|חבר
@@ -57,7 +57,7 @@ understand|להבין
 remember|לזכור
 forget|לשכוח
 explain|להסביר
-mean|להתכוון; משמעו
+mean|להתכוון, לומר; מרושע
 word|מילה
 sentence|משפט
 letter|מכתב; אות
@@ -169,7 +169,7 @@ flower|פרח
 grass|דשא
 leaf|עלה
 island|אי
-desert|מדבר
+desert|מדבר (אזור); לנטוש
 field|שדה; תחום
 stone|אבן
 sand|חול
@@ -217,7 +217,7 @@ ill|חולה
 health|בריאות
 healthy|בריא
 doctor|רופא
-nurse|אחות (בבית חולים)
+nurse|אחות או אח (בבית חולים)
 hospital|בית חולים
 medicine|תרופה; רפואה
 pain|כאב
@@ -246,7 +246,7 @@ green|ירוק
 yellow|צהוב
 black|שחור
 white|לבן
-brown|חום
+brown|חום (צבע)
 gray|אפור
 pink|ורוד
 big|גדול
@@ -365,7 +365,7 @@ sometimes|לפעמים
 usually|בדרך כלל
 again|שוב
 already|כבר
-still|עדיין
+still|עדיין; דומם
 yet|עדיין, עד כה
 once|פעם אחת; ברגע ש
 twice|פעמיים
@@ -454,9 +454,9 @@ shop|חנות; לערוך קניות
 store|חנות; לאחסן
 market|שוק
 bank|בנק; גדה
-spend|לבזבז, להוציא; לבלות
+spend|להוציא (כסף); לבלות (זמן)
 save|לשמור; לחסוך; להציל
-borrow|ללוות, לשאול
+borrow|ללוות, לקחת בהשאלה
 lend|להלוות
 gift|מתנה
 city|עיר
@@ -531,7 +531,7 @@ first|ראשון
 last|אחרון; להימשך
 next|הבא
 many|הרבה
-few|מעט
+few|מעטים, כמה
 several|כמה, מספר
 enough|מספיק
 more|יותר
@@ -594,7 +594,7 @@ smile|לחייך; חיוך
 cry|לבכות; לצעוק
 shout|לצעוק
 thank|להודות
-please|בבקשה; לרצות מישהו
+please|בבקשה; לשמח, לרצות
 sorry|מצטער
 welcome|ברוך הבא; לקבל בברכה
 hope|לקוות; תקווה
@@ -612,7 +612,7 @@ group|קבוצה
 example|דוגמה
 language|שפה
 war|מלחמה
-peace|שלום
+peace|שלום, שלווה
 soldier|חייל
 police|משטרה
 law|חוק
@@ -659,7 +659,7 @@ pass|לעבור
 lie|לשקר; לשכב
 sign|שלט, סימן; לחתום
 point|נקודה; להצביע
-at|ב, ליד
+at|ב, אצל
 up|למעלה
 away|הרחק
 nobody|אף אחד

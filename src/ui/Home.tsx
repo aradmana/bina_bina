@@ -7,6 +7,7 @@ import { loadHistory, loadWordMarks } from '../storage';
 import { Dialog } from './Dialog';
 import { ExamInfoButton } from './ExamInfo';
 import { formatDate } from './labels';
+import { InstallButton } from './InstallButton';
 import { OfflineStatus } from './OfflineStatus';
 import { SettingsButton, type SettingsProps } from './SettingsButton';
 import { ShareButton } from './ShareButton';
@@ -125,6 +126,7 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
           </section>
         </div>
         <OfflineStatus />
+        <InstallButton />
         {exam.attempt && (
           <button type="button" className="button" onClick={() => setDialog('discard')}>
             ביטול הסימולציה
@@ -170,8 +172,8 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
             </li>
             <li>
               <strong>בלי אינטרנט.</strong> אחרי פתיחה אחת עם חיבור, האתר נשמר במכשיר ועובד גם בטיסה.
-              באייפון כדאי להוסיף אותו למסך הבית ולפתוח אותו משם פעם אחת לפני הטיסה, כי Safari עלול
-              למחוק נתונים של אתרים שלא נפתחו זמן מה.
+              באייפון כדאי להוסיף אותו למסך הבית (יש כפתור למעלה) ולפתוח אותו משם פעם אחת לפני הטיסה, כי
+              Safari עלול למחוק נתונים של אתרים שלא נפתחו זמן מה.
             </li>
             <li>
               <strong>אחריות.</strong> האתר ניתן לשימוש כמות שהוא, והשימוש בו הוא באחריות המשתמשים. אין
