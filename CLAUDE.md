@@ -82,6 +82,7 @@ Must work equally well on desktop and phones: Android Chrome and iPhone Safari, 
 - A read-aloud button reads the current question or passage (or the selected text, if any).
 - The phone dev server is plain HTTP on the LAN: do not depend on APIs that need a secure context
   (for example `crypto.randomUUID`).
+- One light color theme, by the owner's choice (the dark one was removed). Text size has 3 levels.
 - Check screens at 360x800 and 390x844. That is not a test on real devices; say so.
 
 ## Publishing

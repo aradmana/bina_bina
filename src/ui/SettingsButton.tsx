@@ -13,13 +13,12 @@ export function SettingsButton({ settings, onSettings }: SettingsProps) {
   const [open, setOpen] = useState(false);
   return (
     <>
-      <button type="button" className="icon" aria-label="הגדרות תצוגה" onClick={() => setOpen(true)}>
+      <button type="button" className="icon" aria-label="גודל טקסט" onClick={() => setOpen(true)}>
         Aa
       </button>
       {open && (
-        <Dialog title="תצוגה" onClose={() => setOpen(false)}>
+        <Dialog title="גודל טקסט" onClose={() => setOpen(false)}>
           <div dir="rtl" lang="he">
-            <p>גודל טקסט</p>
             <div className="choices">
               {SIZES.map((label, size) => (
                 <button
@@ -32,25 +31,6 @@ export function SettingsButton({ settings, onSettings }: SettingsProps) {
                   {label}
                 </button>
               ))}
-            </div>
-            <p>ערכת צבעים</p>
-            <div className="choices">
-              <button
-                type="button"
-                className="button"
-                aria-pressed={settings.theme === 'light'}
-                onClick={() => onSettings({ ...settings, theme: 'light' })}
-              >
-                בהירה
-              </button>
-              <button
-                type="button"
-                className="button"
-                aria-pressed={settings.theme === 'dark'}
-                onClick={() => onSettings({ ...settings, theme: 'dark' })}
-              >
-                כהה
-              </button>
             </div>
             <button type="button" className="button primary wide" onClick={() => setOpen(false)}>
               סגירה

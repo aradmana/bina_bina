@@ -2,10 +2,7 @@ import type { Attempt } from './logic/types';
 import type { WordMarks } from './logic/vocabulary';
 
 /** All localStorage access lives here. Broken or missing data falls back to a default. */
-export type Theme = 'light' | 'dark';
-
 export interface Settings {
-  theme: Theme;
   /** 0 = normal, 1 = large, 2 = extra large */
   textSize: number;
   timerHidden: boolean;
@@ -67,9 +64,8 @@ export function archiveAttempt(attempt: Attempt): void {
 export const loadWordMarks = () => read<WordMarks>(KEYS.words, {});
 export const saveWordMarks = (marks: WordMarks) => write(KEYS.words, marks);
 
-export function loadSettings(prefersDark: boolean): Settings {
+export function loadSettings(): Settings {
   const defaults: Settings = {
-    theme: prefersDark ? 'dark' : 'light',
     textSize: 0,
     timerHidden: false,
   };

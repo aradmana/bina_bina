@@ -1,6 +1,6 @@
 /* Phone first; the single breakpoint (800px) adds the desktop layout. */
 :root {
-  color-scheme: light;
+  color-scheme: only light; /* asks the browser not to darken the page by itself */
   --bg: #f8faf7;
   --surface: #ffffff;
   --text: #2b3d39;
@@ -23,25 +23,6 @@
   --safe-right: env(safe-area-inset-right);
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
-}
-:root[data-theme='dark'] {
-  color-scheme: dark;
-  --bg: #14191a;
-  --surface: #1d2526;
-  --text: #e6ebe9;
-  --muted: #a0aeac;
-  --line: #374344;
-  --accent: #7cc7bc;
-  --accent-soft: #24403d;
-  --button: #8fc5b8;
-  --on-button: #14302b;
-  --band: #24403b;
-  --on-band: #dcebe6;
-  --good: #86d199;
-  --good-soft: #1f3626;
-  --bad: #f09a90;
-  --bad-soft: #402422;
-  --flag: #f0b258;
 }
 :root[data-text-size='1'] { font-size: 115%; }
 :root[data-text-size='2'] { font-size: 130%; }
@@ -162,7 +143,6 @@ button:disabled { cursor: default; opacity: 0.45; }
 .install dialog { text-align: start; }
 dialog ol { padding-inline-start: 1.25rem; }
 dialog ol li { margin-bottom: 0.4rem; }
-.offline-status { margin: 0 0 1rem; text-align: center; }
 @media (hover: hover) {
   .mode:has(.button:enabled:hover) { border-color: var(--accent); }
 }

@@ -8,7 +8,6 @@ import { Dialog } from './Dialog';
 import { ExamInfoButton } from './ExamInfo';
 import { formatDate } from './labels';
 import { InstallButton } from './InstallButton';
-import { OfflineStatus } from './OfflineStatus';
 import { SettingsButton, type SettingsProps } from './SettingsButton';
 import { ShareButton } from './ShareButton';
 import type { Exam } from './useExam';
@@ -48,7 +47,11 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
             <h1>הכנה למבחן המיון באנגלית</h1>
             <p className="subtitle">סימולציות ותרגול לאמירנט</p>
           </div>
-          <p>מאות שאלות באנגלית עם הסברים בעברית. אתר חינמי ולא רשמי, ללא הרשמה.</p>
+          <p>
+            מאות שאלות ואלפי מילים, עם הסברים בעברית.
+            <br />
+            אתר חינמי ולא רשמי, שפועל גם בלי אינטרנט.
+          </p>
         </div>
       </header>
 
@@ -106,8 +109,8 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
 
           <section className="mode mode-wide">
             <div className="mode-visual word-cards" aria-hidden="true">
-              <span lang="en">hope</span>
-              <span>תקווה</span>
+              <span lang="en">joy</span>
+              <span>שמחה</span>
             </div>
             <h2>אוצר מילים</h2>
             <p>
@@ -125,7 +128,6 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
             </button>
           </section>
         </div>
-        <OfflineStatus />
         <InstallButton />
         {exam.attempt && (
           <button type="button" className="button" onClick={() => setDialog('discard')}>

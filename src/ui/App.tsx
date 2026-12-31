@@ -8,15 +8,12 @@ import { useExam } from './useExam';
 import { Vocabulary } from './Vocabulary';
 import { navigate, useRoute } from './useRoute';
 
-const prefersDark = () => window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false;
-
 export function App() {
   const [screen, id, subId] = useRoute();
-  const [settings, setSettings] = useState(() => loadSettings(prefersDark()));
+  const [settings, setSettings] = useState(loadSettings);
 
   useEffect(() => {
     saveSettings(settings);
-    document.documentElement.dataset.theme = settings.theme;
     document.documentElement.dataset.textSize = String(settings.textSize);
   }, [settings]);
 
