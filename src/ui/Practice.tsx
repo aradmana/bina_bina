@@ -56,7 +56,7 @@ export function Practice(props: SettingsProps) {
         <SettingsButton {...props} />
       </header>
       <h1>תרגול לפי נושא</h1>
-      <p className="muted">בלי הגבלת זמן, עם הסבר מיד אחרי כל תשובה.</p>
+      <p className="muted">ללא הגבלת זמן, עם הסבר מייד לאחר כל תשובה.</p>
       <section className="card">
         <h2>נושא</h2>
         <div className="choices">
@@ -75,7 +75,7 @@ export function Practice(props: SettingsProps) {
           ))}
         </div>
         {type === 'sentence-completion' && Object.keys(marks).length > 0 && (
-          <p className="muted">הרמה מותאמת גם למילים שסימנת באוצר המילים.</p>
+          <p className="muted">רמת השאלות מותאמת גם למילים שסימנת באוצר המילים.</p>
         )}
         <button type="button" className="button primary wide" onClick={open}>
           התחלת תרגול
@@ -126,7 +126,7 @@ function PracticeSession({ set, marks, hasOtherSets, onNew, onExit, ...settingsP
       />
       {done && (
         <p className="notice" role="status" dir="rtl" lang="he">
-          סיימת: {correct} מתוך {set.questions.length} תשובות נכונות.
+          סיימת! ענית נכון על {correct} מתוך {set.questions.length} שאלות.
         </p>
       )}
       <SetView

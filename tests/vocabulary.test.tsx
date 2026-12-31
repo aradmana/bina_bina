@@ -88,9 +88,9 @@ describe('vocabulary screens', () => {
 
   it('marks words, saves them and continues from the same place', () => {
     render(<App />);
-    click('ידעתי');
+    click('יודע/ת');
     expect(screen.getByText(second.text)).toBeTruthy();
-    click('לא ידעתי');
+    click('לא יודע/ת');
     expect(screen.getByText(second.meaning)).toBeTruthy(); // the translation is shown first
     click('למילה הבאה');
     expect(loadWordMarks()).toEqual({ [first.text]: true, [second.text]: false });
@@ -105,8 +105,8 @@ describe('vocabulary screens', () => {
     window.location.hash = '#/vocabulary/review';
     render(<App />);
     expect(screen.getByText('מילה 1 מתוך 1')).toBeTruthy();
-    click('ידעתי');
-    expect(screen.getByText('ידעת 1 מתוך 1')).toBeTruthy();
+    click('יודע/ת');
+    expect(screen.getByText('מוכרות לך 1 מתוך 1 מילים')).toBeTruthy();
     expect(loadWordMarks()[second.text]).toBe(true);
   });
 

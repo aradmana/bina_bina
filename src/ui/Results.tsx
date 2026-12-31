@@ -29,7 +29,7 @@ export function Results({ attempt, ...settingsProps }: SettingsProps & { attempt
           {low}–{high}
         </p>
         <p>
-          הערכה לא רשמית בסולם 50–150. היא מחושבת בנוסחה פשוטה, <strong>אינה מכוילת למבחן האמיתי</strong>{' '}
+          הערכה לא רשמית בסולם 50–150. היא מחושבת בנוסחה פשוטה, <strong>אינה מכוילת לפי המבחן האמיתי</strong>{' '}
           ואינה מנבאת את הציון בו.
         </p>
       </section>
@@ -57,7 +57,7 @@ export function Results({ attempt, ...settingsProps }: SettingsProps & { attempt
                 <span className="muted">({LEVEL_HE[section.level]})</span>
               </span>
               <span>
-                {section.expired && <span className="muted">הזמן נגמר · </span>}
+                {section.expired && <span className="muted">הזמן תם · </span>}
                 <span dir="ltr">
                   {formatDuration(section.finishedAt! - section.startedAt)} /{' '}
                   {formatDuration(section.endsAt - section.startedAt)}
@@ -114,7 +114,7 @@ interface ReviewProps {
 
 function QuestionReview({ question, number, chosen }: ReviewProps) {
   const isCorrect = chosen === question.correct;
-  const status = chosen === undefined ? 'לא נענתה' : isCorrect ? '✓ נכון' : '✗ שגוי';
+  const status = chosen === undefined ? 'ללא תשובה' : isCorrect ? '✓ נכון' : '✗ שגוי';
   return (
     <details>
       <summary>

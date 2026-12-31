@@ -15,7 +15,7 @@ export function passageToSpeech(passage: Passage): string {
 }
 
 /** Reads the selected text if there is any, otherwise the given text. A second tap stops. */
-export function ReadAloudButton({ text }: { text: string }) {
+export function ReadAloudButton({ text, hebrew = false }: { text: string; hebrew?: boolean }) {
   const [speaking, setSpeaking] = useState(false);
   const selection = useRef('');
 
@@ -56,12 +56,13 @@ export function ReadAloudButton({ text }: { text: string }) {
     setSpeaking(true);
   };
 
+  const [playLabel, stopLabel] = hebrew ? ['השמעה', 'עצירה'] : ['Read aloud', 'Stop'];
   return (
     <button
       type="button"
       className="button small"
-      dir="ltr"
-      title="Reads the selected text, or everything if nothing is selected"
+      dir={hebrew ? 'rtl' : 'ltr'}
+      title={hebrew ? undefined : 'Reads the selected text, or everything if nothing is selected'}
       // Remember the selection before the tap clears it.
       onPointerDown={() => {
         selection.current = window.getSelection()?.toString().trim() ?? '';
@@ -69,7 +70,7 @@ export function ReadAloudButton({ text }: { text: string }) {
       onMouseDown={(event) => event.preventDefault()}
       onClick={toggle}
     >
-      {speaking ? '■ Stop' : '🔊 Read aloud'}
+      {speaking ? `■ ${stopLabel}` : `🔊 ${playLabel}`}
     </button>
   );
 }

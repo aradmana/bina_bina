@@ -70,7 +70,7 @@ export function WordCards({ title, startDeck, marks, onMark, backTo, nextUnit, .
             {flipped ? (
               <span className="meaning">{word.meaning}</span>
             ) : (
-              <span className="muted">הקשה מציגה את התרגום</span>
+              <span className="muted">לחיצה לתרגום</span>
             )}
           </button>
           <div className="card-tools">
@@ -82,7 +82,7 @@ export function WordCards({ title, startDeck, marks, onMark, backTo, nextUnit, .
             >
               למילה הקודמת
             </button>
-            <ReadAloudButton text={word.text} />
+            <ReadAloudButton text={word.text} hebrew />
           </div>
           <div className="mark-buttons">
             {learning ? (
@@ -92,10 +92,10 @@ export function WordCards({ title, startDeck, marks, onMark, backTo, nextUnit, .
             ) : (
               <>
                 <button type="button" className="button primary" onClick={() => mark(true)}>
-                  ידעתי
+                  יודע/ת
                 </button>
                 <button type="button" className="button" onClick={() => mark(false)}>
-                  לא ידעתי
+                  לא יודע/ת
                 </button>
               </>
             )}
@@ -108,11 +108,11 @@ export function WordCards({ title, startDeck, marks, onMark, backTo, nextUnit, .
           <h2 role="status">
             {deck.length === 0
               ? 'אין כרגע מילים לתרגול'
-              : `ידעת ${deck.length - missed.length} מתוך ${deck.length}`}
+              : `מוכרות לך ${deck.length - missed.length} מתוך ${deck.length} מילים`}
           </h2>
           {missed.length > 0 && (
             <>
-              <p className="muted">המילים האלה נשמרו לתרגול:</p>
+              <p className="muted">המילים האלה נשמרו לתרגול נוסף:</p>
               <ul className="word-list">
                 {missed.map((w) => (
                   <li key={w.text}>
@@ -131,7 +131,7 @@ export function WordCards({ title, startDeck, marks, onMark, backTo, nextUnit, .
                   show(0);
                 }}
               >
-                תרגול המילים האלה עכשיו
+                לתרגל אותן עכשיו
               </button>
             </>
           )}

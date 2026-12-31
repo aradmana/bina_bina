@@ -46,7 +46,7 @@ export function Vocabulary({ part, subPart, ...settingsProps }: Props) {
     return (
       <WordCards
         key="review"
-        title="מילים שלא ידעת"
+        title="מילים לתרגול"
         startDeck={() => reviewRound(WORDS, marks)}
         backTo="vocabulary"
         {...cardProps}
@@ -62,7 +62,7 @@ export function Vocabulary({ part, subPart, ...settingsProps }: Props) {
     return (
       <WordCards
         key={`${level}-review`}
-        title={`רמה ${level} · מילים שלא ידעת`}
+        title={`רמה ${level} · מילים לתרגול`}
         startDeck={() => reviewRound(words, marks)}
         backTo={`vocabulary/${level}`}
         {...cardProps}
@@ -98,7 +98,7 @@ export function Vocabulary({ part, subPart, ...settingsProps }: Props) {
         רמה {level} · {LEVEL_NAMES[level - 1]}
       </h1>
       <p className="muted">
-        בכל יחידה {UNIT_SIZE} מילים. יחידה שסיימת נצבעת בירוק.
+        בכל יחידה עד {UNIT_SIZE} מילים. יחידה שהושלמה נצבעת בירוק.
       </p>
       {missed > 0 && (
         <button
@@ -106,14 +106,14 @@ export function Vocabulary({ part, subPart, ...settingsProps }: Props) {
           className="button primary wide"
           onClick={() => navigate(`vocabulary/${level}/review`)}
         >
-          תרגול מילים שלא ידעת ({missed})
+          תרגול המילים שעדיין לא מוכרות ({missed})
         </button>
       )}
       <nav className="card units" aria-label="יחידות">
         {units.map((unitWords, i) => {
           const marked = markedIn(unitWords, marks);
           const state = marked === unitWords.length ? 'finished' : marked > 0 ? 'started' : '';
-          const label = { finished: 'הושלמה', started: 'התחלת', '': 'חדשה' }[state];
+          const label = { finished: 'הושלמה', started: 'בתהליך', '': 'חדשה' }[state];
           return (
             <a
               key={i}
@@ -141,14 +141,14 @@ function LevelList({ marks, ...settingsProps }: SettingsProps & { marks: WordMar
         <SettingsButton {...settingsProps} />
       </header>
       <h1>אוצר מילים</h1>
-      <p className="muted">עוברים על מילים ומסמנים מה ידעת. מה שלא ידעת נשמר לתרגול.</p>
+      <p className="muted">עוברים על המילים ומסמנים אילו מהן מוכרות לך. השאר נשמרות לתרגול נוסף.</p>
       {missed > 0 && (
         <button
           type="button"
           className="button primary wide"
           onClick={() => navigate('vocabulary/review')}
         >
-          תרגול מילים שלא ידעת ({missed})
+          תרגול המילים שעדיין לא מוכרות ({missed})
         </button>
       )}
       <ul className="level-list">
@@ -161,7 +161,7 @@ function LevelList({ marks, ...settingsProps }: SettingsProps & { marks: WordMar
                   רמה {i + 1} · {LEVEL_NAMES[i]}
                 </strong>
                 <span className="muted">
-                  ידעת {known} מתוך {words.length.toLocaleString()}
+                  מוכרות: {known} מתוך {words.length.toLocaleString()}
                 </span>
                 <progress value={known} max={words.length} aria-hidden="true" />
               </a>

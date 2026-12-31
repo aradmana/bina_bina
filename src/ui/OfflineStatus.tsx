@@ -14,5 +14,5 @@ export function OfflineStatus() {
   }, []);
 
   if (!saved) return null;
-  return <p className="muted offline-status">✓ האתר שמור במכשיר ועובד גם בלי אינטרנט</p>;
+  return <p className="muted offline-status">✓ האתר שמור במכשיר ופועל גם ללא אינטרנט</p>;
 }
