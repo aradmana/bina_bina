@@ -39,9 +39,14 @@ export function ReadAloudButton({ text }: { text: string }) {
     // Chrome may cut off long utterances, so queue short pieces.
     const pieces = (selection.current || text).split(/\n|(?<=[.?!])\s+(?=[A-Z"])/).filter(Boolean);
     selection.current = '';
+    // Some browser voices need the internet. Without it, use one that is installed on the device.
+    const offlineVoice = navigator.onLine
+      ? undefined
+      : window.speechSynthesis.getVoices().find((v) => v.localService && v.lang.startsWith('en'));
     pieces.forEach((piece, i) => {
       const utterance = new SpeechSynthesisUtterance(piece);
       utterance.lang = 'en-US';
+      if (offlineVoice) utterance.voice = offlineVoice;
       if (i === pieces.length - 1) {
         utterance.onend = () => setSpeaking(false);
         utterance.onerror = () => setSpeaking(false);

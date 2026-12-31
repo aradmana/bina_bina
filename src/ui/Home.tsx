@@ -1,11 +1,13 @@
 import { useState } from 'react';
 import { BANK } from '../data/bank';
+import { WORDS } from '../data/words';
 import { EXAM_SECTIONS } from '../logic/examConfig';
 import { estimateScore } from '../logic/scoring';
-import { loadHistory } from '../storage';
+import { loadHistory, loadWordMarks } from '../storage';
 import { Dialog } from './Dialog';
 import { ExamInfoButton } from './ExamInfo';
 import { formatDate } from './labels';
+import { OfflineStatus } from './OfflineStatus';
 import { SettingsButton, type SettingsProps } from './SettingsButton';
 import { ShareButton } from './ShareButton';
 import type { Exam } from './useExam';
@@ -20,6 +22,9 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
   const [dialog, setDialog] = useState<'start' | 'discard' | null>(null);
   const history = loadHistory();
   const close = () => setDialog(null);
+  const marks = loadWordMarks();
+  const known = WORDS.filter((w) => marks[w.text] === true).length;
+  const missed = WORDS.filter((w) => marks[w.text] === false).length;
 
   return (
     <div className="home">
@@ -85,7 +90,7 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
             <h2>תרגול לפי נושא</h2>
             <p>
               {exam.attempt
-                ? 'התרגול ייפתח בסיום הסימולציה.'
+                ? 'התרגול ואוצר המילים ייפתחו בסיום הסימולציה.'
                 : 'בלי שעון. בוחרים נושא ורמה, ומקבלים הסבר אחרי כל תשובה.'}
             </p>
             <button
@@ -97,7 +102,29 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
               לבחירת נושא
             </button>
           </section>
+
+          <section className="mode mode-wide">
+            <div className="mode-visual word-cards" aria-hidden="true">
+              <span lang="en">hope</span>
+              <span>תקווה</span>
+            </div>
+            <h2>אוצר מילים</h2>
+            <p>
+              {known + missed === 0
+                ? 'אלפי מילים ב-5 רמות. מסמנים מה ידעת ומה לא, ומתרגלים את מה שחסר.'
+                : `מילים שידעת: ${known.toLocaleString()}. לתרגול: ${missed.toLocaleString()}.`}
+            </p>
+            <button
+              type="button"
+              className="button primary"
+              disabled={exam.attempt !== null}
+              onClick={() => navigate('vocabulary')}
+            >
+              לאוצר המילים
+            </button>
+          </section>
         </div>
+        <OfflineStatus />
         {exam.attempt && (
           <button type="button" className="button" onClick={() => setDialog('discard')}>
             ביטול הסימולציה
@@ -138,15 +165,20 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
               <strong>הציון.</strong> הציון בסימולציה הוא הערכה בלבד, ואינו מנבא את הציון במבחן.
             </li>
             <li>
-              <strong>השאלות.</strong> השאלות וההסברים נכתבו במיוחד לאתר על ידי בינה מלאכותית. אלה אינן
-              שאלות ממבחנים אמיתיים, וייתכנו בהן טעויות.
+              <strong>השאלות.</strong> השאלות, ההסברים ורשימת המילים נכתבו במיוחד לאתר על ידי בינה
+              מלאכותית. אלה אינן שאלות ממבחנים אמיתיים, וייתכנו טעויות גם בתרגומים.
+            </li>
+            <li>
+              <strong>בלי אינטרנט.</strong> אחרי פתיחה אחת עם חיבור, האתר נשמר במכשיר ועובד גם בטיסה.
+              באייפון כדאי להוסיף אותו למסך הבית ולפתוח אותו משם פעם אחת לפני הטיסה, כי Safari עלול
+              למחוק נתונים של אתרים שלא נפתחו זמן מה.
             </li>
             <li>
               <strong>אחריות.</strong> האתר ניתן לשימוש כמות שהוא, והשימוש בו הוא באחריות המשתמשים. אין
               התחייבות לדיוק, לזמינות או לתוצאה במבחן. המידע הקובע הוא רק זה שמפרסם מאל״ו.
             </li>
             <li>
-              <strong>פרטיות.</strong> אין הרשמה, והתוצאות נשמרות רק במכשיר הזה. האתר מאוחסן ב-GitHub,
+              <strong>פרטיות.</strong> אין הרשמה, והתוצאות וסימוני המילים נשמרים רק במכשיר הזה. האתר מאוחסן ב-GitHub,
               שעשויה לרשום פרטים טכניים כמו כתובת IP.
             </li>
             <li>

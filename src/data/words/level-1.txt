@@ -1,0 +1,690 @@
+family|משפחה
+parent|הורה
+child|ילד
+baby|תינוק
+brother|אח
+sister|אחות
+son|בן
+daughter|בת
+husband|בעל
+wife|אישה, רעיה
+uncle|דוד
+aunt|דודה
+cousin|בן דוד
+grandfather|סבא
+grandmother|סבתא
+friend|חבר
+neighbor|שכן
+guest|אורח
+people|אנשים
+person|אדם
+man|גבר
+woman|אישה
+boy|ילד, בן
+girl|ילדה, בת
+name|שם
+age|גיל
+birthday|יום הולדת
+wedding|חתונה
+marry|להתחתן עם
+love|לאהוב; אהבה
+like|לחבב; כמו
+hate|לשנוא
+want|לרצות
+need|להצטרך; צורך
+know|לדעת; להכיר
+think|לחשוב
+feel|להרגיש
+see|לראות
+look|להסתכל
+watch|לצפות; שעון יד
+hear|לשמוע
+listen|להקשיב
+say|לומר
+tell|לספר
+speak|לדבר
+talk|לדבר; שיחה
+ask|לשאול; לבקש
+answer|לענות; תשובה
+question|שאלה
+call|לקרוא; להתקשר
+write|לכתוב
+read|לקרוא
+learn|ללמוד
+teach|ללמד
+study|ללמוד; מחקר
+understand|להבין
+remember|לזכור
+forget|לשכוח
+explain|להסביר
+mean|להתכוון; משמעו
+word|מילה
+sentence|משפט
+letter|מכתב; אות
+page|עמוד
+book|ספר; להזמין מקום
+story|סיפור
+school|בית ספר
+class|כיתה; שיעור
+teacher|מורה
+student|תלמיד, סטודנט
+lesson|שיעור
+test|מבחן; לבדוק
+pencil|עיפרון
+pen|עט
+paper|נייר
+desk|שולחן כתיבה
+board|לוח
+house|בית
+home|בית, הביתה
+room|חדר
+kitchen|מטבח
+bathroom|חדר אמבטיה
+bedroom|חדר שינה
+door|דלת
+window|חלון
+wall|קיר
+floor|רצפה; קומה
+roof|גג
+stairs|מדרגות
+garden|גינה
+key|מפתח
+bed|מיטה
+chair|כיסא
+table|שולחן; טבלה
+lamp|מנורה
+clock|שעון
+box|קופסה
+bag|תיק, שקית
+bottle|בקבוק
+cup|ספל
+glass|כוס; זכוכית
+plate|צלחת
+knife|סכין
+fork|מזלג
+spoon|כף
+food|אוכל
+eat|לאכול
+drink|לשתות; משקה
+cook|לבשל; טבח
+bread|לחם
+butter|חמאה
+cheese|גבינה
+egg|ביצה
+milk|חלב
+meat|בשר
+chicken|עוף, תרנגולת
+fish|דג
+rice|אורז
+soup|מרק
+salt|מלח
+sugar|סוכר
+fruit|פרי
+vegetable|ירק
+apple|תפוח
+orange|תפוז; כתום
+lemon|לימון
+potato|תפוח אדמה
+tomato|עגבנייה
+onion|בצל
+cake|עוגה
+breakfast|ארוחת בוקר
+lunch|ארוחת צהריים
+dinner|ארוחת ערב
+meal|ארוחה
+hungry|רעב
+thirsty|צמא
+sweet|מתוק
+salty|מלוח
+sour|חמוץ
+water|מים; להשקות
+fire|אש; לפטר
+air|אוויר
+earth|אדמה; כדור הארץ
+sky|שמיים
+sun|שמש
+moon|ירח
+star|כוכב
+rain|גשם
+snow|שלג
+wind|רוח
+cloud|ענן
+storm|סערה
+weather|מזג אוויר
+hot|חם
+cold|קר; הצטננות
+warm|חמים
+cool|קריר
+dry|יבש; לייבש
+wet|רטוב
+sea|ים
+beach|חוף ים
+river|נהר
+lake|אגם
+mountain|הר
+hill|גבעה
+forest|יער
+tree|עץ
+flower|פרח
+grass|דשא
+leaf|עלה
+island|אי
+desert|מדבר
+field|שדה; תחום
+stone|אבן
+sand|חול
+animal|בעל חיים
+dog|כלב
+cat|חתול
+horse|סוס
+cow|פרה
+sheep|כבשה
+bird|ציפור
+mouse|עכבר
+lion|אריה
+bear|דוב; לשאת, לסבול
+snake|נחש
+monkey|קוף
+insect|חרק
+bee|דבורה
+farm|חווה
+farmer|חקלאי
+body|גוף
+head|ראש
+face|פנים; להתמודד עם
+eye|עין
+ear|אוזן
+nose|אף
+mouth|פה
+tooth|שן
+hair|שיער
+neck|צוואר
+shoulder|כתף
+arm|זרוע
+hand|יד
+finger|אצבע
+back|גב; אחורה
+stomach|בטן, קיבה
+leg|רגל
+knee|ברך
+foot|כף רגל
+skin|עור
+blood|דם
+heart|לב
+bone|עצם
+sick|חולה
+ill|חולה
+health|בריאות
+healthy|בריא
+doctor|רופא
+nurse|אחות (בבית חולים)
+hospital|בית חולים
+medicine|תרופה; רפואה
+pain|כאב
+hurt|לכאוב; לפגוע
+tired|עייף
+sleep|לישון; שינה
+wake|להעיר, להתעורר
+dream|חלום; לחלום
+rest|לנוח; השאר
+clothes|בגדים
+shirt|חולצה
+pants|מכנסיים
+dress|שמלה; להתלבש
+skirt|חצאית
+shoe|נעל
+sock|גרב
+hat|כובע
+coat|מעיל
+glasses|משקפיים
+wear|ללבוש
+ring|טבעת; לצלצל
+color|צבע
+red|אדום
+blue|כחול
+green|ירוק
+yellow|צהוב
+black|שחור
+white|לבן
+brown|חום
+gray|אפור
+pink|ורוד
+big|גדול
+small|קטן
+large|גדול
+little|קטן; מעט
+long|ארוך
+short|קצר; נמוך
+tall|גבוה
+high|גבוה
+low|נמוך
+wide|רחב
+narrow|צר
+thick|עבה
+thin|דק, רזה
+fat|שמן
+heavy|כבד
+light|אור; קל
+strong|חזק
+weak|חלש
+fast|מהיר
+quick|מהיר
+slow|איטי
+new|חדש
+old|ישן; זקן
+young|צעיר
+good|טוב
+bad|רע
+better|טוב יותר
+best|הטוב ביותר
+worse|גרוע יותר
+worst|הגרוע ביותר
+nice|נחמד
+beautiful|יפה
+pretty|יפה; די, למדי
+ugly|מכוער
+clean|נקי; לנקות
+dirty|מלוכלך
+full|מלא
+empty|ריק; לרוקן
+open|פתוח; לפתוח
+close|לסגור; קרוב
+hard|קשה
+soft|רך
+easy|קל
+difficult|קשה
+simple|פשוט
+cheap|זול
+expensive|יקר
+rich|עשיר
+poor|עני; ירוד
+free|חופשי; חינם
+busy|עסוק
+ready|מוכן
+happy|שמח
+sad|עצוב
+angry|כועס
+afraid|מפחד
+funny|מצחיק
+kind|אדיב; סוג
+smart|חכם
+clever|פיקח
+stupid|טיפש
+quiet|שקט
+loud|רועש, חזק
+noise|רעש
+safe|בטוח; כספת
+dangerous|מסוכן
+danger|סכנה
+important|חשוב
+interesting|מעניין
+boring|משעמם
+famous|מפורסם
+different|שונה
+same|אותו דבר
+true|נכון, אמיתי
+false|לא נכון
+right|נכון; ימין; זכות
+wrong|שגוי
+left|שמאל
+sure|בטוח
+possible|אפשרי
+impossible|בלתי אפשרי
+special|מיוחד
+real|אמיתי
+time|זמן; פעם
+hour|שעה
+minute|דקה
+second|שנייה; שני
+day|יום
+night|לילה
+morning|בוקר
+evening|ערב
+noon|צהריים
+afternoon|אחר הצהריים
+week|שבוע
+weekend|סוף שבוע
+month|חודש
+year|שנה
+century|מאה (שנים)
+today|היום
+tomorrow|מחר
+yesterday|אתמול
+tonight|הלילה
+now|עכשיו
+soon|בקרוב
+later|אחר כך
+early|מוקדם
+late|מאוחר
+before|לפני
+after|אחרי
+always|תמיד
+never|אף פעם לא
+often|לעיתים קרובות
+sometimes|לפעמים
+usually|בדרך כלל
+again|שוב
+already|כבר
+still|עדיין
+yet|עדיין, עד כה
+once|פעם אחת; ברגע ש
+twice|פעמיים
+spring|אביב; קפיץ
+summer|קיץ
+autumn|סתיו
+winter|חורף
+season|עונה
+begin|להתחיל
+start|להתחיל; התחלה
+finish|לסיים
+end|סוף; לסיים
+stop|לעצור
+continue|להמשיך
+go|ללכת, לנסוע
+come|לבוא
+walk|ללכת ברגל
+run|לרוץ; לנהל
+jump|לקפוץ
+climb|לטפס
+swim|לשחות
+fly|לעוף, לטוס; זבוב
+fall|ליפול; סתיו
+sit|לשבת
+stand|לעמוד
+wait|לחכות
+stay|להישאר
+leave|לעזוב; להשאיר
+arrive|להגיע
+return|לחזור; להחזיר
+enter|להיכנס
+turn|לפנות; תור
+move|לזוז; לעבור דירה
+carry|לשאת
+bring|להביא
+take|לקחת
+give|לתת
+get|לקבל, להשיג
+send|לשלוח
+receive|לקבל
+put|לשים
+hold|להחזיק
+keep|לשמור
+throw|לזרוק
+catch|לתפוס
+push|לדחוף
+pull|למשוך
+pick|לבחור; לקטוף
+drop|להפיל; טיפה
+break|לשבור; הפסקה
+cut|לחתוך
+fix|לתקן
+build|לבנות
+make|לעשות, להכין
+use|להשתמש; שימוש
+try|לנסות
+help|לעזור; עזרה
+play|לשחק, לנגן; מחזה
+win|לנצח
+lose|להפסיד; לאבד
+find|למצוא
+search|לחפש
+show|להראות; מופע
+hide|להסתיר, להתחבא
+choose|לבחור
+change|לשנות; שינוי
+grow|לגדול, לגדל
+live|לחיות, לגור
+die|למות
+dead|מת
+born|נולד
+life|חיים
+death|מוות
+work|לעבוד; עבודה
+job|עבודה, משרה
+worker|עובד
+office|משרד
+boss|בוס
+money|כסף
+pay|לשלם
+buy|לקנות
+sell|למכור
+cost|לעלות; מחיר
+price|מחיר
+shop|חנות; לערוך קניות
+store|חנות; לאחסן
+market|שוק
+bank|בנק; גדה
+spend|לבזבז, להוציא; לבלות
+save|לשמור; לחסוך; להציל
+borrow|ללוות, לשאול
+lend|להלוות
+gift|מתנה
+city|עיר
+town|עיירה
+village|כפר
+country|מדינה; אזור כפרי
+street|רחוב
+road|דרך, כביש
+bridge|גשר
+building|בניין
+church|כנסייה
+library|ספרייה
+museum|מוזיאון
+restaurant|מסעדה
+hotel|מלון
+airport|שדה תעופה
+station|תחנה
+park|פארק; לחנות
+map|מפה
+north|צפון
+south|דרום
+east|מזרח
+west|מערב
+car|מכונית
+bus|אוטובוס
+train|רכבת; לאמן
+plane|מטוס
+ship|ספינה; לשלוח
+boat|סירה
+bicycle|אופניים
+drive|לנהוג
+driver|נהג
+ride|לרכוב; נסיעה
+travel|לנסוע, לטייל
+trip|טיול
+visit|לבקר; ביקור
+ticket|כרטיס
+wheel|גלגל
+world|עולם
+place|מקום; להניח
+near|קרוב ל
+far|רחוק
+here|כאן
+there|שם
+inside|בתוך, בפנים
+outside|בחוץ
+above|מעל
+below|מתחת
+under|מתחת ל
+between|בין
+behind|מאחורי
+beside|לצד
+around|סביב; בערך
+across|מעבר ל, לרוחב
+through|דרך
+toward|לכיוון
+top|חלק עליון, פסגה
+bottom|תחתית
+middle|אמצע
+side|צד
+corner|פינה
+line|קו; תור; שורה
+circle|עיגול; להקיף
+square|ריבוע; כיכר
+number|מספר
+hundred|מאה
+thousand|אלף
+million|מיליון
+half|חצי
+quarter|רבע
+first|ראשון
+last|אחרון; להימשך
+next|הבא
+many|הרבה
+few|מעט
+several|כמה, מספר
+enough|מספיק
+more|יותר
+less|פחות
+most|רוב, הכי
+every|כל
+each|כל אחד
+both|שניהם
+other|אחר
+another|עוד אחד, אחר
+only|רק; יחיד
+also|גם
+too|גם; יותר מדי
+very|מאוד
+almost|כמעט
+about|על אודות; בערך
+because|מפני ש
+if|אם
+but|אבל
+or|או
+so|לכן; כל כך
+why|למה
+how|איך
+when|מתי; כאשר
+where|איפה
+which|איזה; אשר
+who|מי; אשר
+whose|של מי
+maybe|אולי
+perhaps|אולי
+together|ביחד
+alone|לבד
+music|מוזיקה
+song|שיר
+sing|לשיר
+dance|לרקוד; ריקוד
+picture|תמונה
+paint|לצבוע, לצייר; צבע
+draw|לצייר; למשוך
+movie|סרט
+game|משחק
+toy|צעצוע
+ball|כדור
+sport|ספורט
+team|קבוצה, צוות
+player|שחקן; נגן
+news|חדשות
+newspaper|עיתון
+radio|רדיו
+phone|טלפון
+computer|מחשב
+machine|מכונה
+picnic|פיקניק
+party|מסיבה; מפלגה
+holiday|חג, חופשה
+vacation|חופשה
+fun|כיף
+laugh|לצחוק
+smile|לחייך; חיוך
+cry|לבכות; לצעוק
+shout|לצעוק
+thank|להודות
+please|בבקשה; לרצות מישהו
+sorry|מצטער
+welcome|ברוך הבא; לקבל בברכה
+hope|לקוות; תקווה
+wish|לאחל; משאלה
+believe|להאמין
+idea|רעיון
+problem|בעיה
+reason|סיבה
+fact|עובדה
+way|דרך; אופן
+thing|דבר
+part|חלק
+piece|חתיכה
+group|קבוצה
+example|דוגמה
+language|שפה
+war|מלחמה
+peace|שלום
+soldier|חייל
+police|משטרה
+law|חוק
+king|מלך
+queen|מלכה
+president|נשיא
+wood|עץ (חומר)
+metal|מתכת
+gold|זהב
+silver|כסף (מתכת)
+iron|ברזל; לגהץ
+plastic|פלסטיק
+wash|לשטוף, לכבס
+soap|סבון
+towel|מגבת
+mirror|מראה
+kill|להרוג
+fight|להילחם, לריב; קרב
+hit|להכות; להיט
+touch|לגעת
+smell|להריח; ריח
+taste|לטעום; טעם
+sound|צליל; להישמע
+voice|קול
+count|לספור
+add|להוסיף
+follow|לעקוב, ללכת אחרי
+lead|להוביל
+meet|לפגוש
+join|להצטרף
+invite|להזמין
+share|לחלוק, לשתף; חלק
+agree|להסכים
+enjoy|ליהנות
+worry|לדאוג; דאגה
+plan|לתכנן; תוכנית
+order|להזמין; סדר; פקודה
+check|לבדוק
+copy|להעתיק; עותק
+cover|לכסות; כריכה
+fill|למלא
+cross|לחצות; צלב
+pass|לעבור
+lie|לשקר; לשכב
+sign|שלט, סימן; לחתום
+point|נקודה; להצביע
+at|ב, ליד
+up|למעלה
+away|הרחק
+nobody|אף אחד
+everybody|כולם
+somebody|מישהו
+anybody|מישהו; כל אחד
+because of|בגלל
+for example|לדוגמה
+on top of|על גבי
+look at|להסתכל על
+look for|לחפש
+put on|ללבוש, לשים על
+take off|להוריד (בגד); להמריא
+turn off|לכבות
+turn on|להדליק
+give up|לוותר
+pay for|לשלם עבור
+wait for|לחכות ל
+bake|לאפות
+miss|להתגעגע; להחמיץ
+set|לקבוע, להניח; סט
+roll|לגלגל, להתגלגל
+alphabet|אלפבית
+forgotten|נשכח
+nothing|שום דבר
+something|משהו
+everything|הכול
+everywhere|בכל מקום

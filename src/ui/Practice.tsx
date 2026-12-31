@@ -1,8 +1,11 @@
 import { useState } from 'react';
+import { findWordMark } from '../data/words';
 import { BANK } from '../data/bank';
 import { LEVELS, pickSet } from '../logic/adaptivity';
+import { personalQuestionLevel, personalSetLevel } from '../logic/personalLevel';
 import type { Level, QuestionSet, QuestionType } from '../logic/types';
-import { loadSeenSets, markSetsSeen } from '../storage';
+import type { WordMarks } from '../logic/vocabulary';
+import { loadSeenSets, loadWordMarks, markSetsSeen } from '../storage';
 import { LEVEL_HE, TYPE_EN, TYPE_HE } from './labels';
 import { QuestionFooter, QuestionToolbar } from './QuestionNav';
 import { SettingsButton, type SettingsProps } from './SettingsButton';
@@ -15,9 +18,14 @@ export function Practice(props: SettingsProps) {
   const [type, setType] = useState<QuestionType>('sentence-completion');
   const [level, setLevel] = useState<Level>('medium');
   const [set, setSet] = useState<QuestionSet | null>(null);
+  const [marks] = useState(loadWordMarks);
+  // The same questions, each set at the level that fits the words this user knows.
+  const [personalBank] = useState(() =>
+    BANK.map((s) => ({ ...s, level: personalSetLevel(s, (word) => findWordMark(word, marks)) })),
+  );
 
   const open = () => {
-    const next = pickSet(BANK, type, level, [], loadSeenSets(), Math.random);
+    const next = pickSet(personalBank, type, level, [], loadSeenSets(), Math.random);
     markSetsSeen([next.id]); // so simulations prefer other sets
     setSet(next);
   };
@@ -25,7 +33,17 @@ export function Practice(props: SettingsProps) {
   if (set) {
     // The key starts a clean session for each set.
     return (
-      <PracticeSession key={set.id} set={set} onNew={open} onExit={() => setSet(null)} {...props} />
+      <PracticeSession
+        key={set.id}
+        set={set}
+        marks={marks}
+        hasOtherSets={personalBank.some(
+          (s) => s.type === set.type && s.level === set.level && s.id !== set.id,
+        )}
+        onNew={open}
+        onExit={() => setSet(null)}
+        {...props}
+      />
     );
   }
 
@@ -56,6 +74,9 @@ export function Practice(props: SettingsProps) {
             </button>
           ))}
         </div>
+        {type === 'sentence-completion' && Object.keys(marks).length > 0 && (
+          <p className="muted">הרמה מותאמת גם למילים שסימנת באוצר המילים.</p>
+        )}
         <button type="button" className="button primary wide" onClick={open}>
           התחלת תרגול
         </button>
@@ -66,20 +87,20 @@ export function Practice(props: SettingsProps) {
 
 interface SessionProps extends SettingsProps {
   set: QuestionSet;
+  marks: WordMarks;
+  hasOtherSets: boolean;
   onNew: () => void;
   onExit: () => void;
 }
 
-function PracticeSession({ set, onNew, onExit, ...settingsProps }: SessionProps) {
+function PracticeSession({ set, marks, hasOtherSets, onNew, onExit, ...settingsProps }: SessionProps) {
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const question = set.questions[index];
   const chosen = answers[question.id];
   const done = set.questions.every((q) => answers[q.id] !== undefined);
   const correct = set.questions.filter((q) => answers[q.id] === q.correct).length;
-  const hasOtherSets = BANK.some(
-    (s) => s.type === set.type && s.level === set.level && s.id !== set.id,
-  );
+  const personalLevel = personalQuestionLevel(question, (word) => findWordMark(word, marks));
 
   return (
     <div className="exam" dir="ltr" lang="en">
@@ -90,7 +111,9 @@ function PracticeSession({ set, onNew, onExit, ...settingsProps }: SessionProps)
         <div className="exam-title">
           <strong>Practice</strong>
           <span className="muted">
-            {TYPE_EN[set.type]} · {set.level}
+            {personalLevel === question.level
+              ? `${TYPE_EN[set.type]} · ${question.level}`
+              : `${question.level} · for you: ${personalLevel}`}
           </span>
         </div>
         <SettingsButton {...settingsProps} />

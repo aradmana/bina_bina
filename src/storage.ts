@@ -1,4 +1,5 @@
 import type { Attempt } from './logic/types';
+import type { WordMarks } from './logic/vocabulary';
 
 /** All localStorage access lives here. Broken or missing data falls back to a default. */
 export type Theme = 'light' | 'dark';
@@ -15,6 +16,7 @@ const KEYS = {
   history: 'amirnet.history',
   seenSets: 'amirnet.seenSets',
   settings: 'amirnet.settings',
+  words: 'amirnet.words',
 };
 
 function read<T>(key: string, fallback: T): T {
@@ -61,6 +63,9 @@ export function archiveAttempt(attempt: Attempt): void {
   write(KEYS.history, [attempt, ...others]);
   discardCurrentAttempt(attempt);
 }
+
+export const loadWordMarks = () => read<WordMarks>(KEYS.words, {});
+export const saveWordMarks = (marks: WordMarks) => write(KEYS.words, marks);
 
 export function loadSettings(prefersDark: boolean): Settings {
   const defaults: Settings = {

@@ -49,11 +49,25 @@ Never repeat a question within an attempt; prefer sets not seen before, then lea
 `50 + 100 * (sum of weights of correct answers / 65)`, easy=1, medium=2, hard=3.
 65 = best path (4 medium + 19 hard). Shown rounded, as a +/-8 range clamped to 50-150.
 
+## Vocabulary and personal difficulty
+- `src/data/words/level-1.txt` (easiest) to `level-5.txt`: one `word|Hebrew meaning` per line, about
+  5,100 words, written for this app. Never copy a published list. The levels are our own estimate.
+- Units are 20 words in file order, so add new words only at the end of a file.
+- Every sentence completion option must be in the list in some form; a test checks this.
+- The user marks words as known or not known on flashcards. Marks are saved by word.
+- Personal level (`personalLevel.ts`), sentence completion only: all 4 options known and no unknown
+  word in the sentence: one level easier. Two or more unknown words: one level harder. A set moves
+  when the changes add up to at least half of its questions.
+- Personal levels choose practice sets. Simulations and scores always use the fixed levels, because
+  the score gives more weight to harder questions.
+- Vocabulary, like practice, is closed during a simulation.
+
 ## Architecture
 - `src/logic/` - pure TypeScript, no React, no DOM, time and randomness passed in as arguments
   - `types.ts` shared types; `examConfig.ts` section list
   - `adaptivity.ts` level changes and set selection (the only place that knows this policy)
   - `attempt.ts` exam state machine: every function returns a new `Attempt`
+  - `vocabulary.ts` units and finding the listed form of a word; `personalLevel.ts` see above
   - `scoring.ts` score estimate and result breakdown
 - `src/data/` - question bank JSON, Zod schema (`schema.ts`), loader (`bank.ts`)
 - `src/storage.ts` - the only file that touches localStorage
@@ -76,6 +90,9 @@ push to `main`, so pushing publishes: ask the owner before pushing.
 - Relative `base` and hash routing: works under a sub-path, and a refresh never gives a 404.
 - `VITE_SITE_URL` (default in `.env`) is the absolute address for link previews; the workflow sets it.
 - `public/sw.js` gives offline support: network first for the page, cache first for hashed files.
+  The saved page is used when the network fails, takes over 3 seconds, or returns a foreign page.
+  Everything works offline because the build is one JS file; keep it that way or cache new files too.
+  Test with `npm run build` in a normal browser: the dev server has no service worker.
   It must never reload an open page, because a simulation may be running.
 - Never rename or delete question sets: a saved attempt refers to them by id, and an active attempt
   with a missing set is discarded.

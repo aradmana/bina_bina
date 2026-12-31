@@ -5,12 +5,13 @@ import { Practice } from './Practice';
 import { Results } from './Results';
 import { Simulation } from './Simulation';
 import { useExam } from './useExam';
+import { Vocabulary } from './Vocabulary';
 import { navigate, useRoute } from './useRoute';
 
 const prefersDark = () => window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false;
 
 export function App() {
-  const [screen, id] = useRoute();
+  const [screen, id, subId] = useRoute();
   const [settings, setSettings] = useState(() => loadSettings(prefersDark()));
 
   useEffect(() => {
@@ -29,8 +30,11 @@ export function App() {
   if (screen === 'exam' && exam.attempt) {
     return <Simulation attempt={exam.attempt} exam={exam} {...settingsProps} />;
   }
-  // Practice reveals answers, so it is closed while a simulation is running.
+  // Practice reveals answers and the word list translates, so both are closed during a simulation.
   if (screen === 'practice' && !exam.attempt) return <Practice {...settingsProps} />;
+  if (screen === 'vocabulary' && !exam.attempt) {
+    return <Vocabulary part={id} subPart={subId} {...settingsProps} />;
+  }
   if (screen === 'results') {
     const attempt = loadHistory().find((a) => a.id === id);
     if (attempt) return <Results attempt={attempt} {...settingsProps} />;
