@@ -106,7 +106,7 @@ export function Vocabulary({ part, subPart, ...settingsProps }: Props) {
           className="button primary wide"
           onClick={() => navigate(`vocabulary/${level}/review`)}
         >
-          תרגול המילים שעדיין לא מוכרות ({missed})
+          תרגול המילים שלא ידעת ({missed})
         </button>
       )}
       <nav className="card units" aria-label="יחידות">
@@ -141,14 +141,14 @@ function LevelList({ marks, ...settingsProps }: SettingsProps & { marks: WordMar
         <SettingsButton {...settingsProps} />
       </header>
       <h1>אוצר מילים</h1>
-      <p className="muted">עוברים על המילים ומסמנים אילו מהן מוכרות לך. השאר נשמרות לתרגול נוסף.</p>
+      <p className="muted">עוברים על המילים ומסמנים מה ידעת ומה לא. מילים שלא ידעת נשמרות לתרגול נוסף.</p>
       {missed > 0 && (
         <button
           type="button"
           className="button primary wide"
           onClick={() => navigate('vocabulary/review')}
         >
-          תרגול המילים שעדיין לא מוכרות ({missed})
+          תרגול המילים שלא ידעת ({missed})
         </button>
       )}
       <ul className="level-list">
@@ -161,7 +161,7 @@ function LevelList({ marks, ...settingsProps }: SettingsProps & { marks: WordMar
                   רמה {i + 1} · {LEVEL_NAMES[i]}
                 </strong>
                 <span className="muted">
-                  מוכרות: {known} מתוך {words.length.toLocaleString()}
+                  התקדמות: {known} מתוך {words.length.toLocaleString()}
                 </span>
                 <progress value={known} max={words.length} aria-hidden="true" />
               </a>

@@ -55,6 +55,7 @@ Never repeat a question within an attempt; prefer sets not seen before, then lea
 - Units are 20 words in file order, so add new words only at the end of a file.
 - Every sentence completion option must be in the list in some form; a test checks this.
 - The user marks words as known or not known on flashcards. Marks are saved by word.
+  Marking shows the translation but never changes the card; only "previous" and "next" do.
 - Personal level (`personalLevel.ts`), sentence completion only: all 4 options known and no unknown
   word in the sentence: one level easier. Two or more unknown words: one level harder. A set moves
   when the changes add up to at least half of its questions.

@@ -15,32 +15,28 @@ interface Props extends SettingsProps {
   nextUnit?: string;
 }
 
-/** Flashcards: a tap shows the translation, two buttons mark the word and move on. */
+/** Flashcards. Marking a word never changes the card: only "previous" and "next" do that. */
 export function WordCards({ title, startDeck, marks, onMark, backTo, nextUnit, ...settings }: Props) {
   const [deck, setDeck] = useState(startDeck);
-  // Continue from the first word without a mark. A finished unit starts over.
-  const [index, setIndex] = useState(() =>
-    Math.max(deck.findIndex((w) => marks[w.text] === undefined), 0),
-  );
-  const [flipped, setFlipped] = useState(false);
-  /** True after "did not know" on a closed card: the translation stays until the next tap. */
-  const [learning, setLearning] = useState(false);
+  const [firstUnmarked] = useState(() => deck.findIndex((w) => marks[w.text] === undefined));
+  // Continue from the first word without a mark. A deck that is fully marked starts over.
+  const [index, setIndex] = useState(Math.max(firstUnmarked, 0));
+  /** The marks shown on the buttons. Starting over hides the old marks until the user answers again. */
+  const [answers, setAnswers] = useState<WordMarks>(firstUnmarked === -1 ? {} : marks);
+  const [showMeaning, setShowMeaning] = useState(false);
   const word: Word | undefined = deck[index];
+  const answer = word && answers[word.text];
   const missed = deck.filter((w) => marks[w.text] === false);
+  const unmarked = deck.filter((w) => marks[w.text] === undefined);
 
-  const show = (newIndex: number) => {
+  const goTo = (newIndex: number) => {
     setIndex(newIndex);
-    setFlipped(false);
-    setLearning(false);
+    setShowMeaning(false);
   };
   const mark = (known: boolean) => {
     onMark(word.text, known);
-    if (known || flipped) {
-      show(index + 1);
-    } else {
-      setFlipped(true);
-      setLearning(true);
-    }
+    setAnswers({ ...answers, [word.text]: known });
+    setShowMeaning(true); // so the user can check the answer, and still change it
   };
 
   return (
@@ -59,47 +55,55 @@ export function WordCards({ title, startDeck, marks, onMark, backTo, nextUnit, .
           <span className="muted">
             מילה {index + 1} מתוך {deck.length}
           </span>
+          {/* The key makes a new element for each word, so the card visibly slides in. */}
           <button
+            key={index}
             type="button"
             className="word-card"
-            onClick={() => (learning ? show(index + 1) : setFlipped(!flipped))}
+            aria-describedby="card-hint"
+            onClick={() => setShowMeaning(!showMeaning)}
           >
             <span className="word" dir="ltr" lang="en">
               {word.text}
             </span>
-            {flipped ? (
-              <span className="meaning">{word.meaning}</span>
-            ) : (
-              <span className="muted">לחיצה לתרגום</span>
-            )}
+            <span className="meaning">{showMeaning && word.meaning}</span>
           </button>
           <div className="card-tools">
-            <button
-              type="button"
-              className="button small"
-              disabled={index === 0}
-              onClick={() => show(index - 1)}
-            >
-              למילה הקודמת
-            </button>
+            <span id="card-hint" className="muted">
+              {showMeaning ? 'להסתרה לוחצים שוב' : 'לתרגום לוחצים על הכרטיס'}
+            </span>
             <ReadAloudButton text={word.text} hebrew />
           </div>
           <div className="mark-buttons">
-            {learning ? (
-              <button type="button" className="button primary" onClick={() => show(index + 1)}>
-                למילה הבאה
-              </button>
-            ) : (
-              <>
-                <button type="button" className="button primary" onClick={() => mark(true)}>
-                  יודע/ת
-                </button>
-                <button type="button" className="button" onClick={() => mark(false)}>
-                  לא יודע/ת
-                </button>
-              </>
-            )}
+            <button
+              type="button"
+              className="button known"
+              aria-pressed={answer === true}
+              onClick={() => mark(true)}
+            >
+              יודע/ת
+            </button>
+            <button
+              type="button"
+              className="button unknown"
+              aria-pressed={answer === false}
+              onClick={() => mark(false)}
+            >
+              לא יודע/ת
+            </button>
           </div>
+          <nav className="card-nav" aria-label="מעבר בין מילים">
+            <button type="button" className="button" disabled={index === 0} onClick={() => goTo(index - 1)}>
+              → הקודמת
+            </button>
+            <button
+              type="button"
+              className={answer === undefined ? 'button' : 'button primary'}
+              onClick={() => goTo(index + 1)}
+            >
+              {index === deck.length - 1 ? 'לסיכום ←' : 'הבאה ←'}
+            </button>
+          </nav>
         </>
       )}
 
@@ -108,7 +112,7 @@ export function WordCards({ title, startDeck, marks, onMark, backTo, nextUnit, .
           <h2 role="status">
             {deck.length === 0
               ? 'אין כרגע מילים לתרגול'
-              : `מוכרות לך ${deck.length - missed.length} מתוך ${deck.length} מילים`}
+              : `ידעת ${deck.length - missed.length - unmarked.length} מתוך ${deck.length} מילים`}
           </h2>
           {missed.length > 0 && (
             <>
@@ -128,12 +132,22 @@ export function WordCards({ title, startDeck, marks, onMark, backTo, nextUnit, .
                 className="button primary wide"
                 onClick={() => {
                   setDeck(missed);
-                  show(0);
+                  setAnswers({});
+                  goTo(0);
                 }}
               >
                 לתרגל אותן עכשיו
               </button>
             </>
+          )}
+          {unmarked.length > 0 && (
+            <button
+              type="button"
+              className="button wide"
+              onClick={() => goTo(deck.indexOf(unmarked[0]))}
+            >
+              חזרה למילים שלא סומנו ({unmarked.length})
+            </button>
           )}
           {nextUnit && (
             <button type="button" className="button wide" onClick={() => navigate(nextUnit)}>

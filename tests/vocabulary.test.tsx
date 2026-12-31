@@ -89,15 +89,29 @@ describe('vocabulary screens', () => {
   it('marks words, saves them and continues from the same place', () => {
     render(<App />);
     click('יודע/ת');
-    expect(screen.getByText(second.text)).toBeTruthy();
+    expect(screen.getByText(first.meaning)).toBeTruthy(); // same card, now with its translation
+    expect(screen.getByRole('button', { name: 'יודע/ת' }).getAttribute('aria-pressed')).toBe('true');
+    click('הבאה ←');
+    expect(screen.queryByText(second.meaning)).toBeNull();
     click('לא יודע/ת');
-    expect(screen.getByText(second.meaning)).toBeTruthy(); // the translation is shown first
-    click('למילה הבאה');
+    click('הבאה ←');
     expect(loadWordMarks()).toEqual({ [first.text]: true, [second.text]: false });
 
     cleanup();
     render(<App />);
     expect(screen.getByText('מילה 3 מתוך 20')).toBeTruthy();
+  });
+
+  it('moves between words without marking them, and lists them at the end', () => {
+    render(<App />);
+    for (let i = 0; i < 19; i++) click('הבאה ←');
+    click('→ הקודמת');
+    click('הבאה ←');
+    click('לסיכום ←');
+    expect(loadWordMarks()).toEqual({});
+    expect(screen.getByText('ידעת 0 מתוך 20 מילים')).toBeTruthy();
+    click('חזרה למילים שלא סומנו (20)');
+    expect(screen.getByText('מילה 1 מתוך 20')).toBeTruthy();
   });
 
   it('reviews only missed words, and a known word leaves the list', () => {
@@ -106,7 +120,8 @@ describe('vocabulary screens', () => {
     render(<App />);
     expect(screen.getByText('מילה 1 מתוך 1')).toBeTruthy();
     click('יודע/ת');
-    expect(screen.getByText('מוכרות לך 1 מתוך 1 מילים')).toBeTruthy();
+    click('לסיכום ←');
+    expect(screen.getByText('ידעת 1 מתוך 1 מילים')).toBeTruthy();
     expect(loadWordMarks()[second.text]).toBe(true);
   });
 

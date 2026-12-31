@@ -115,8 +115,8 @@ export function Home({ exam, ...settingsProps }: SettingsProps & { exam: Exam })
             <h2>אוצר מילים</h2>
             <p>
               {known + missed === 0
-                ? 'אלפי מילים בחמש רמות. מסמנים אילו מילים מוכרות לך, ומתרגלים את השאר.'
-                : `מילים מוכרות: ${known.toLocaleString()}. מילים לתרגול: ${missed.toLocaleString()}.`}
+                ? 'אלפי מילים בחמש רמות. מסמנים מה ידעת ומה לא, ומתרגלים את מה שחסר.'
+                : `התקדמות: ${known.toLocaleString()} מתוך ${WORDS.length.toLocaleString()} מילים. לתרגול נוסף: ${missed.toLocaleString()}.`}
             </p>
             <button
               type="button"
